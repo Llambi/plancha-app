@@ -1,0 +1,107 @@
+---
+asignatura: smpc
+tema: T1
+num: "1"
+bloque: "Bloque 1 · Sistemas multiagente"
+titulo: "Agentes y sistemas multiagente"
+clave: "Un <b>agente</b> es un componente software <b>autónomo, proactivo y comunicativo</b>; los <b>sistemas multiagente (MAS)</b> se construyen sobre un middleware como <b>JADE</b>, compatible con los estándares <b>FIPA</b>."
+orden: 1
+---
+
+- Concepto de agente
+  - <b>Programación Orientada a Agentes (AOP)</b>: paradigma que aporta conceptos de IA a entornos dominados por sistemas distribuidos
+    - Modela una aplicación como colección de <b>agentes</b>: <b>autonomía, proactividad y capacidad de comunicarse</b> (entre sí, con el entorno y con usuarios)
+    - <b>Proactivo</b> = toma la iniciativa sin estímulo explícito del usuario · <b>Comunicativo</b> = interactúa con otras entidades para lograr objetivos propios y ajenos
+    - Arquitectura intrínsecamente <b>de igual a igual</b> (peer-to-peer): cualquier agente puede iniciar comunicación o recibirla en cualquier momento
+  - Dominios industriales: control de procesos, diagnóstico de sistemas, fabricación, gestión logística, redes de transporte
+  - Conviene construir MAS sobre un <b>middleware orientado a agentes</b> (infraestructura independiente del dominio) → el desarrollador se centra en la lógica de negocio
+  - <b>JADE</b>: framework de desarrollo de agentes en <b>Java</b>
+    - Middleware orientado a agentes más extendido · completamente distribuido y ampliable con módulos
+    - Ofrece entorno de ejecución, soporte de ciclo de vida, lógica básica de agentes y herramientas gráficas
+    - Desarrollado inicialmente por <b>Telecom Italia</b>; hoy proyecto comunitario de código abierto bajo licencia <b>LGPL</b>
+    - Compatible con FIPA: respeta plenamente las especificaciones en todo lo relativo a <b>interoperabilidad</b>
+  - Agente = componente software especial que presenta <b>autonomía</b>, ofrece una interfaz interoperable o se comporta como un agente humano
+  - <b>Sistemas multiagente (MAS)</b>: agentes con objetivos comunes o conflictivos
+    - Interacción <b>indirecta</b> (actuando sobre el entorno) o <b>directa</b> (comunicación y negociación)
+    - Pueden <b>cooperar</b> (beneficio mutuo) o <b>competir</b> (intereses propios)
+  - Tipos de agentes
+    - <b>Autónomos</b>: operan sin intervención directa de humanos u otros agentes
+    - <b>Sociales</b>: cooperan con humanos u otros agentes
+    - <b>Reactivos</b>: perciben el entorno y responden oportunamente a sus cambios
+    - <b>Proactivos</b>: comportamiento dirigido por metas, toman la iniciativa
+  - Propiedades opcionales: <b>móvil</b> (viaja entre nodos), <b>veraz</b> (no comunica información falsa a propósito), <b>benevolente</b> (intenta hacer lo que se le pide), <b>racional</b> (actúa para alcanzar sus metas), <b>aprende</b> (se adapta)
+- Arquitecturas de agente (4 grupos)
+  - Extremos: <b>reactivas</b> (subsunción de Brooks) ↔ <b>deliberativas</b> (modelo BDI de Rao y Georgeff); entre ambas, híbridas/en capas
+  - <b>Basadas en lógica (simbólicas)</b>
+    - Entorno representado simbólicamente y manipulado con mecanismos de razonamiento
+    - ✓ Conocimiento humano simbólico → fácil de codificar y entender
+    - ✗ Difícil traducir el mundo real a símbolos · tiempo de ejecución alto (resultados tardíos)
+  - <b>Reactivas</b>
+    - Asignación directa <b>situación → acción</b> (estímulo–respuesta según datos de sensores); sin modelo simbólico central
+    - <b>Arquitectura de subsunción de Brooks</b>: capas de <b>máquinas de estado finito</b> conectadas a sensores; jerarquía de comportamientos (niveles inferiores con menos control que los superiores)
+      - Inteligencia como <b>propiedad emergente</b>; perciben y actúan pero <b>no tienen un plan</b>
+    - ✓ Más eficientes (responden más rápido, no razonan mejor) en entornos dinámicos · más simples de diseñar
+    - ✗ Datos de sensor pueden no bastar · sin estado → casi imposible que <b>aprendan</b> · difícil diseñarlos para tareas específicas con muchos comportamientos
+  - <b>BDI (creencia, deseo, intención)</b>: probablemente las más populares; raíz filosófica, lógica modal
+    - Implementaciones: <span class='mono'>PRS, JAM, JACK, dMARS, JADEX</span>
+    - <b>PRS (Procedural Reasoning System)</b>: 4 estructuras (creencias, deseos, intenciones, planes) + un <b>intérprete</b>
+      - <b>Creencias</b>: información del entorno (puede ser incompleta o incorrecta)
+      - <b>Deseos</b>: tareas/objetivos asignados
+      - <b>Intenciones</b>: deseos que el agente se ha <b>comprometido</b> a lograr
+      - <b>Planes</b>: cursos de acción para alcanzar las intenciones
+      - Intérprete: actualiza creencias, genera deseos, selecciona intenciones y elige la acción
+  - <b>En capas (híbridas)</b>: comportamiento deliberativo y reactivo organizado en jerarquía de capas
+    - <b>Horizontal</b>: cada capa conectada a entrada sensorial y salida de acción (cada capa actúa como un agente)
+      - ✓ Simplicidad: n comportamientos → n capas
+      - ✗ Acciones incompatibles → necesita <b>función de mediación</b> · interacciones posibles <span class='mono'>m^n</span> (m = acciones por capa)
+    - <b>Vertical</b>: entrada y salida gestionadas como mucho por una capa cada una
+      - <b>Un paso</b>: flujo desde la capa inicial (sensores) a la final (acción)
+      - <b>Dos pasadas</b>: datos suben por las capas y el control baja
+      - ✓ Interacción entre capas reducida a <span class='mono'>m²(n−1)</span>
+      - ✗ Depende de todas las capas, <b>no tolerante a fallos</b>
+- Comunicación y coordinación
+  - <b>Lenguajes de comunicación de agentes</b>: basados en la <b>teoría del acto de habla de Searle</b>; separan acto comunicativo y lenguaje de contenido
+    - <b>KQML</b>: primero ampliamente aceptado (años 90, Knowledge Sharing Effort de ARPA); verbos performativos + contenido en <b>KIF</b> (estilo lógica de primer orden)
+    - <b>FIPA ACL</b>: el más usado hoy; incorpora aspectos de KQML; lenguajes de contenido y <b>protocolos de interacción</b> predefinidos
+  - <b>Coordinación</b>: que una comunidad de agentes actúe de forma coherente
+    - Motivos: objetivos en conflicto · objetivos interdependientes · distintas capacidades/conocimientos · lograr objetivos más rápido repartiendo trabajo
+  - Enfoques: organización, contratación, planificación multiagente y negociación
+    - <b>Estructuración organizacional</b>: roles, vías de comunicación, autoridad; técnica más simple (<b>maestro/esclavo</b>, cliente/servidor)
+      - ✗ Impracticable en aplicaciones realistas; control centralizado contrario a la naturaleza descentralizada de los MAS
+    - <b>Contract Net</b>: estructura descentralizada de mercado; roles <b>administrador (gestor) y contratista</b>
+      - Si un agente no puede resolver un problema, lo descompone en subproblemas
+      - Pasos: <b>anuncio</b> del contrato → <b>presentación de ofertas</b> → <b>evaluación</b> y adjudicación a las ofertas más adecuadas
+    - <b>Planificación multiagente</b>: plan que detalla acciones futuras e interacciones
+      - <b>Centralizada</b>: agente coordinador recibe planes parciales, elimina conflictos y los combina
+      - <b>Distribuida</b>: cada agente tiene un modelo de los planes de los demás y se comunican hasta eliminar conflictos
+    - <b>Planeación global parcial</b>: integra organización, planificación y contratación; contratos = planes mantenidos conjuntamente
+    - <b>Negociación</b>: técnica en la que más se confía; acuerdo mutuamente aceptado
+      - <b>Competitiva</b>: objetivos independientes, no cooperativos a priori
+      - <b>Cooperativa</b>: objetivo común; MAS diseñado centralmente para un objetivo global único
+- Lenguajes de programación y herramientas
+  - Lenguajes <b>orientados a objetos</b> adecuados: agentes comparten encapsulación, herencia y paso de mensajes
+  - Agentes ≠ objetos: son <b>autónomos</b> (deciden si ejecutan una acción pedida) · comportamiento <b>flexible</b> · <b>hilo de control propio</b>
+  - Lenguajes orientados a agentes: estructura de agente + creencias, metas, planes, roles, normas
+    - Puramente <b>declarativo</b>: <span class='mono'>FLUX</span> · puramente <b>imperativo</b>: <span class='mono'>JACK</span> · <b>híbridos</b>: <span class='mono'>3APL</span>, <span class='mono'>Jason</span>
+    - Con entorno integrado de desarrollo: 3APL y JACK
+  - Plataformas: middleware para ejecución, comunicación y coordinación; algunas compatibles FIPA (JADE soporta distintos hardware, redes y arquitecturas)
+  - Interoperabilidad con software heredado vía Internet: <b>servicios web</b> (agentes como servicios web, consumo y composición) y <b>web semántica</b>
+- Aplicaciones
+  - Industriales (donde primero se experimentaron): control de procesos, diagnóstico, manufactura, logística, redes
+  - Gestión de información en Internet (buscar, filtrar) · comercio electrónico y procesos de negocio
+  - Tráfico y transporte: <b>OASIS</b>, control de tráfico aéreo basado en <b>BDI</b> (aeropuerto de Sídney)
+  - Telecomunicaciones · multi-robot: <b>FIRE</b> (mercado; coste = tiempo de recorrido), <b>MISUS</b> (rovers, planificación + aprendizaje máquina)
+  - Salud: gestión de pacientes, cuidado de mayores, información médica, soporte a la decisión
+- La FIPA
+  - Fundada en <b>1996</b>: asociación internacional sin ánimo de lucro para estándares de agentes software
+  - Principios: la estandarización no se centra en la mecánica interna de los agentes, sino en la <b>infraestructura y el lenguaje para la interoperabilidad abierta</b>
+  - Organización: Junta Directiva, <b>FAB</b> (Junta de arquitectura), <b>TCs</b> (comisiones técnicas), <b>WG</b> (grupos de trabajo), <b>SIGs</b> (interés especial)
+  - Más de 60 miembros de más de 20 países · tres ciclos: <b>FIPA 97, FIPA 98 y FIPA2000</b>
+  - Historia
+    - <b>1997</b>: FIPA 97, 7 partes (3 normativas + 4 informativas); adopta <b>ARCOL</b> (France Télécom) como base de <b>FIPA ACL</b> por su <b>semántica formal</b> (frente a KQML); <b>SL</b> como lenguaje de contenido
+      - Plataforma de agentes = <b>ACC</b> (canal de comunicación) + <b>AMS</b> (gestión) + <b>DF</b> (directorio facilitador); protocolo base <b>IIOP</b>
+    - <b>1998-1999</b>: movilidad, nuevos protocolos, seguridad; prueba de interoperabilidad (JADE, FIPA-OS, ComTec)
+    - <b>2000–2002</b>: arquitectura abstracta como modelo global; ciclo de vida preliminar → experimental → estándar; FIPA2000 y <i>bake-off</i> (JADE, FIPA-OS, Zeus); TC <b>X2S</b>; 25 especificaciones a estándar (56 %)
+    - <b>2003-2004</b>: AUML, seguridad, semántica; suspendida a finales de 2004
+    - <b>2005</b>: reincorporada como estándar del IEEE: <b>FIPA-IEEE</b>
+  - Logros: especificaciones de comunicación y middleware · arquitectura abstracta (reificación parcial en JAS, JSR82) · FIPA ACL + FIPA-SL + protocolos · JADE como plataforma líder de código abierto · Agentcities · <b>AUML</b>
