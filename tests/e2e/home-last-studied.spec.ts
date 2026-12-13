@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { BASE } from '../../src/data/site';
+import { openPeriodo } from './helpers';
 
 // E2E for the per-subject "last studied" indicator on the home (issue #57).
 
@@ -16,6 +17,7 @@ test('grading a test question stamps and shows the indicator', async ({ page }) 
   await page.locator('[data-grade-trigger]').click();
 
   await page.goto(`${BASE}/`);
+  await openPeriodo(page, '2026-1');
 
   const card = page.locator('a.doc-card[href$="/practica/si"]');
   await expect(card.locator('.doc-studied')).toBeVisible();
@@ -27,6 +29,7 @@ test('self-assessing a desarrollo question stamps and shows the indicator', asyn
   await page.locator('[data-dq]').first().locator('[data-dq-self="sabia"]').click();
 
   await page.goto(`${BASE}/`);
+  await openPeriodo(page, '2026-1');
 
   const card = page.locator('a.doc-card[href$="/practica/si"]');
   await expect(card.locator('.doc-studied')).toBeVisible();

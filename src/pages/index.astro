@@ -1,7 +1,8 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { meta } from '../data/asignaturas';
+import { meta, PERIODOS, PERIODO_ACTUAL } from '../data/asignaturas';
+import { groupCardsByPeriodo } from '../lib/home-groups';
 import { BASE, SITE_NAME, url } from '../data/site';
 
 const base = BASE;
@@ -19,6 +20,8 @@ interface Card {
   desc: string;
   tipo: 'practica' | 'teoria' | 'guia';
   accent: string;
+  /** Academic period of the subject (groups the home into sections). */
+  periodo: string;
   /** asignatura code, only set for `tipo: 'practica'` cards (drives the progress badge). */
   code?: string;
 }
@@ -49,6 +52,7 @@ for (const code of practicaCodes) {
     desc: `${parts.join(' y ')}, con corrección y respuestas modelo.`,
     tipo: 'practica',
     accent: m.accent,
+    periodo: m.periodo,
     code,
   });
 }
@@ -66,6 +70,7 @@ for (const code of esqCodes) {
     desc: `${n} temas en esquemas jerárquicos con la idea fuerza de cada uno.`,
     tipo: 'teoria',
     accent: m.accent,
+    periodo: m.periodo,
   });
 }
 
@@ -82,6 +87,7 @@ for (const code of guiaCodes) {
     desc: `${nCh} capítulos paginados${nQ ? ` + test de ${nQ} preguntas` : ''}.`,
     tipo: 'guia',
     accent: m.accent,
+    periodo: m.periodo,
   });
 }
 
@@ -96,22 +102,30 @@ for (const code of guiaCodes) {
     desc: 'Ejercicios de consultas tipo examen con validador en el navegador.',
     tipo: 'practica',
     accent: m.accent,
+    periodo: m.periodo,
     code: 'mongodb',
   });
 }
 
 cards.sort((a, b) => a.subject.localeCompare(b.subject, 'es') || a.tipo.localeCompare(b.tipo));
 
-const nSubjects = new Set(cards.map((c) => c.subject)).size;
+const groups = groupCardsByPeriodo(cards, PERIODOS, PERIODO_ACTUAL);
+const countLabel = (list: Card[]) =>
+  `${new Set(list.map((c) => c.subject)).size} asignaturas · ${list.length} documentos`;
+const currentGroup = groups.find((g) => g.current);
 ---
 
 <BaseLayout title={`${SITE_NAME} · Índice`}>
   <header class="hero">
     <h1>Material de estudio</h1>
     <p>Práctica tipo examen y esquemas por asignatura. Elige un documento para empezar.</p>
-    <span class="count">
-      <b>{nSubjects}</b> asignaturas · <b>{cards.length}</b> documentos
-    </span>
+    {
+      currentGroup && (
+        <span class="count">
+          <b>{currentGroup.label}</b> · {countLabel(currentGroup.cards)}
+        </span>
+      )
+    }
     <a class="repaso-link" href={url('/repaso')}>Repaso de fallos →</a>
   </header>
 
@@ -126,41 +140,57 @@ const nSubjects = new Set(cards.map((c) => c.subject)).size;
     <button class="filter-btn" type="button" data-filter="guia" aria-pressed="false">Guías</button>
   </div>
 
-  <section class="grid" aria-label="Documentos disponibles">
-    {
-      cards.map((c) => (
-        <a
-          class="doc-card"
-          href={c.href}
-          data-tipo={c.tipo}
-          data-asignatura={c.code}
-          style={`--c:${c.accent}`}
+  {
+    groups.map((g) => {
+      const Section = g.current ? 'section' : 'details';
+      const Head = g.current ? 'div' : 'summary';
+      return (
+        <Section
+          class:list={['periodo', { 'periodo-current': g.current }]}
+          data-periodo={g.id}
+          aria-labelledby={`periodo-${g.id}`}
         >
-          <div class="doc-head">
-            <span class="doc-badge" aria-hidden="true">
-              {c.sigla}
-            </span>
-            <span class="doc-headtext">
-              <span class="doc-subject">{c.subject}</span>
-              <span class="doc-title">{c.title}</span>
-            </span>
+          <Head class="periodo-head">
+            <h2 id={`periodo-${g.id}`}>{g.label}</h2>
+            <span class="periodo-count">{countLabel(g.cards)}</span>
+          </Head>
+          <div class="grid">
+            {g.cards.map((c) => (
+              <a
+                class="doc-card"
+                href={c.href}
+                data-tipo={c.tipo}
+                data-asignatura={c.code}
+                style={`--c:${c.accent}`}
+              >
+                <div class="doc-head">
+                  <span class="doc-badge" aria-hidden="true">
+                    {c.sigla}
+                  </span>
+                  <span class="doc-headtext">
+                    <span class="doc-subject">{c.subject}</span>
+                    <span class="doc-title">{c.title}</span>
+                  </span>
+                </div>
+                <p class="doc-desc">{c.desc}</p>
+                {c.tipo === 'practica' && <p class="doc-studied" hidden />}
+                <div class="doc-foot">
+                  <span class={`doc-type ${c.tipo}`}>
+                    <i class="tdot" aria-hidden="true" />
+                    {c.tipo === 'practica' ? 'Práctica' : c.tipo === 'guia' ? 'Guía' : 'Esquemas'}
+                  </span>
+                  {c.tipo === 'practica' && <span class="doc-progress" hidden />}
+                  <span class="doc-go" aria-hidden="true">
+                    Abrir →
+                  </span>
+                </div>
+              </a>
+            ))}
           </div>
-          <p class="doc-desc">{c.desc}</p>
-          {c.tipo === 'practica' && <p class="doc-studied" hidden />}
-          <div class="doc-foot">
-            <span class={`doc-type ${c.tipo}`}>
-              <i class="tdot" aria-hidden="true" />
-              {c.tipo === 'practica' ? 'Práctica' : c.tipo === 'guia' ? 'Guía' : 'Esquemas'}
-            </span>
-            {c.tipo === 'practica' && <span class="doc-progress" hidden />}
-            <span class="doc-go" aria-hidden="true">
-              Abrir →
-            </span>
-          </div>
-        </a>
-      ))
-    }
-  </section>
+        </Section>
+      );
+    })
+  }
 
   <p class="empty" hidden role="status">No hay documentos de este tipo.</p>
 
@@ -194,6 +224,31 @@ const nSubjects = new Set(cards.map((c) => c.subject)).size;
   const cards = Array.from(document.querySelectorAll<HTMLElement>('.doc-card'));
   const empty = document.querySelector<HTMLElement>('.empty');
   const validFilters = new Set(btns.map((b) => b.dataset.filter));
+  const sections = Array.from(document.querySelectorAll<HTMLElement>('.periodo'));
+  const pastSections = Array.from(document.querySelectorAll<HTMLDetailsElement>('details.periodo'));
+
+  // Past semesters are collapsible (issue #85); remember the user's choice
+  // per period. Opening triggered by a filter is flagged `data-auto` so it is
+  // not persisted as if the user had clicked.
+  const openKey = (d: HTMLDetailsElement) => `plancha:home:open:${d.dataset.periodo}`;
+  pastSections.forEach((d) => {
+    try {
+      d.open = localStorage.getItem(openKey(d)) === '1';
+    } catch {
+      // localStorage unavailable — keep the default (collapsed).
+    }
+    d.addEventListener('toggle', () => {
+      if (d.dataset.auto) {
+        delete d.dataset.auto;
+        return;
+      }
+      try {
+        localStorage.setItem(openKey(d), d.open ? '1' : '0');
+      } catch {
+        // localStorage unavailable — nothing to persist.
+      }
+    });
+  });
 
   // Per-subject accumulated-progress badge (issue #50): reads the same
   // `plancha:stats:<asignatura>` state the practica panel shows, so cards with
@@ -235,6 +290,22 @@ const nSubjects = new Set(cards.map((c) => c.subject)).size;
       if (match) shown++;
     });
     if (empty) empty.hidden = shown > 0;
+
+    // Hide sections left without cards; if only past semesters have matches,
+    // open them so the results are not hidden behind a collapsed section.
+    const visibleIn = (el: HTMLElement) => el.querySelectorAll('.doc-card:not([hidden])').length;
+    sections.forEach((sec) => (sec.hidden = visibleIn(sec) === 0));
+    const currentHasMatches = sections.some(
+      (sec) => sec.classList.contains('periodo-current') && !sec.hidden,
+    );
+    if (!currentHasMatches) {
+      pastSections.forEach((d) => {
+        if (!d.hidden && !d.open) {
+          d.dataset.auto = '1';
+          d.open = true;
+        }
+      });
+    }
   }
 
   // Same pattern as `syncUrl()` in buscar.astro: keep the active filter
@@ -402,6 +473,64 @@ const nSubjects = new Set(cards.map((c) => c.subject)).size;
     color: #fff;
     background: var(--site-accent);
     border-color: var(--site-accent);
+  }
+  .periodo + .periodo {
+    margin-top: 2rem;
+  }
+  .periodo[hidden] {
+    display: none;
+  }
+  .periodo-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.3rem 1rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid var(--site-line);
+  }
+  .periodo-head h2 {
+    font-size: 1.1rem;
+    font-weight: 750;
+    letter-spacing: -0.01em;
+  }
+  .periodo-count {
+    font-size: 0.8rem;
+    color: var(--site-muted);
+  }
+  summary.periodo-head {
+    cursor: pointer;
+    list-style: none;
+    border-radius: 10px;
+  }
+  summary.periodo-head::-webkit-details-marker {
+    display: none;
+  }
+  summary.periodo-head h2::before {
+    content: '';
+    display: inline-block;
+    width: 0.5em;
+    height: 0.5em;
+    margin-right: 0.55em;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: translateY(-0.12em) rotate(-45deg);
+    transition: transform 0.15s ease;
+  }
+  details[open] > summary.periodo-head h2::before {
+    transform: translateY(-0.25em) rotate(45deg);
+  }
+  summary.periodo-head:hover h2 {
+    color: var(--site-accent);
+  }
+  details:not([open]) > summary.periodo-head {
+    margin-bottom: 0;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    summary.periodo-head h2::before {
+      transition: none;
+    }
   }
   .grid {
     display: grid;
