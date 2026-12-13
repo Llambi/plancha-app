@@ -1,0 +1,73 @@
+---
+asignatura: aamd
+tema: T4
+num: "4"
+titulo: "Árboles de decisión"
+clave: "Los árboles se construyen <b>top-down</b> eligiendo en cada nodo el atributo que más reduce la heterogeneidad: <b>ganancia de información</b> (ID3), <b>proporción de ganancia</b> (C4.5) o <b>índice de Gini</b>; la <b>poda</b> combate el sobreajuste."
+orden: 4
+---
+
+- Introducción
+  - Ejemplo clásico de Quinlan (1985): «jugar al aire libre» según variables sencillas de medir
+  - Elementos del árbol
+    - <b>Nodo raíz</b>: nodo inicial, determinado por uno de los factores de la base de datos
+    - <b>Nodos internos</b>: ni comienzo ni final; muchos ⇒ estructura muy compleja
+    - <b>Nodo terminal</b> (hoja): valor de la clasificación final
+    - <b>Ramas</b>: las decisiones que llevan de un nodo a otro («sí»/«no»)
+  - Variables de entrada categóricas o también continuas
+  - Esquema genérico de construcción
+    - Si todos los elementos del nodo son de la misma clase → devolver la clase
+    - Si no: mejor variable para particionar → particionar → nuevo nodo → una rama por cada división
+  - Enfoque general: elegir algoritmo → preparar datos (ID3 requiere <b>atributos categóricos</b>) → análisis inicial (visualización) → entrenamiento → prueba/validación en datos no usados
+  - Características de los árboles de clasificación
+    - <b>Ventajas</b>: fácil entender cómo se clasifica · interpretables por diferentes áreas sin conocimiento técnico · fácilmente comparables · analizan las consecuencias de una alternativa
+    - <b>Desventajas</b>: reglas muy <b>sensibles a pequeños cambios</b> en los datos · no es fácil elegir un árbol óptimo · requieren bastantes datos · tienden al <b>sobreajuste</b> (<i>overfitting</i>)
+    - <b>Limitaciones</b>: recalibrar con frecuencia si los datos no son consistentes temporalmente · no permiten maximizar un valor objetivo
+- Algoritmo ID3
+  - <b>John Ross Quinlan, 1983</b>; <i>induction decision trees</i>
+  - Construcción <b>top-down</b> → familia <b>TDIDT</b> (<i>top-down induction of decision trees</i>)
+  - Objetivo: árbol que explique cada instancia de la forma <b>más compacta</b> posible a partir de una tabla de inducción
+  - Selección de atributos: teoría de la información → <b>entropía</b> (mide la heterogeneidad) → <b>ganancia de información</b>
+    - <span class='mono'>Entropía(E) = Σ −p_i · log2 p_i</span>
+    - <span class='mono'>Ganancia(E,A) = Entropía(E) − Σ_{v∈Va} |E_v|/|E| · Entropía(E_v)</span>
+    - Se eligen en cada ramificación las variables que más minimizan la entropía
+  - Ejemplo «Jugar al aire libre»: Entropía(E) = 0,94; ganancias: <b>ambiente 0,247</b> · humedad 0,151 · viento 0,048 · temperatura 0,029 → raíz = <b>ambiente</b> (3 ramas)
+    - Rama «nublado»: todos «sí» (entropía 0) → nodo hoja
+  - Parada: todos los ejemplos de la misma clase, o todos los atributos ya en el camino, o no quedan ejemplos
+  - Pseudocódigo
+    - Todos de la clase C → hoja etiquetada C
+    - Lista de atributos vacía → hoja con la <b>clase más numerosa</b>
+    - Si no: seleccionar el atributo A que mejor particiona E, borrarlo de la lista y, para cada valor V, crear rama con el subconjunto E_v
+    - E_v vacío → hoja con la clase mayoritaria en E; si no, inducir el árbol recursivamente
+- Algoritmo C4.5
+  - <b>Quinlan, 1993</b>; extensión natural de ID3; conocido como <b>clasificador estadístico</b>
+  - Mejoras respecto a ID3
+    - Gestión de <b>valores faltantes</b>: se ignoran, solo cuentan los registros con valor
+    - Trabaja con <b>datos continuos</b>: los divide en rangos según los valores del entrenamiento
+    - Mejor <b>eficiencia computacional</b>
+    - <b>Poda</b> tras la construcción del árbol
+    - Selección de atributos con la <b>proporción de ganancia</b>
+  - Pseudocódigo (R: atributos no clasificadores · C: atributo clasificador · S: entrenamiento)
+    - S vacío → nodo con valor Falla · mismo valor de C → un único nodo · R vacío → valor más frecuente (habrá errores)
+    - Si no: D = atributo con mayor proporción de ganancia → un arco por valor d_j → recursión con <span class='mono'>R − {D}</span>
+  - Estadística poco robusta pero buenos resultados en la práctica
+  - Valida con los <b>mismos datos de entrenamiento</b> (no un conjunto separado)
+    - Tasa de error de un nodo <span class='mono'>e/N</span> → estimación <b>optimista</b> y sesgada
+    - <b>Poda pesimista</b>: penaliza la tasa de error tomando el <b>límite superior</b> del intervalo de confianza
+    - Por defecto confianza <span class='mono'>c = 0,25</span> (<span class='mono'>z = 0,68</span>) (Witten y Frank, 2005)
+    - Con muchos datos, la estimación pesimista se acerca al error observado (Mitchell, 1997)
+- Sobreentrenamiento y poda
+  - <b>Sobreajuste</b>: reglas que funcionan muy bien en entrenamiento pero no generalizan a nuevos datos
+    - Definición: hipótesis H se ajusta mejor que H' a los datos de entrenamiento, pero H' se ajusta mejor a todas las instancias (entrenamiento + futuras)
+  - <b>Prepoda</b>: detiene el crecimiento del árbol antes de que se ajuste demasiado
+  - <b>Pospoda</b>: deja crecer el árbol y luego poda; <b>la más utilizada</b> en la práctica
+  - Podar un nodo: eliminar sus ramas y convertirlo en hoja con la clase mayoritaria; se decide con medidas estadísticas (ramas menos fiables)
+  - <b>Validación cruzada</b> (<i>cross-validation</i>): datos de entrenamiento (generar el árbol) + datos de validación (precisión sobre datos futuros)
+    - Habitual para determinar el <b>tamaño del árbol</b>; al crecer descontroladamente baja la capacidad de generalización
+- Criterios de selección de atributos
+  - <b>Ganancia de información</b> (entropía) → ID3
+  - <b>Índice de Gini</b>: impureza de los datos; <span class='mono'>Gini(E) = 1 − Σ p_i²</span>
+    - Se calcula para cada nodo resultante de cada atributo; se elige el que <b>maximiza la reducción de impureza</b>
+  - <b>Proporción de ganancia</b> → <b>C4.5</b>
+    - <span class='mono'>Proporción de Ganancia(E,A) = Ganancia de Información(E,A) / Información de la División(E,A)</span>
+    - <span class='mono'>Información de la División(E,A) = −Σ |E_i|/|E| · log2 |E_i|/|E|</span>

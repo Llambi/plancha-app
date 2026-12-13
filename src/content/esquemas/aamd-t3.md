@@ -1,0 +1,81 @@
+---
+asignatura: aamd
+tema: T3
+num: "3"
+titulo: "Exploración y preprocesamiento de datos"
+clave: "Antes de modelar hay que <b>evaluar la calidad de los datos</b> (incompletos, ruidosos, inconsistentes), transformarlos (normalización, discretización) y explorarlos con <b>descriptores estadísticos</b>, correlaciones y gráficos; el <b>ACP</b> reduce dimensiones cuando las variables están correlacionadas."
+orden: 3
+---
+
+- Tratamiento de datos
+  - Evaluar la calidad cuando los datos «llegan» (especialmente los <b>externos</b>) → evitar conclusiones erróneas
+  - Fuentes: datos <b>externos</b> (observados directamente) → combinados originan los datos <b>internos</b> → análisis → información de valor
+  - Problemas de calidad prioritarios
+    - <b>Incompletos</b>: atributos sin valor (<i>missed values</i>)
+    - <b>Ruidosos</b>: valores erróneos (usuario, valores por defecto de un formulario, errores de transmisión)
+    - <b>Inconsistentes</b>: discrepancias (p. ej. distintos formatos de fecha)
+  - Comprobaciones (Han, Kamber y Pei, 2012): tipo y rango de cada atributo · simetría · tendencias centrales · rango y dispersión · inconsistencias · identificación consistente de <i>missing</i>
+  - <b>Redundancia</b>: un atributo se extrae de otro → se detecta con <b>análisis de correlación</b>; más redundancia ⇒ más posibles inconsistencias
+  - La calidad necesaria depende de la finalidad (p. ej. un 10 % de datos incorrectos puede imposibilitar o no el análisis; algoritmos robustos frente al ruido)
+  - Algoritmo adecuado a los datos: no usar regresión lineal si los datos no se aproximan a un modelo lineal
+- Tratamiento en el flujo de análisis
+  - Recolección (<i>big data</i>) → limpieza (<i>missing</i>, agrupación, pretratamiento) y análisis → datos ordenados para analizar
+  - Proceso <b>iterativo</b>; eliminar datos inconsistentes (mal recogidos, errores de medición) que añaden ruido
+  - Asignación de <i>missing</i>: técnicas simples como asignar el <b>valor más frecuente, el valor medio o la moda</b>
+- Tipos de datos
+  - <b>Nominales</b> (categóricos): nombres o símbolos (color, marca); un número sin cantidad medible (DNI) es nominal
+  - <b>Numéricos</b>: enteros o reales que indican una <b>medida o cantidad</b> (edad)
+  - <b>Binarios</b>: dos valores; particularización de los nominales (1/0, TRUE/FALSE, <i>booleanos</i>)
+  - <b>Ordinales</b>: valores con un cierto orden (escala «muy en desacuerdo» … «muy de acuerdo»)
+  - <b>Texto</b> e <b>imágenes</b>
+  - El preprocesamiento ocupa una parte significativa del tiempo de análisis
+- Transformaciones de datos
+  - <b>Normalización</b>: acotar las medidas a un rango más comprensible
+    - <b>z-Score</b>: <span class='mono'>v' = (v − Ā) / σ_A</span> (observación, media y desviación típica)
+    - <b>Mini-max</b>: <span class='mono'>v' = (v − min_A)/(max_A − min_A) · (max_A' − min_A') + min_A'</span>
+  - <b>Discretización</b>: de datos continuos a una variable discreta (representación más comprensible)
+  - Agrupar categorías en una unidad mayor (comarcas → provincia)
+- Variables continuas: descriptores estadísticos
+  - Ausentes: suprimir el objeto o sustituir por un valor calculado (media o mediana)
+  - Cuidado: hay <i>outliers</i> por ruido y <i>outliers</i> reales que hay que considerar
+  - Tendencia central
+    - <b>Media</b> aritmética: sensible a valores extremos (ej. «Foros»: 13,4 con ruido vs 9,7 sin él)
+    - <b>Mediana</b>: valor central de los datos ordenados (par → media de los dos centrales); <b>menos afectada por <i>outliers</i></b> (ej.: 8 en ambos casos)
+  - Dispersión
+    - <b>Varianza</b> y <b>desviación estándar</b> (varianza = desviación²); solo si se usa la media como tendencia central; un dato no debería sobrepasar varias veces la desviación estándar
+    - <b>Rango</b>: máximo − mínimo (ej.: 18 − 2 = 16)
+  - <b>Cuantiles</b>: dividen las instancias ordenadas en grupos de igual tamaño; cuantil de orden <span class='mono'>r</span> deja una proporción <span class='mono'>r</span> por debajo y <span class='mono'>1−r</span> por encima
+    - <b>Cuartiles</b> (4-cuantiles): órdenes 0,25 – 0,50 – 0,75
+    - <b>Percentiles</b> (100-cuantiles)
+    - Mediana = 2-cuantil = cuantil 0,5 = percentil 50
+    - No existe un método único de cálculo (promediar o tomar la instancia superior)
+    - <b>IQR</b> (rango intercuartil) = Q3 − Q1: contiene la mitad central de las instancias
+  - Distribución <b>simétrica</b> (media = mediana, p. ej. normal) → la desviación estándar es buen indicador
+  - Distribución <b>asimétrica</b> → usar la <b>mediana</b>; conocer mediana, Q1, Q3, mínimo y máximo
+  - Mediana y cuartiles aplicables también a atributos <b>ordinales</b>
+- Variables categóricas (análisis univariable)
+  - Frecuencia <b>absoluta</b> <span class='mono'>Fi</span>: nº de veces que aparece el valor; suma = <span class='mono'>N</span>
+  - Frecuencia <b>relativa</b> <span class='mono'>fi</span> = absoluta / <span class='mono'>N</span>
+  - Frecuencia absoluta <b>acumulada</b> <span class='mono'>Ni</span> · frecuencia relativa acumulada = <span class='mono'>Ni</span> / <span class='mono'>N</span>
+- Medidas de correlación
+  - Útiles a nivel descriptivo y en el cálculo de parámetros de modelos predictivos
+  - <b>Pearson</b> (correlación lineal, <span class='mono'>r</span>): cerca de 1 → positiva; cerca de −1 → negativa
+    - Población: <span class='mono'>ρ = σ_XY / (σ_X σ_Y)</span> (producto de desviaciones típicas en el denominador)
+    - Interpretación geométrica: <span class='mono'>r = cos(α)</span>
+  - Variables categóricas
+    - <b>Chi-cuadrado</b>: mide la intensidad de la relación de las variables observadas; <b>0 = independencia total</b>; se contrasta con las tablas de Chi-cuadrado
+    - <b>V de Cramer</b>: basada en Chi-cuadrado, <b>independiente del tamaño de la muestra</b>; <span class='mono'>V = √(χ² / (n(min[r,c] − 1)))</span>; 0 = sin relación, cercano a 1 = relación
+- Representaciones gráficas habituales
+  - Continuas: <b><i>boxplot</i></b> (mediana y rango de dispersión) · <b>histograma</b> (distribución, dispersión, rangos frecuentes)
+  - Categóricas: <b>diagrama de sectores</b> (<i>pie chart</i>) · <b>diagrama de barras</b>
+  - Texto: frecuencia de aparición de conceptos y su interrelación
+  - Imágenes: composición a nivel de píxeles; <i>deep learning</i>
+- Análisis multivariante: Análisis en Componentes Principales (<b>ACP</b>)
+  - Reducir o proyectar la información a un espacio de <b>menor dimensión</b> (también para construir un indicador)
+  - Efectivo cuando la <b>correlación entre variables es alta</b>
+  - Modelo <span class='mono'>Y = XT</span> con vectores de salida <span class='mono'>Y</span> <b>no correlacionados</b> → análisis espectral (vectores y valores propios)
+  - Teorema (vectores propios normalizados de la matriz de covarianzas <span class='mono'>S</span>)
+    - Las variables compuestas son las <b>componentes principales</b>
+    - Sus varianzas son los <b>valores propios</b> de <span class='mono'>S</span>; las componentes están <b>incorrelacionadas</b>
+    - Cada componente contribuye con su valor propio <span class='mono'>λ</span> a la variación total <span class='mono'>tr(S)</span> = suma de todos los <span class='mono'>λ</span>
+    - La suma de los <span class='mono'>n</span> primeros <span class='mono'>λ</span> = porcentaje de variabilidad explicada
