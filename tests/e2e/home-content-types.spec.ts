@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { BASE } from '../../src/data/site';
+import { openPeriodo } from './helpers';
 
 // E2E for distinguishing paginated guides from esquemas on the home page
 // (issue #30). SOA is the only subject with a `guia/` (paginated guide).
@@ -42,6 +43,7 @@ test('the "Práctica" filter keeps showing the same cards as before', async ({ p
 // hint adds nothing and only makes the accessible name longer/noisier.
 test('a card\'s accessible name excludes the decorative "Abrir →" hint', async ({ page }) => {
   await page.goto(`${BASE}/`);
+  await openPeriodo(page, '2026-1');
 
   const card = page.locator('.doc-card', { hasText: 'Guía de estudio' });
   await expect(card).not.toHaveAccessibleName(/Abrir/);
