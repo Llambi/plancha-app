@@ -20,7 +20,7 @@ function frontmatter(file: string): Record<string, string> {
 
 const esquemas = readdirSync(join(CONTENT, 'esquemas'))
   .filter((f) => f.endsWith('.md'))
-  .map((f) => ({ file: f, ...frontmatter(join(CONTENT, 'esquemas', f)) }));
+  .map((f): Record<string, string> => ({ file: f, ...frontmatter(join(CONTENT, 'esquemas', f)) }));
 
 describe('esquemas del 2º semestre 2026', () => {
   for (const [code, n] of Object.entries(TEMAS)) {
