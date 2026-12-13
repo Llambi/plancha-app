@@ -37,8 +37,15 @@ docker compose down
 
 - **Astro, output `static`.** Shared shell in `src/layouts/BaseLayout.astro`
   (topbar, light/dark theme via `localStorage('site-theme')`, `--site-*` tokens,
-  a11y). All pages extend it. Per-subject metadata (name, accent) in
+  a11y). All pages extend it. Per-subject metadata (name, accent, `periodo`) in
   `src/data/asignaturas.ts`.
+- **Home grouped by semester** (issue #85): each subject has a `periodo`
+  (`PERIODOS` lists them, most recent first). `PERIODO_ACTUAL` is shown first and
+  always open; every other period is a collapsible `<details>` whose open state
+  is kept in `localStorage('plancha:home:open:<periodo>')`. Grouping logic is the
+  pure `groupCardsByPeriodo` in `src/lib/home-groups.ts`. **New semester** = add
+  the period to `PERIODOS`, register its subjects with that `periodo`, and point
+  `PERIODO_ACTUAL` at it — no page edits.
 - **Content Collections** (`src/content/config.ts`, Zod-validated):
   - `esquemas/` — Markdown; frontmatter (`asignatura, tema, num, titulo, clave, orden`) + body = nested Markdown lists (the tree). Rendered by `EsquemaTree`.
   - `test/` — one YAML file per subject; array of questions

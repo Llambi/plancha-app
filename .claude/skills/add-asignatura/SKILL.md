@@ -23,7 +23,11 @@ existe**. Si el código ya existe, no uses esta skill: ve directo a `add-exam` o
   pública (`/practica/<code>`, `/esquemas/<code>`, `/guia/<code>`).
 - **`nombre`**: nombre completo de la asignatura (español, visible en el sitio).
 - **`sigla`**: 2–4 letras para el badge (p. ej. `BD`).
-- **`accent`**: color de acento en hex `#rrggbb`.
+- **`accent`**: color de acento en hex `#rrggbb`, con contraste **≥ 4.5:1 con
+  blanco** (texto blanco sobre el acento; lo comprueba `tests/unit/asignaturas.test.ts`).
+- **`periodo`**: semestre al que pertenece (id de `PERIODOS`, p. ej. `2026-2`). Si
+  es un semestre nuevo, añádelo a `PERIODOS` y, si es el que se estudia ahora,
+  apunta `PERIODO_ACTUAL` a él (la portada agrupa por periodo).
 
 ## 2. Cambios (los dos, obligatorios)
 
@@ -32,7 +36,7 @@ existe**. Si el código ya existe, no uses esta skill: ve directo a `add-exam` o
 Añade una entrada al objeto `ASIGNATURAS`:
 
 ```ts
-<code>: { code: '<code>', nombre: '<nombre>', sigla: '<SIGLA>', accent: '#rrggbb' },
+<code>: { code: '<code>', nombre: '<nombre>', sigla: '<SIGLA>', accent: '#rrggbb', periodo: '<periodo>' },
 ```
 
 ### b) Enum Zod — `src/content/config.ts`
@@ -41,7 +45,7 @@ Añade `'<code>'` al enum `asignatura` (es la línea
 `const asignatura = z.enum([...])`):
 
 ```ts
-const asignatura = z.enum(['dar', 'soa', 'si', 'cl', 'mongodb', '<code>']);
+const asignatura = z.enum(['dar', 'soa', 'si', 'cl', 'mongodb', /* … */ '<code>']);
 ```
 
 ## 3. Verificación
