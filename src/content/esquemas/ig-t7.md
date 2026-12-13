@@ -1,0 +1,72 @@
+---
+asignatura: ig
+tema: T7
+num: "7"
+titulo: "Texturas"
+clave: "Una <b>textura</b> es una imagen aplicada sobre una superficie para añadir detalle sin aumentar la geometría. Cada vértice lleva <b>coordenadas UV</b> (0–1), que se <b>interpolan</b> en la rasterización; el fragment shader consulta la textura (<code>sampler2D</code> + <code>texture()</code>). <b>Wrapping</b> y <b>filtrado</b> controlan su aspecto."
+orden: 7
+---
+
+- ¿Qué es una textura?
+  - Imagen aplicada sobre la superficie de un objeto 3D para <b>añadir detalle visual sin aumentar la complejidad geométrica</b>
+    - Intuitivamente, una "pegatina"; OpenGL la usa para determinar el color de los fragmentos
+  - Ventajas
+    - Mucho detalle sin incrementar excesivamente la geometría
+    - Representar <b>materiales complejos</b> eficientemente
+    - <b>Reutilizar una geometría</b> con distintas apariencias
+    - Mayor realismo
+  - También pueden almacenar: iluminación, relieves aparentes, transparencias, reflejos, sombras…
+  - Uso básico del tema: imagen 2D que determina el <b>color visible</b> de la superficie
+- Coordenadas UV (coordenadas de textura)
+  - Correspondencia entre los <b>vértices</b> y posiciones de la <b>imagen</b>
+  - <b>U</b> = horizontal, <b>V</b> = vertical (también <b>S</b> y <b>T</b>)
+  - No son posiciones espaciales de la escena: solo posiciones dentro de la textura
+  - Normalizadas entre <b>0 y 1</b>
+    - U = 0 izquierda · U = 1 derecha · V = 0 <b>inferior</b> · V = 1 superior
+    - Ej.: triángulo con UV (0, 0), (1, 0) y (0,5, 1,0)
+  - Rangos
+    - Exactamente <b>[0,1]</b> → una <b>copia completa</b> de la textura
+    - Subregión de [0,1] → solo una región de la textura
+    - Fuera de [0,1] (&gt; 1 o &lt; 0) → depende del <b>wrapping</b>
+  - Son un <b>atributo de vértice</b> más (junto a posición y color) en el VBO
+  - OpenGL las <b>interpola automáticamente</b> en la rasterización: basta definirlas en los vértices
+- Pipeline de texturizado
+  - Los vértices almacenan UV → se envían al vertex shader → se interpolan en la rasterización → el fragment shader consulta la textura → se calcula el color final
+  - Vertex shader
+    - <code>layout (location = 2) in vec2 a_uv;</code> · <code>out vec2 v_uv;</code> · <code>v_uv = a_uv;</code>
+    - <b>No modifica</b> las UV: solo las transmite
+  - Fragment shader
+    - <code>sampler2D</code>: representa una <b>textura 2D almacenada en la GPU</b> (<code>uniform sampler2D textureSampler;</code>)
+    - <code>texture(textureSampler, v_uv)</code> devuelve el color en esa posición
+  - Color final
+    - Solo colores interpolados de los vértices · solo textura · o una <b>combinación</b>
+    - <code>FragColor = texture(textureSampler, v_uv) * vec4(v_color, 1.0);</code> → la textura aporta el detalle y el color modifica la tonalidad
+    - El fragment shader <b>calcula</b> el color combinando fuentes (textura, color, iluminación, otras texturas)
+- Carga de texturas desde Python
+  - <b>Objeto textura</b>: imagen + parámetros de filtrado + modos de repetición + otra información
+  - Pasos: leer imagen → crear objeto textura → asociarlo → transferir a la GPU → configurar parámetros
+  - <b>Pillow</b>: <code>Image.open(...)</code> → <code>convert("RGBA")</code> → <code>tobytes()</code>
+    - Se instala con <code>pip install pillow</code> pero se importa <code>from PIL import Image</code> (compatibilidad con la antigua PIL)
+  - <code>glGenTextures(1)</code> crea · <code>glBindTexture(GL_TEXTURE_2D, texture)</code> activa/selecciona
+  - <code>glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA, width, height, 0, GL_RGBA, GL_UNSIGNED_BYTE, image_data)</code>: copia la imagen de la memoria principal a la <b>GPU</b>
+    - Primer 0: no se usan mipmaps · segundo 0: parámetro heredado, sin uso · <code>GL_UNSIGNED_BYTE</code>: tipo de cada componente
+- Parámetros de las texturas (<code>glTexParameteri</code>)
+  - <b>Wrapping</b> (modos de repetición): comportamiento fuera de (0, 1) (suelos de baldosas, paredes de ladrillo, terrenos)
+    - <code>GL_REPEAT</code>: repite la textura
+    - <code>GL_MIRRORED_REPEAT</code>: repite con cada copia <b>reflejada especularmente</b>
+    - <code>GL_CLAMP_TO_EDGE</code>: no repite; usa el color del <b>borde más próximo</b>
+    - Por eje: <code>GL_TEXTURE_WRAP_S</code> (horizontal) y <code>GL_TEXTURE_WRAP_T</code> (vertical)
+  - <b>Filtrado</b> (texture filtering)
+    - <b>Texel</b> (texture element) = píxel de la imagen de textura (píxeles → imagen en pantalla; texels → textura)
+    - Necesario porque la textura no se muestra a su tamaño original (reducida si el objeto está lejos, tamaños distintos)
+    - <code>GL_LINEAR</code>: combina <b>texels vecinos</b> → transiciones suaves, menos pixelado, aspecto continuo; posible pérdida de nitidez al ampliar mucho
+    - <code>GL_NEAREST</code>: usa el <b>texel más cercano</b> → aspecto <b>pixelado</b>, bordes bruscos; adecuado para retro, pixel art, estilo Minecraft
+    - <code>GL_TEXTURE_MIN_FILTER</code>: cuando la textura se <b>reduce</b> · <code>GL_TEXTURE_MAG_FILTER</code>: cuando se <b>amplía</b>
+- Ejemplo práctico 7.1: cubos texturizados
+  - Basado en el ejemplo 5.1; nuevo directorio <code>textures</code> y módulo <code>common/textures.py</code>
+  - Imágenes cuadradas de tamaño <b>potencia de dos</b> (128×128, 256×256, 512×512): no obligatorio en OpenGL actual, pero práctica habitual
+  - <code>textures.py</code>: carga con Pillow, convierte a RGBA, <b>invierte verticalmente</b> la imagen (sistema UV de OpenGL), crea objetos textura, configura wrapping/filtrado y transfiere a la GPU
+  - Vértice = posición (x, y, z) + color (r, g, b) + UV (u, v) → <code>create_textured_cube()</code> en <code>cube.py</code>
+  - Shaders <code>basic_texture.vert</code> / <code>basic_texture.frag</code>
+  - <code>load_texture(ruta, wrapping=GL_REPEAT, filtering=GL_LINEAR)</code> (madera) y <code>filtering=GL_NEAREST</code> (baldosines)
+  - Antes de dibujar cada cubo: <code>glActiveTexture(GL_TEXTURE0)</code> + <code>glBindTexture(GL_TEXTURE_2D, textura)</code>

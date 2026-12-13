@@ -1,0 +1,87 @@
+---
+asignatura: ig
+tema: T2
+num: "2"
+titulo: "Pipeline programable y primer render"
+clave: "En OpenGL moderno nada está predefinido: hay que crear <b>ventana + contexto</b>, escribir al menos un <b>vertex shader</b> y un <b>fragment shader</b> en GLSL, subir los datos a un <b>VBO</b>, describirlos con un <b>VAO</b> y lanzar la <b>llamada de dibujo</b>."
+orden: 2
+---
+
+- Primera ventana y contexto OpenGL (GLFW)
+  - <b>GLFW no forma parte de OpenGL</b>: capa auxiliar que crea ventanas, gestiona eventos (teclado, ratón) y da acceso al contexto
+  - Pasos
+    - Paso 1 · Inicializar: <code>glfw.init()</code> (si falla, excepción)
+    - Paso 2 · Configurar el contexto <b>antes</b> de crear la ventana: <code>glfw.window_hint(...)</code> → OpenGL <b>3.3</b> y <code>OPENGL_CORE_PROFILE</code>
+      - El <b>perfil core</b> elimina el pipeline fijo y obliga a usar shaders
+    - Paso 3 · Crear ventana: <code>glfw.create_window(ancho, alto, título, None, None)</code> (los dos últimos: opciones avanzadas como compartir contexto)
+    - Paso 4 · Activar contexto: <code>glfw.make_context_current(window)</code> → las operaciones OpenGL afectan a esa ventana
+    - Paso 5 · Bucle de renderizado
+    - Paso 6 · Liberar recursos: <code>glfw.terminate()</code>
+  - <b>Contexto</b>: almacena el <b>estado</b> de OpenGL (configuraciones activas, buffers, shaders, texturas y sus relaciones)
+    - OpenGL = <b>máquina de estados</b>: las configuraciones permanecen activas hasta que se cambian explícitamente
+  - Bucle de renderizado: cada iteración produce un <b>fotograma</b>
+    - <code>glfw.window_should_close(window)</code> controla la salida
+    - <code>glClearColor(...)</code> define el color de fondo · <code>glClear(GL_COLOR_BUFFER_BIT)</code> limpia el búfer de color
+    - <code>glfw.poll_events()</code> procesa eventos · <code>glfw.swap_buffers(window)</code> intercambia búferes
+  - <b>Doble búfer</b>: evita el <b>parpadeo</b>/artefactos
+    - <b>Frontal</b>: muestra la imagen · <b>trasero</b>: recibe los comandos de dibujo · al terminar se intercambian
+  - Contexto activo ≠ poder dibujar: hay que definir explícitamente datos y comportamiento del pipeline
+- El pipeline gráfico: visión general
+  - Transforma geometría 3D <span class='mono'>(x, y, z)</span> en <b>píxeles 2D</b>; etapas especializadas ejecutadas en paralelo en la GPU
+  - <b>Shaders</b>: pequeños programas que corren en paralelo en la GPU; programables en <b>GLSL</b> (OpenGL Shading Language)
+  - Entrada: conjunto de <b>vértices</b> con <b>atributos</b> (posición, color, normales, coordenadas de textura)
+  - Etapas
+    - <b>Vertex shader</b>: recibe un vértice; principal función = <b>transformar su posición</b> a <b>NDC</b> (coordenadas normalizadas); puede operar sobre otros atributos
+    - <b>Ensamblado de primitivas</b> (Primitive/Shape Assembly): agrupa vértices en primitivas según la llamada de dibujo
+      - <code>GL_POINTS</code>: cada vértice un punto
+      - <code>GL_TRIANGLES</code>: cada 3 vértices un triángulo
+      - <code>GL_LINE_STRIP</code>: línea continua
+      - Misma lista de vértices → resultados distintos según la primitiva
+    - <b>Geometry shader</b> (<b>opcional</b>): recibe una primitiva y puede generar nuevas
+    - <b>Rasterización</b>: primitivas → <b>fragmentos</b>; los atributos se <b>interpolan</b> automáticamente
+      - Fragmento = <b>candidato a píxel</b> (puede descartarse después)
+    - <b>Recorte (clipping)</b>: antes del fragment shader, elimina lo que queda fuera de la región visible (rendimiento)
+    - <b>Fragment shader</b>: calcula el <b>color final de cada fragmento</b> (luces, sombras, materiales); cada fragmento se procesa independientemente
+    - <b>Pruebas y mezcla</b>: test de <b>profundidad</b> y transparencia (<b>alpha</b>) → <b>blending</b> con lo ya renderizado
+      - El color del fragment shader puede no coincidir con el color final del píxel
+  - <b>Obligatorio</b> definir al menos <b>vertex shader + fragment shader</b> (la GPU no da implementación por defecto)
+- Primer render: un triángulo
+  - Hay que especificar: comportamiento (shaders), datos (vértices) y cómo interpretarlos
+  - Paso 1 · Shaders (GLSL, <code>#version 330 core</code>)
+    - Vertex shader: se ejecuta <b>una vez por vértice</b>; entrada <code>layout (location = 0) in vec3 a_position</code>; salida predefinida <code>gl_Position = vec4(a_position, 1.0)</code>
+      - <code>vec3</code>/<code>vec4</code>: vectores de 3/4 elementos · <code>in</code> = entrada · 4.º componente 1.0 → <b>coordenadas homogéneas</b>
+    - Fragment shader: salida declarada con <code>out vec4 frag_color</code>; color fijo RGBA (rojo, verde, azul, opacidad)
+  - Paso 2 · Compilación en tiempo de ejecución
+    - <code>glCreateShader(tipo)</code> → <code>glShaderSource</code> → <code>glCompileShader</code>
+    - Comprobar con <code>glGetShaderiv(..., GL_COMPILE_STATUS)</code>; error con <code>glGetShaderInfoLog</code>
+    - Python <b>no detecta</b> los errores de compilación de shaders: hay que consultarlos explícitamente
+  - Paso 3 · Programa de shaders
+    - <code>glCreateProgram</code> → <code>glAttachShader</code> (x2) → <code>glLinkProgram</code> → <code>glGetProgramiv(..., GL_LINK_STATUS)</code> / <code>glGetProgramInfoLog</code>
+    - Tras enlazar, los shaders individuales se borran con <code>glDeleteShader</code>
+  - Paso 4 · Geometría → <b>VBO</b> (Vertex Buffer Object)
+    - Array NumPy <code>float32</code> con x, y, z de cada vértice
+    - <code>glGenBuffers(1)</code> → <code>glBindBuffer(GL_ARRAY_BUFFER, id)</code> → <code>glBufferData(GL_ARRAY_BUFFER, nbytes, datos, GL_STATIC_DRAW)</code>
+      - <code>GL_STATIC_DRAW</code>: datos que no cambian con el tiempo
+    - VBO = <b>memoria en la GPU</b> con los datos de los vértices; entrada del vertex shader
+  - Paso 5 · Descripción → <b>VAO</b> (Vertex Array Object)
+    - <code>glGenVertexArrays(1)</code> → <code>glBindVertexArray(id)</code>
+    - <code>glVertexAttribPointer(location, tamaño, tipo, normalizar, stride, offset)</code>
+      - location 0 (= <code>layout (location = 0)</code>), tamaño 3 (vec3), <code>GL_FLOAT</code>, stride <span class='mono'>3 * itemsize</span>, offset 0 (<code>ctypes.c_void_p(0)</code>)
+    - <code>glEnableVertexAttribArray(0)</code>
+    - <b>VBO contiene los datos; VAO define cómo leerlos</b>
+  - Paso 6 · Renderizado
+    - <code>glUseProgram(programa)</code> → <code>glBindVertexArray(vao)</code> → <code>glDrawArrays(GL_TRIANGLES, 0, 3)</code> (primitiva, índice inicial, nº de vértices)
+  - Liberación: <code>glDeleteVertexArrays</code>, <code>glDeleteBuffers</code>, <code>glDeleteProgram</code>
+- Profundización en el pipeline
+  - <b>Rasterización</b>
+    - Pantalla = rejilla discreta; se genera un fragmento si el <b>centro del píxel</b> está dentro de la primitiva
+    - El fragment shader opera sobre <b>fragmentos</b>, no sobre vértices ni primitivas
+  - <b>Interpolación</b>
+    - Los atributos (color, coord. de textura…) se interpolan entre los vértices según la posición del fragmento
+    - Triángulo con colores distintos en vértices → <b>transición suave</b>
+    - La interpolación <b>no determina el color final</b>: da valores intermedios al fragment shader
+  - <b>Test de profundidad</b> (depth test)
+    - Guarda por píxel la distancia del fragmento visible más cercano; el nuevo fragmento se compara
+      - Más cerca → se dibuja y se actualiza el valor · si no → se <b>descarta</b>
+    - Sin él, el resultado <b>depende del orden de dibujo</b>; con él, es <b>independiente del orden</b> (no hay que ordenar objetos)
+    - Se aplica <b>después del fragment shader</b>: un fragmento ya coloreado puede descartarse
