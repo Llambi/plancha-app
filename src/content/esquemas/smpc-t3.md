@@ -1,0 +1,86 @@
+---
+asignatura: smpc
+tema: T3
+num: "3"
+bloque: "Bloque 1 · Sistemas multiagente"
+titulo: "La plataforma JADE"
+clave: "<b>JADE</b> es un middleware Java, FIPA-compatible y distribuido: los agentes viven en <b>contenedores</b>; el <b>Main Container</b> aloja el <b>AMS</b> (páginas blancas) y el <b>DF</b> (páginas amarillas)."
+orden: 3
+---
+
+- Origen de JADE
+  - Iniciado por <b>Telecom Italia (antes CSELT)</b> a finales de <b>1998</b> para validar las primeras especificaciones FIPA
+  - Equipo: Bellifemine, Poggi, Rimassa · apoyo parcial de la Comisión Europea · énfasis en la simplicidad de la API
+  - Liberado como código abierto en <b>2000</b> bajo licencia <b>LGPL</b>
+    - Permite uso en productos comerciales y mezclar con software propietario (a diferencia de la GPL)
+    - Trabajos derivados de JADE deben devolverse a la comunidad con la misma licencia
+- Los agentes software según JADE
+  - Implementa la abstracción de agente en <b>Java</b> (API sencilla)
+  - Agente <b>autónomo y proactivo</b>: no da retrollamadas ni referencias a su objeto; tiene <b>su propio hilo</b> de ejecución
+  - Agentes <b>débilmente acoplados</b> y pueden decir «no»: comunicación <b>asíncrona basada en mensajes</b>
+    - Sin dependencia temporal emisor–receptor · se nombran identidades, no referencias de objeto
+    - Receptores por agrupación intencional (p. ej. quienes prestan un servicio) o vía agente proxy
+    - El receptor elige qué mensajes procesar y su prioridad; el emisor no se bloquea
+    - Multidifusión como operación <b>atómica</b> (un envío con varios receptores)
+  - Sistema <b>P2P</b>: cada agente tiene nombre único global (<b>AID</b>); descubre otros vía páginas blancas (<b>AMS</b>) y amarillas (<b>DF</b>)
+  - Funcionalidades
+    - Sistema distribuido con API independiente de la ubicación (transparencia de red)
+    - <b>Pleno cumplimiento FIPA</b> (eventos de interoperabilidad, red Agentcities)
+    - Mensajes que salen de la plataforma convertidos a representación FIPA; la plataforma decide cuándo no empaquetar
+    - Páginas blancas y amarillas; directorios federados en grafo
+    - Gestión del ciclo de vida local y remota + herramientas gráficas
+    - <b>Movilidad</b>: migra el código y (con restricciones) el estado
+    - Mecanismo de <b>suscripción</b> a eventos de la plataforma
+    - Supervisión y depuración (introspección, depuración remota paso a paso)
+    - Ontologías y lenguajes de contenido
+    - Protocolos de interacción implementados como <b>máquinas de estados finitos</b> concurrentes
+    - Tecnologías web (applets, JSP, servlets, servicios web), firewalls y NAT
+    - Runtime en <b>J2ME</b> (CDC y CLDC) y J2SE
+    - Interfaz para lanzar/controlar la plataforma desde una aplicación externa
+    - Kernel extensible (inspirado en programación orientada a aspectos; filtro de composición por compatibilidad con J2ME)
+- Arquitectura
+  - Los agentes viven en <b>contenedores</b> (procesos sobre la JVM = runtime de JADE); pueden estar en máquinas distintas → plataforma verdaderamente distribuida
+  - El primero lanzado es el <b>contenedor principal</b> (<span class='mono'>Main Container</span>); el resto (<span class='mono'>Container-1, Container-2…</span>) se registran en él
+  - Responsabilidades del contenedor principal
+    - <b>Tabla de contenedores (TC)</b>: referencias y direcciones de transporte de todos los contenedores
+    - <b>GADT</b> (Tabla Global de Descriptores de Agentes): todos los agentes con ubicación y estado
+    - Ejecuta los dos agentes especiales: <b>AMS</b> y <b>DF</b>
+  - <b>No es cuello de botella</b>: cada contenedor tiene caché del GADT
+    - Busca primero en su <b>LADT</b> (tabla local); si falla, consulta al principal y cachea
+    - Dirección caducada → excepción y refresco de caché · política de sustitución <b>LRU</b> (optimiza conversaciones largas)
+  - Sí es <b>punto único de fallo</b> → <b>servicio de replicación principal</b> (varias instancias del contenedor principal: bootstrapping y control distribuidos)
+  - <b>AID</b>: estructura FIPA; elementos básicos <b>nombre y direcciones</b>
+    - Nombre = nombre local (definido por el usuario) + nombre de plataforma
+    - Direcciones = terminales <b>MTP</b> (Protocolo de transporte de mensajes) de la plataforma; se pueden añadir MTP privados
+  - Agentes especiales creados al lanzar el contenedor principal
+    - <b>AMS</b>: supervisa la plataforma, <b>páginas blancas</b> y ciclo de vida; cada agente debe inscribirse para obtener un AID válido
+    - <b>DF</b>: <b>páginas amarillas</b>; registro y búsqueda de servicios; acepta <b>suscripciones</b>; varios DFs pueden <b>federarse</b> (registros cruzados)
+- Instalación y ejecución
+  - Distribución principal + complementos (add-ons, muchos de la comunidad)
+  - 5 archivos: <span class='mono'>jadeBin.zip</span> (jar precompilados), <span class='mono'>jadeDoc.zip</span> (documentación), <span class='mono'>jadeExamples.zip</span>, <span class='mono'>jadeSrc.zip</span>, <span class='mono'>jadeAll.zip</span> (los cuatro)
+  - Directorios: <span class='mono'>jade/doc/index.html</span> (punto de partida), <span class='mono'>jade/lib</span> (jar del CLASSPATH, incl. codec Base64), <span class='mono'>jade/src</span> (demo, examples, FIPA, jade)
+  - Compilación con <b>ANT</b>: objetivos <span class='mono'>jade</span> (clases), <span class='mono'>lib</span> (jar), <span class='mono'>doc</span> (javadoc), <span class='mono'>examples</span>
+  - Librerías de <span class='mono'>lib</span>
+    - <span class='mono'>jade.jar</span>: todos los paquetes salvo complementos, MTPs y herramientas gráficas
+    - <span class='mono'>jadeTools.jar</span>: herramientas gráficas
+    - <span class='mono'>http.jar</span>: MTP HTTP, <b>el MTP por defecto</b>
+    - <span class='mono'>iiop.jar</span>: MTP IIOP (poco usado)
+    - <span class='mono'>commons-codec-1.3.jar</span>: codec Base64
+  - Hay que fijar el <b>CLASSPATH</b> (también con las clases de los agentes)
+  - Lanzar: <code>java jade.Boot -gui</code> → contenedor principal + MTP HTTP + GUI
+    - La GUI la da el agente <b>RMA</b> (Agente de Monitoreo Remoto); puede penalizar el rendimiento
+    - Contenedor no principal: opción <code>-container</code> con <code>-host</code> del principal
+- Paquetes JADE
+  - <span class='mono'>jade.core</span>: núcleo y runtime; clase fundamental <code>jade.core.Agent</code>; subpaquetes de servicios de kernel
+    - <span class='mono'>event</span> (notificación de eventos), <span class='mono'>management</span> (ciclo de vida), <span class='mono'>messaging</span> (distribución de mensajes), <span class='mono'>mobility</span> (movilidad y clonación), <span class='mono'>nodeMonitoring</span> (detectar contenedores muertos), <span class='mono'>replication</span> (replicación del principal)
+    - <span class='mono'>jade.core.behaviours</span>: jerarquía de comportamientos (un comportamiento = una tarea del agente)
+  - <span class='mono'>jade.content</span>: expresiones de contenido según lenguaje y ontología; conversión automática al formato FIPA
+  - <span class='mono'>jade.domain</span>: AMS y DF + ontologías predefinidas
+    - <span class='mono'>FIPA-Agent-Management</span> (interactuar con AMS y DF), <span class='mono'>JADE-Agent-Management</span> (extensiones JADE), <span class='mono'>JADE-Introspection</span> (sucesos de plataforma), <span class='mono'>JADE-Mobility</span>, <span class='mono'>JADE-Persistence</span>, <span class='mono'>DFApplet-Management</span> (GUI del DF)
+  - <span class='mono'>jade.gui</span>: componentes Swing (p. ej. para <code>ACLMessage</code>, <code>AgentDescription</code>)
+  - <span class='mono'>jade.imtp</span>: protocolo interno de mensajes; por defecto <span class='mono'>jade.imtp.rmi</span> (<b>Java RMI</b>)
+  - <span class='mono'>jade.lang.acl</span>: soporte FIPA ACL: clase <code>ACLMessage</code>, analizador, codificador y plantillas de mensajes
+  - <span class='mono'>jade.mtp</span>: interfaces MTP + implementaciones HTTP (por defecto) e IIOP
+  - <span class='mono'>jade.proto</span>: protocolos de interacción (incluidos FIPA) · <span class='mono'>jade.tools</span>: herramientas gráficas · <span class='mono'>jade.util</span>: utilidades
+  - <span class='mono'>jade.wrapper</span> + <code>jade.core.Profile</code> + <code>jade.core.Runtime</code>: usar JADE como biblioteca desde aplicaciones Java externas
+  - <span class='mono'>FIPA</span>: módulo IDL para el MTP IIOP

@@ -1,0 +1,90 @@
+---
+asignatura: smpc
+tema: T2
+num: "2"
+bloque: "Bloque 1 · Sistemas multiagente"
+titulo: "FIPA"
+clave: "Los estándares FIPA más importantes son la <b>comunicación</b> (FIPA ACL, 22 actos comunicativos, protocolos), la <b>gestión de agentes</b> (AP, AMS, DF, MTS) y la <b>arquitectura abstracta</b>."
+orden: 2
+---
+
+- Comunicación entre agentes
+  - Agentes = procesos de código distribuidos; modelo de computación distribuida: <b>componentes</b> (consumidores, productores, mediadores de mensajes) + <b>conectores</b>
+  - FIPA sigue un modelo <b>orientado a servicios</b>: pila con múltiples protocolos de aplicación de subnivel (frente a OSI / TCP/IP, orientados a redes)
+  - <b>FIPA ACL</b>: basado en la <b>teoría de los actos de habla</b> → mensajes = <b>actos comunicativos</b> (performativas)
+    - <b>22 actos comunicativos</b>, basados en <b>ARCOL</b> (France Télécom): forma narrativa + semántica formal en <b>lógica modal</b> (consistente con BDI)
+    - Más usados: informar, solicitar, estar de acuerdo, no entendido y rechazar
+    - Agente totalmente compatible: debe poder recibir cualquier CA y, como mínimo, responder <code>not-understood</code> si no puede procesarlo
+    - No obliga a un lenguaje de contenido: FIPA-SL, FIPA-KIF, FIPA-RDF; <b>solo FIPA-SL es estándar</b>
+  - Pila de comunicación FIPA (subcapas dentro de la capa de aplicación)
+    - 1 <b>Transporte</b>: protocolos para <span class='mono'>IIOP, WAP, HTTP</span>
+    - 2 <b>Codificación</b>: <span class='mono'>XML, String, BitEfficient</span> (este último para bajo ancho de banda)
+    - 3 <b>Mensajería</b>: estructura independiente de la codificación; parámetros además del contenido (emisor, receptor, tipo, tiempos de espera)
+    - 4 <b>Ontología</b>: FIPA permite ontologías pero no especifica representación ni ontologías de dominio
+    - 5 <b>Expresión del contenido</b>: fórmulas lógicas y operadores algebraicos; lenguaje más usado FIPA-SL
+    - 6 <b>Acto comunicativo</b>: clasificación por la performativa (informar, solicitar, aceptar…)
+    - 7 <b>Protocolo de interacción (IP)</b>: secuencias típicas de mensajes (p. ej. <code>request</code>)
+- Gestión de agentes: modelo de referencia (creación, registro, ubicación, comunicación, migración, operación)
+  - <b>Plataforma de agentes (AP)</b>: infraestructura física (máquinas, SO, componentes FIPA, agentes); diseño interno no normalizado; puede abarcar varios hosts
+  - <b>Agente</b>: proceso computacional en una AP que ofrece servicios (capacidades)
+    - Al menos un <b>propietario</b> y una identidad: <b>AID</b> (identificador de agente FIPA), lo distingue inequívocamente
+    - Puede registrarse en varias direcciones de transporte
+  - <b>Facilitador de Directorio (DF)</b>: componente <b>opcional</b>; servicio de <b>páginas amarillas</b>
+    - Puede haber cualquier número de DFs, que pueden <b>federarse</b>
+    - Operaciones: registrar, anular, modificar descripción, buscar
+    - El registro no implica compromiso futuro · el DF <b>no garantiza la validez</b> de la información devuelta · puede restringir el acceso
+  - <b>Sistema de gestión de agentes (AMS)</b>: componente <b>obligatorio</b>
+    - Gestiona la AP: creación y supresión de agentes, supervisión de la migración
+    - Cada agente se registra en el AMS para obtener un <b>AID</b>; directorio con su estado (activo, suspendido o en espera)
+    - La vida del agente termina al anular su registro en el AMS · custodia la descripción de la AP (acción <code>getdescription</code>)
+    - Puede ordenar funciones de gestión (p. ej. terminar) y hacerlas cumplir
+    - <b>Un único AMS por AP</b>, autoridad en todas sus máquinas
+  - <b>Servicio de transporte de mensajes (MTS)</b>: transporta mensajes ACL dentro de una AP y entre APs; envoltura de transporte con parámetros (p. ej. destinatario)
+- Arquitectura abstracta (2000–2002)
+  - Abstrae en una especificación unificada los mecanismos clave (transporte de mensajes, servicios de directorio) para aislar las implementaciones de las revisiones incrementales
+  - FIPA 97/98 interoperan con ella vía pasarelas con limitaciones; FIPA2000 permite interoperabilidad completa vía pasarelas
+  - <b>Obligatorios</b>: estructura del mensaje ACL, transporte de mensajes, servicio de directorio de agentes y servicio de directorio de servicios; el resto opcional
+- Otras especificaciones (25 estándar, 14 experimentales, 3 preliminares)
+  - <b>Arquitectura abstracta (SC00001)</b>: referencia común e invariante
+    - Servicios pueden presentarse como agentes o como software invocado por métodos
+    - Un agente que presta un servicio debe preservar su semántica: <b>no puede negarse arbitrariamente</b> (menos autonomía)
+    - Mensajes: conjunto de clave-valor en FIPA ACL; pueden contener otros mensajes recursivamente; se codifican en <b>payload + envoltorio de transporte</b>
+  - <b>Estructura de mensajes FIPA ACL (SC00061)</b>
+    - Único parámetro obligatorio: la <b>performativa</b> (lo habitual: también contenido, receptor y emisor)
+    - Codificaciones: <b>String (EBNF), XML y Bit-Efficient</b> · parámetros de usuario con prefijo <code>X-</code>
+    - Parámetros: <code>performative</code>, <code>sender</code>, <code>receiver</code>, <code>reply-to</code> (a quién dirigir los siguientes mensajes), <code>content</code>, <code>language</code>, <code>encoding</code>, <code>ontology</code>, <code>protocol</code>, <code>conversation-id</code> (hilo de conversación), <code>reply-with</code> (expresión para identificar el mensaje), <code>in-reply-to</code> (acción a la que responde), <code>reply-by</code> (fecha límite de respuesta)
+  - <b>Biblioteca de actos comunicativos (SC00037)</b>
+    - Funciones (Searle): <b>interrogativas</b> (consultan), <b>ejercitivas</b> (piden acción), <b>referenciales</b> (afirmaciones sobre el entorno), <b>fácticas</b> (establecen/prolongan/interrumpen la comunicación), <b>paralingüísticas</b> (relacionan con otros mensajes), <b>expresivas</b> (actitudes, intenciones, creencias)
+    - <code>Agree</code> → clasificado como función <b>fática</b>; todas las CAs tienen la función expresiva como secundaria
+    - Las 22 CAs
+      - <code>accept-proposal</code> / <code>reject-proposal</code>: aceptar / rechazar una propuesta
+      - <code>agree</code>: acuerdo para realizar una acción, posiblemente en el futuro · <code>refuse</code>: negarse explicando la razón
+      - <code>cancel</code>: el emisor ya no quiere que el receptor realice una acción
+      - <code>cfp</code> (call for proposal): llamar a hacer propuestas · <code>propose</code>: presentar propuesta dadas ciertas condiciones previas
+      - <code>confirm</code>: proposición verdadera cuando el receptor está inseguro · <code>disconfirm</code>: proposición falsa cuando el receptor la cree (probablemente) verdadera
+      - <code>inform</code>: proposición verdadera · <code>inform-if</code> (macro: si es verdadera o no) · <code>inform-ref</code> (macro: objeto que corresponde a un descriptor)
+      - <code>failure</code>: se intentó una acción y fracasó
+      - <code>not-understood</code>: el emisor no entiende lo que hizo el receptor (p. ej. un mensaje)
+      - <code>propagate</code>: el receptor trata el mensaje incrustado como propio y lo reenvía a los agentes del descriptor · <code>proxy</code>: el receptor selecciona destinatarios por una descripción y les envía el mensaje incrustado
+      - <code>query-if</code>: preguntar si una proposición es verdadera · <code>query-ref</code>: preguntar por el objeto de una expresión referencial
+      - <code>request</code>: pedir una acción (incluso otro acto comunicativo) · <code>request-when</code>: cuando una proposición se vuelva verdadera · <code>request-whenever</code>: cada vez que vuelva a ser verdadera
+      - <code>subscribe</code>: intención persistente de notificar el valor de una referencia cada vez que cambie
+  - <b>Lenguaje de contenido FIPA-SL (SC00008)</b>
+    - Semántica intencional de las CAs: lógica de actitudes mentales y acciones, <b>lenguaje modal de primer orden con identidad</b>
+    - Fórmulas bien formadas: términos + constantes; operadores (negación, conjunción, disyunción, implicación, equivalencia, cuantificador universal, creencia, intención, hecho, iota, todos)
+    - Subconjuntos: <b>SL0</b> (mínimo) → <b>SL1</b> (+ conectivas booleanas: no, y, o) → <b>SL2</b> (+ operadores modales, de construcción y acción factible; debe ser <b>decidible</b>)
+      - Consultas necesitan el operador referencial (SL2); solicitudes, el operador de acción «hecho» (SL0)
+    - Contenido de un mensaje: <b>proposición</b> (con <code>inform</code>) · <b>acción</b> (con <code>request</code>) · <b>expresión de referencia identificativa</b> (con <code>inform-ref</code>)
+    - Operador <code>iota</code>: <span class='mono'>(iota x (P x))</span> = «el x tal que P de x»; ejemplo <code>query-ref</code> respondido con <code>inform</code>
+  - <b>Protocolo de interacción request (SC00026)</b>
+    - Iniciador pide a un participante una acción; este acepta o rechaza
+    - <code>agree</code> si se requiere acuerdo explícito («notificación necesaria»); puede ser opcional (p. ej. acción muy rápida antes de <code>reply-by</code>)
+    - Tras acordar: <code>failure</code> · <code>inform-done</code> (solo indicar que se hizo) · <code>inform-result</code> (hecho + resultados)
+    - <code>conversation-id</code> único y no nulo, asignado por el iniciador
+    - <code>not-understood</code> en cualquier punto puede terminar la interacción
+    - Cancelación: meta-protocolo con el mismo <code>conversation-id</code>; respuesta <code>inform-done</code> o <code>failure</code>
+  - <b>Protocolo Contract Net</b>: iniciador quiere que participantes realicen una tarea optimizando una función (coste, tiempo…)
+    - Iniciador emite <code>cfp</code> (m propuestas) → participantes generan n respuestas: j <code>propose</code> e i = n−j rechazos
+    - Tras la fecha límite, evalúa y elige (uno, varios o ninguno): l <code>accept-proposal</code> y k <code>reject-proposal</code>
+    - Propuestas <b>vinculantes</b>; al terminar: <code>inform-done</code> / <code>inform-result</code>, o <code>failure</code>
+    - Plazo en el parámetro <code>reply-by</code>; propuestas tardías rechazadas automáticamente
