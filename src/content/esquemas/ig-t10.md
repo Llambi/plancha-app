@@ -1,0 +1,77 @@
+---
+asignatura: ig
+tema: T10
+num: "10"
+titulo: "Escenas OpenGL con modelos 3D importados"
+clave: "Importar un modelo 3D = leer un fichero externo (aquí <b>OBJ</b>, con <b>PyWavefront</b>) y convertirlo al formato de vértice del programa (<b>posición, color, UV, normal</b> → VAO/VBO). Después se comporta como cualquier geometría: textura <b>difusa</b>, matriz <b>model</b>, iluminación y llamada de dibujo."
+orden: 10
+---
+
+- ¿Qué significa importar un modelo 3D?
+  - Usar un objeto creado con una herramienta externa (p. ej. <b>Blender</b>) y cargarlo en OpenGL, en lugar de definir los vértices a mano
+  - Un modelo contiene como mínimo una <b>malla de vértices y caras</b>; puede incluir UV, normales y referencias a materiales
+  - En el tema: posiciones, <b>coordenadas UV</b>, <b>normales</b> y una <b>textura difusa</b>
+  - <b>OpenGL no lo dibuja automáticamente</b>: hay que convertir los datos a buffers, atributos, texturas, uniforms y shaders
+  - Objetivo: flujo básico (no un cargador universal ni un motor gráfico): obtener, organizar, cargar, asociar textura y colocar con la matriz model
+  - Escena del taller: habitación con cubos (como el tema 9) + objetos importados
+- Formatos habituales
+  - <b>OBJ</b>: sencillo, <b>texto</b>; vértices, UV, normales y caras; suele acompañarse de un <b>MTL</b> (materiales). Elegido por su sencillez
+  - <b>STL</b>: impresión 3D; superficie mediante triángulos, <b>sin texturas, UV ni materiales complejos</b>
+  - <b>FBX</b>: herramientas de modelado, videojuegos y animación; geometría, materiales, animaciones, esqueletos y jerarquías; más complejo
+  - <b>glTF / GLB</b>: transmisión eficiente; web, visores y motores modernos; geometría, materiales, texturas y animaciones. <b>GLB</b> = variante <b>binaria</b> que empaqueta todo en un fichero
+  - <b>BLEND</b>: nativo de Blender (modelos, materiales, cámaras, luces, animaciones, escenas); no se carga directamente en OpenGL → se exporta a OBJ, FBX o glTF
+- El formato OBJ
+  - <code>v</code>: posición del vértice (x, y, z)
+  - <code>vt</code>: coordenada de textura (u, v)
+  - <code>vn</code>: normal (nx, ny, nz); suelen venir ya calculadas
+  - <code>f</code>: cara; cada elemento <b>posición/UV/normal</b>
+    - <code>f 1/1/1 2/2/1 3/3/1</code>: <code>2/2/1</code> = posición v n.º 2, UV vt n.º 2, normal vn n.º 1
+  - Posiciones, UV y normales en <b>listas separadas</b>; la línea <code>f</code> indica cómo combinarlas en cada vértice final
+  - <b>Índices empiezan en 1</b>, no en 0 (Python indexa desde 0); librerías como PyWavefront lo interpretan
+  - Vértice final: posición + color (normalmente <b>blanco</b>, el color lo da la textura) + UV + normal → mismo shader de textura e iluminación
+- Materiales y texturas difusas
+  - Fichero <b>.mtl</b>: describe los materiales (color difuso, especular, brillo, transparencia, imágenes de textura)
+  - <b>Textura difusa</b>: color base visible; nombres habituales <i>diffuse, diff, base color, albedo, color</i>
+  - En el MTL se indica con <code>map_Kd</code> (p. ej. <code>newmtl</code>, <code>Kd</code>, <code>map_Kd textures/...jpg</code>)
+  - En el ejemplo la textura difusa se <b>carga explícitamente desde Python</b> (no depende del MTL); el MTL se conserva porque forma parte del recurso exportado y permite consultar los materiales originales
+  - Modelo = <b>OBJ</b> (geometría, UV, normales) + <b>JPG/PNG</b> (textura difusa), combinados en el shader mediante las UV
+  - <code>texture(textureSampler, v_uv).rgb</code> combinado con iluminación ambiental y difusa
+  - No confundir: <b>textura difusa</b> (color base) vs <b>iluminación difusa</b> (depende de normales y dirección de la luz)
+  - Otras texturas (mapas normales, rugosidad, metálicos, oclusión ambiental) quedan fuera del ejemplo
+- Recursos gratuitos y preparación
+  - Comprobar: <b>licencia</b>, formato, existencia de UV y normales, nº de polígonos, texturas disponibles
+  - <b>Poly Haven</b>: recursos gratuitos con licencia <b>CC0</b> (personal, educativo o comercial)
+  - Flujo: descargar en formato Blender → abrir en Blender → comprobar → <b>exportar como Wavefront OBJ</b> → conservar OBJ, MTL y textura difusa → organizar
+    - Blender solo como herramienta de <b>exportación</b>; activar opciones de UV, normales y materiales
+  - Resolución <b>1K</b>: equilibrio entre calidad y tamaño (2K o 4K aumentan peso y memoria)
+  - Estructura: <code>models/&lt;modelo&gt;/</code> con <code>.obj</code>, <code>.mtl</code> y <code>textures/&lt;modelo&gt;_diff_1k.jpg</code>
+- Organización de carpetas (ejemplo_10_1)
+  - <code>main.py</code>: ventana, shaders, texturas, geometrías, escena y bucle
+  - <code>shaders/</code>: vertex shader con model/view/projection + fragment shader con textura e iluminación
+  - <code>textures/</code>: texturas generales de suelo y paredes (de cubos, no de OBJ)
+  - <code>models/</code>: una subcarpeta por modelo importado (mesa, taburete, escalera, cajas, carretilla, diana, lámpara…)
+- Del OBJ a una geometría OpenGL
+  - OpenGL <b>no interpreta ficheros OBJ</b>: trabaja con buffers, atributos, VAO, VBO y llamadas de dibujo
+  - <b>PyWavefront</b> lee el OBJ (posiciones, UV, normales, caras)
+  - Cada vértice final = <b>11 valores</b>: posición (3) + color (3) + UV (2) + normal (3)
+  - Módulo <code>common/obj_model.py</code>: leer con PyWavefront → obtener posición/UV/normal → añadir color base → array con el formato del shader → crear VAO y VBO → configurar atributos → devolver geometría
+  - <code>load_obj_model(obj_path, default_color=(1.0, 1.0, 1.0), normalize=False)</code>
+    - <code>default_color</code> blanco para no alterar la textura · <code>normalize=False</code>: se conserva la escala original y se colocan con matrices model
+  - Dibujo con <code>draw_textured_geometry_with_normals(geometry)</code> (no necesita conocer el OBJ original)
+  - Tras la carga, el modelo es <b>una geometría más</b>: la importación aprovecha lo aprendido, no lo sustituye
+- Carga de modelos desde Python
+  - Diccionario <code>IMPORTED_MODELS</code>: nombre lógico → <code>folder</code>, <code>obj_file</code>, <code>diffuse_texture</code>
+  - Funciones de rutas: <code>get_imported_model_config</code>, <code>get_imported_model_dir</code>, <code>get_imported_model_path</code>, <code>get_imported_texture_path</code>
+  - <code>load_imported_model</code>: comprueba que el OBJ existe (<code>FileNotFoundError</code>) y llama a <code>load_obj_model</code>
+  - <code>load_imported_diffuse_texture</code>: <code>GL_CLAMP_TO_EDGE</code> (no se repiten; usan las UV propias del modelo) y <code>GL_LINEAR</code>
+  - <code>load_imported_geometries()</code> y <code>load_imported_textures()</code> → diccionarios <code>geometries</code> y <code>textures</code>; el cubo se mantiene para suelo y paredes
+  - Añadir un modelo: carpeta en <code>models</code> + entrada en <code>IMPORTED_MODELS</code> + colocarlo (sin tocar la lógica de carga)
+- Escena final del taller
+  - Habitación (suelo, pared posterior, pared izquierda) con cubos texturizados, como en el tema 9
+  - Objetos importados: mesa metálica, taburete, escalera, cajas de cartón, carretilla, cajas eléctricas, arcón y cajas de herramientas, diana, lámpara industrial
+  - <code>append_imported_scene_object(scene_objects, geometries, textures, name, translation, scale, rotation)</code>: evita repetir código; <code>name</code> debe ser una clave de <code>IMPORTED_MODELS</code>
+  - Cada recurso externo trae su propia escala, orientación y origen → ajustar <b>traslación, escala y rotación</b>
+  - <b>Reutilización</b>: las cajas usan la misma geometría y textura, cargadas una sola vez, con distintas matrices model
+  - Iluminación del tema 8 (ambiental + difusa); la <b>lámpara</b> justifica visualmente el origen de la luz, pero la luz se calcula en el shader con <code>LIGHT_POSITION</code>
+    - Sustituye al cubo auxiliar de la luz (no se dibuja para no interferir)
+  - Ampliaciones posibles: más objetos y luces, materiales avanzados, mapas normales, sombras, glTF/GLB

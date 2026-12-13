@@ -1,0 +1,74 @@
+---
+asignatura: ig
+tema: T9
+num: "9"
+titulo: "Construcción de una escena 3D"
+clave: "Una escena completa (sala de exposiciones) se construye <b>reutilizando un único cubo unitario</b>: cada elemento es un <b>objeto de escena</b> (diccionario con geometría, matriz <b>model</b>, color base, textura y <b>uv_scale</b>). La traslación coloca el <b>centro</b> del objeto; el orden es <span class='mono'>T @ R @ S</span>."
+orden: 9
+---
+
+- Planteamiento de la escena
+  - Integra geometría, atributos, transformaciones, cámara, proyecciones, texturas e iluminación
+  - <b>Planificar antes de programar</b>: qué objetos, qué dimensiones, cómo se distribuyen
+  - Ejemplo: sala de exposiciones (suelo de mármol negro, dos paredes de microcemento gris, dos bancos de piedra, varios cuadros)
+  - <b>Una misma geometría básica (cubo)</b> con distintas matrices model y texturas
+    - Suelo: ancho y profundo, muy poco grosor · pared: ancha y alta, muy fina · cuadro: muy fino sobre una pared · banco: alargado y bajo · luz: cubo pequeño (solo representa la posición)
+  - Una escena visualmente compleja no requiere geometrías complejas: organización, transformaciones, texturas e iluminación
+  - Construcción progresiva: suelo y paredes → cuadros → bancos → cámara, proyección, luz
+- Diseño geométrico
+  - Escala: <b>1 unidad ≈ 1 metro</b>
+  - Sala: <b>7 m</b> de ancho, <b>5 m</b> de profundidad, <b>3,25 m</b> de alto; abierta por el frente y el lateral derecho
+  - Dimensiones = anchura, altura, grosor; su correspondencia con X, Y, Z depende de la orientación
+  - Cotas en planta y alzado; cuadros de la pared izquierda alineados por su <b>centro vertical a 1,65 m</b>
+  - Las dimensiones no son únicas ni obligatorias
+- Objetos de escena
+  - Todos comparten estructura: <b>geometría + transformación + apariencia</b>
+  - Objeto de escena = <b>diccionario de Python</b> (no una clase) creado con <code>create_scene_object(...)</code>
+    - <code>name</code>: identificación (no se usa al renderizar) · <code>geometry</code>: cubo con UV y normales
+    - <code>model</code>: matriz 4×4 · <code>base_color</code>: 3 componentes · <code>texture</code> · <code>use_texture</code> · <code>uv_scale</code>
+    - Comprobaciones de errores frecuentes (nombre, geometría, model 4×4, color de 3 componentes, textura si <code>use_texture</code>) → código más robusto
+  - Escena = <b>lista</b> <code>scene_objects</code> (se añaden con <code>append</code>), construida por <code>create_scene_objects(cube_geometry, textures)</code>
+  - Dibujo
+    - <code>draw_scene_object</code>: envía <code>model</code>, <code>base_color</code>, <code>use_texture</code>, <code>uv_scale</code>; si hay textura <code>glActiveTexture</code> + <code>glBindTexture</code>; luego <code>draw_textured_cube_with_normals</code>
+    - <code>draw_scene</code>: recorre la lista; el bucle no necesita saber qué dibuja
+  - Ventaja: <b>separa creación y dibujo</b>; añadir un elemento = crear objeto y añadirlo a la lista
+- Transformaciones de cada objeto
+  - Base: <b>cubo de lado 1 centrado en el origen</b> (de -0,5 a 0,5)
+  - <code>create_model_matrix(translation, scale, rotation)</code>: rotación incluida para reutilizar en otras escenas
+  - <code>model = translation_matrix @ rotation_matrix @ scaling</code> → se aplica: <b>escalar → rotar → trasladar</b>
+    - Trasladar antes de escalar escalaría también el desplazamiento (difícil de controlar)
+  - Escalado = dimensiones deseadas (banco: <span class='mono'>(3, 0,45, 0,45)</span>)
+    - Cuadro en pared posterior: anchura en X, altura en Y, grosor en Z
+    - Cuadro en pared izquierda: <b>grosor en X</b>, altura en Y, <b>anchura en Z</b>
+  - <b>La traslación sitúa el centro</b>: si la posición se da desde un borde, sumar la <b>mitad de la dimensión</b>
+    - Borde a 1 m y anchura 2 m → centro en 1,0 + 2,0/2,0 = 2,0
+  - Casos
+    - Suelo: ligeramente mayor que la sala (+ grosor de pared) para apoyar las paredes; centro en y = −FLOOR_THICKNESS/2 → cara superior en y = 0
+    - Pared posterior: cara interior en z = 0; escala 7 × 3,25 × 0,1; centro en z = −WALL_THICKNESS/2
+    - Pared izquierda: cara interior en x = 0; centro en x negativo; alargada para solaparse con la posterior
+    - Cuadros posteriores 2 × 2 × 0,05, borde inferior a 0,5 m, primero a 1 m de la pared, separación 1 m; posición del 2.º calculada desde el 1.º
+    - Cuadros laterales: anchura 1,0, alturas 1,18 / 1,57 / 1,13, centro y = 1,65
+    - Bancos: distancia a la pared medida hasta la cara más cercana → centro = distancia + profundidad/2
+    - Cubo de luz: traslación = <code>LIGHT_POSITION</code>, escala uniforme
+  - Esquema: cubo unitario → dimensiones → escalado → centro → <code>create_model_matrix</code> → guardar en el objeto
+- Texturas, materiales e iluminación
+  - Apariencia = <b>color base + textura + iluminación</b>
+  - <code>base_color</code> blanco (1,0, 1,0, 1,0): el color lo da la textura (otro color la modificaría)
+  - Diccionario <code>textures</code> con <code>load_scene_texture(...)</code>
+    - Cuadros: <code>GL_CLAMP_TO_EDGE</code> (imagen una sola vez) · suelos/paredes: <code>GL_REPEAT</code>
+  - <code>uv_scale</code> (uniform vec2): <code>scaled_uv = v_uv * uv_scale</code>; (1, 1) = una vez; mayores → repetición/escala si el wrapping lo permite
+  - <code>use_texture</code> (uniform bool): mismo shader para objetos con y sin textura
+    - <code>object_color = base_color * v_color</code>; si textura → <code>texture_color * base_color</code>
+  - Iluminación ambiental (<code>ambient_strength = 0.50</code>) + difusa; <code>result = (ambient + diffuse) * object_color</code>
+  - <code>LIGHT_POSITION = (3.5, 5.0, 2.5)</code>, <code>LIGHT_COLOR = (0.9, 0.9, 0.9)</code>; cubo de luz con shaders independientes más simples
+  - Luz centrada → iluminación equilibrada; desplazada a una esquina → escena más contrastada
+- Organización del código
+  - Bloques: imports, constantes generales, funciones auxiliares, objetos de escena, configuración OpenGL/shaders/texturas/geometría, cámara y proyección, bucle
+  - Constantes (<code>ROOM_WIDTH = 7.0</code>, <code>ROOM_DEPTH = 5.0</code>, <code>ROOM_HEIGHT = 3.25</code>, cámara, luz, texturas) para modificar sin buscar valores dispersos
+  - <code>main()</code>: ventana y contexto → <code>glEnable(GL_DEPTH_TEST)</code> → shaders → texturas y geometría → objetos → view y <b>proyección ortográfica</b> → bucle (eventos, limpiar color y profundidad, dibujar escena y cubo de luz)
+  - Objetos creados <b>una vez</b> antes del bucle
+- Cómo modificar la escena
+  - Añadir objeto: dimensiones → matriz model → <code>create_scene_object</code> → añadir a <code>scene_objects</code> (sin tocar <code>draw_scene</code>)
+  - Cambiar textura: cargarla en <code>textures</code> y asignarla a la clave <code>texture</code>
+  - Mover: cambiar la <b>traslación</b> (no la geometría) · redimensionar: cambiar la <b>escala</b> según la orientación
+  - Iluminación: <code>LIGHT_POSITION</code> y <code>LIGHT_COLOR</code>

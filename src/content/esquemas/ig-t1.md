@@ -1,0 +1,76 @@
+---
+asignatura: ig
+tema: T1
+num: "1"
+titulo: "Introducción a la informática gráfica, la GPU y OpenGL moderno"
+clave: "La informática gráfica <b>convierte datos en imágenes</b> mediante un proceso de <b>renderizado</b>. La CPU prepara los datos y la <b>GPU</b> los procesa en paralelo a través de un <b>pipeline programable</b> controlado con <b>shaders</b> (OpenGL moderno)."
+orden: 1
+---
+
+- ¿Qué es la informática gráfica?
+  - Área de la informática que estudia cómo <b>generar, representar y visualizar imágenes</b> mediante un ordenador
+    - Objetivo: <b>convertir datos en imágenes</b> interpretables visualmente por una persona
+    - Datos: figuras sencillas (puntos, líneas, triángulos), objetos 3D, escenas, mapas, modelos científicos, imágenes médicas…
+  - Ámbitos: videojuegos, animación, cine, realidad virtual, CAD, arquitectura, ingeniería, medicina, simuladores, visualización científica
+  - El ordenador no muestra una imagen ya creada: la <b>genera a partir de una descripción</b> de la escena o de los datos
+  - Las imágenes se construyen mediante un <b>proceso</b>: transformación progresiva de la información hasta los píxeles
+  - El curso: gráficos 3D en <b>tiempo real</b> dentro de un <b>bucle de renderizado</b> continuo (se actualiza al mover cámara, transformar objetos o por interacción)
+  - Combina geometría, programación, representación visual y procesamiento eficiente
+- De una escena a una imagen
+  - <b>Escena</b>: conjunto de elementos que intervienen en la imagen
+    - Objetos geométricos, posiciones, colores, texturas, luces y una <b>cámara virtual</b> (desde dónde se observa)
+    - El sistema gráfico determina qué partes son visibles y qué color tiene cada punto
+  - <b>Renderizar</b> = generar una imagen a partir de una descripción de la escena
+    - En aplicaciones interactivas se repite continuamente en el bucle de renderizado
+  - Punto de partida 3D → resultado: imagen <b>2D formada por píxeles</b>
+- La GPU: procesador especializado en gráficos
+  - Escenas con miles o millones de vértices, fragmentos y píxeles → operaciones <b>similares e independientes</b>
+  - <b>GPU</b> (unidad de procesamiento gráfico): realiza <b>muchas operaciones en paralelo</b>
+  - Reparto de tareas
+    - <b>CPU</b>: ejecuta el programa principal, organiza la aplicación, <b>prepara los datos</b> y envía instrucciones
+    - <b>GPU</b>: procesa los datos gráficos mediante etapas especializadas hasta producir los píxeles
+    - La CPU <b>no dibuja cada píxel</b>: prepara y coordina
+  - En OpenGL moderno la GPU se controla en parte con <b>shaders</b> (procesan vértices y calculan el color de los fragmentos)
+- OpenGL
+  - <b>API gráfica</b> para generar imágenes usando la GPU
+    - API = conjunto de funciones y reglas para comunicarse con otro sistema
+  - Aparece en los <b>años noventa</b>: estándar para gráficos 2D y 3D; clave su carácter <b>multiplataforma</b>
+  - Es una <b>especificación</b> (qué funciones existen y cómo se comportan), no un programa
+    - La <b>implementación</b> la da el fabricante de la tarjeta y sus <b>controladores</b> (drivers adecuados = fundamentales)
+  - Capas: aplicación (Python) → biblioteca de enlace → OpenGL → <b>controlador gráfico</b> → GPU
+  - <b>No es un motor gráfico</b>
+    - Motor: gestión de escenas, carga de modelos, cámaras, materiales, físicas, animación, UI
+    - OpenGL (más básico): enviar datos a la GPU, configurar el renderizado y <b>dibujar primitivas</b>
+  - Evolución
+    - <b>Pipeline fijo</b> (primeras versiones): operaciones predefinidas, solo se configuran parámetros → menos control
+    - <b>Pipeline programable</b> (OpenGL moderno): el programador define parte del comportamiento de la GPU con <b>shaders</b>
+  - Ecosistema de APIs
+    - <b>Direct3D</b> (DirectX) en Windows · <b>Metal</b> en Apple (nativa actual)
+    - <b>Vulkan</b>: más cercana al hardware; más control (memoria, sincronización, organización del trabajo) pero <b>más complejidad</b>
+    - OpenGL sigue usándose: multiplataforma, visualización, software técnico/científico, sistemas heredados
+    - Docentemente adecuado: conceptos fundamentales sin la complejidad de APIs explícitas como Vulkan
+- El pipeline gráfico (visión intuitiva)
+  - Secuencia de <b>etapas</b> que transforman progresivamente los datos hasta los píxeles; cada etapa alimenta a la siguiente
+  - <b>Vértices → primitivas → fragmentos → píxeles</b>
+    - Vértices procesados para obtener su posición final
+    - Agrupados en <b>primitivas</b> (puntos, líneas, triángulos)
+    - Convertidos en <b>fragmentos</b> = candidatos a píxeles
+    - Se calcula el color de los fragmentos → imagen
+  - Eficiente porque muchas operaciones son <b>paralelizables</b> (vértices y fragmentos independientes)
+  - Etapas programables con shaders: <b>vertex shader</b> (vértices) y <b>fragment shader</b> (color de fragmentos)
+- Entorno de trabajo del curso
+  - <b>Python</b>: lenguaje principal (sintaxis clara; profesionalmente se usa C/C++)
+  - <b>PyOpenGL</b>: acceso a OpenGL desde Python
+  - <b>GLFW</b>: ventanas, eventos de teclado/ratón y creación del <b>contexto OpenGL</b> (OpenGL no crea ventanas)
+  - <b>Pyrr</b>: vectores, matrices y transformaciones (modelo, cámara, proyección)
+  - <b>Pillow</b>: carga de imágenes desde disco (texturas)
+  - <b>GLSL</b>: lenguaje de los shaders, en <b>ficheros externos</b> separados del código Python
+  - Editor: Visual Studio Code
+  - <b>Perfil core</b>: se evitan las funciones del pipeline fijo; modelo basado en shaders
+  - <b>macOS</b>: OpenGL se mantiene por compatibilidad; Apple recomienda Metal; hay que pedir un contexto moderno compatible
+- Recorrido del curso (progresivo)
+  - Triángulo inicial: ventana, contexto, shaders, datos geométricos y llamada de dibujo
+  - Atributos de vértices → transformaciones → cámara virtual → proyecciones
+  - Segunda parte: texturas e iluminación
+  - Integración: escena 3D completa y modelos 3D importados desde ficheros externos
+  - Proyecto cada vez más modular: módulos auxiliares, shaders externos, texturas, geometrías reutilizables, modelos
