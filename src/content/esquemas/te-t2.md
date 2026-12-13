@@ -1,0 +1,76 @@
+---
+asignatura: te
+tema: T2
+num: "2"
+titulo: "Servicios móviles"
+clave: "Hay tres modelos de app móvil: <b>nativa</b> (máximo rendimiento y acceso a sensores, pero una línea de desarrollo por plataforma), <b>Mobile Web</b> (la más coste-efectiva, multiplataforma vía navegador) e <b>híbrida</b> (combina ventajas de ambas, pero apps grandes y más lentas)."
+orden: 2
+---
+
+- Plataformas móviles
+  - Líderes: <b>Android</b> (Google) e <b>iOS</b> (Apple) · residuales: Windows Phone, BlackBerry OS · emergente: Tizen
+  - Variantes de Android
+    - <b>Stock Android</b>: versión clásica (v9 «Android Pie»); admite fuertes personalizaciones del fabricante → dificulta actualizaciones
+    - <b>Android One</b>: sin personalizaciones del fabricante (salvo puntuales, p. ej. cámara); fluido en <b>gama media</b>
+    - <b>Android Go</b>: para equipos muy modestos, <b>máx. 1 GB de RAM</b>; extender buena experiencia y ganar cuota
+  - La elección de plataforma(s) es una decisión <b>puramente empresarial</b> (objetivos, costes, plazos)
+  - Factores clave: <b>presupuesto, plazos, público destinatario, funcionalidad</b>
+- Tipos de aplicaciones
+  - <b>Apps nativas</b>
+    - Se descargan de una tienda (Google Play / Apple Store) y se instalan; se ejecutan activando su icono
+    - Rasgo distintivo: desarrolladas para <b>una plataforma concreta</b> → Android no reutilizable en iOS → <b>dos líneas de desarrollo</b>
+      - Doble coste: dos equipos, doble mantenimiento (el <i>backend</i> sí puede ser común)
+    - Diseño condicionado por las interfaces del SO y sus <b>guías de estilo</b> (cambian incluso entre versiones)
+    - Pueden usar <b>todos los sensores</b> (GPS, cámaras, movimiento…)
+    - UX: <b>rendimiento</b> = el más alto posible
+    - Desventajas: proceso específico por plataforma, especialistas caros y difíciles de encontrar
+  - <b>Aplicaciones Web para móviles (Mobile Web)</b>
+    - Pantallas ≥ 5" (antes categoría <i>Phablets</i>, puente móvil-tablet) → casi cualquier web se ve; adaptarla mejora notablemente la UX
+    - Tecnologías: <code>HTML</code> (contenidos), <code>CSS</code> (representación), <code>JavaScript</code> (interacción)
+    - HTML ha evolucionado: acceso a sensores (GPS/geolocalización, cámara) y almacenamiento persistente en pequeña BD local
+    - Ventajas: mismo modelo que la web convencional → reutiliza equipos/diseñadores web; más <b>coste-efectiva</b>; <b>multiplataforma</b> (solo requiere navegador)
+    - Sin grandes incompatibilidades: Android e iOS usan el mismo motor de renderizado, <b><code>WebKit</code></b>
+  - <b>Apps híbridas</b>
+    - Combinan lo mejor de la nativa (acceso a todo el hardware, descarga/monetización en tienda) y de la Mobile Web (experiencia web, <b>una única línea de desarrollo</b>)
+    - Aprovechan expertos web/UX web (más asequibles que los nativos)
+    - Inconveniente serio: apps de <b>gran tamaño</b> y velocidad lejos de la nativa
+    - Ejemplo de contenedor nativo: <b><code>Apache Cordova</code></b>
+- Decisión sobre el tipo de app (Tabla 1: Mobile Web · Nativa · Híbrida)
+  - Interfaz de usuario: basada en Web · específica de la plataforma · basada en Web
+  - Multiplataforma/multidispositivo y reutilización de código: Sí · No · Sí
+  - Acceso a sensores: <b>parcial</b> · <b>completo</b> · depende del contenedor usado
+  - UX: reutiliza conocimiento UX Web · específica de cada plataforma (profesionales muy especializados) · reutiliza UX Web
+  - Tienda de apps: No · Sí (bajo validación en iOS) · bajo validación
+  - Coste de desarrollo: <b>bajo o medio</b> · <b>alto</b> · <b>medio</b>
+  - Literatura científica sobre multiplataforma/ROI casi testimonial (tiempos de publicación > evolución tecnológica)
+  - <b>Análisis DAFO</b> sobre 21 fuentes (frecuencia de cada criterio)
+    - <b>Aplicaciones Web</b>
+      - Fortalezas: despliegue muy simple, sin instalación (basta una URL) (89,2 %) · facilidad de desarrollo, más desarrolladores (81,1 %) · estabilidad, tecnologías estándar (78,4 %) · reusabilidad entre plataformas (70,3 %) · actualizaciones en servidor, inmediatas y transparentes (59,5 %) · todos con la misma versión (45,9 %)
+      - Debilidades: <b>sin acceso a todo el hardware</b> (86,5 %) · monetización por suscripción o publicidad (73 %) · apariencia distinta a la nativa (67,6 %)
+      - Oportunidades: <b>menor inversión</b> (94,6 %) · ciclo de desarrollo multiplataforma más corto (75,7 %) · mejor <code>ROI</code> (67,6 %)
+      - Amenazas: puede que nunca igualen a las nativas (54,1 %) · la competencia puede hacer apps nativas (18,9 %)
+    - <b>Aplicaciones nativas</b>
+      - Fortalezas: muy buena integración con el SO (86,5 %) · <b>mejor rendimiento</b> (78,4 %) · UX consistente en la plataforma (35,1 %) · interés del fabricante en evolucionarla (10,8 %)
+      - Debilidades: <b>vinculadas a una plataforma</b>, proceso propio (97,3 %) · mucha más cualificación (78,4 %) · varias líneas y bases de código (59,5 %) · monetización compartida con el propietario (43,2 %) · fragmentación de versiones (10,8 %)
+      - Oportunidades: máximo partido al dispositivo (83,8 %) · distribución sencilla por tienda (70,3 %) · aprobación en tienda da confianza (37,8 %)
+      - Amenazas: dependencia de los criterios de publicación de la tienda (91,9 %) · dependencia del fabricante (89,2 %) · puede popularizarse una nueva plataforma (32,4 %)
+  - Costes de desarrollo, despliegue y mantenimiento: <b>gana la Web</b>
+    - Nativas: alta <b>fragmentación</b> (Android, iOS, Windows Phone), varias líneas de producción, mantenimiento especializado, perfiles más caros
+    - Web móvil (<code>HTML5</code>, <code>jQuery Mobile</code>): única base de código, despliegue en casi cualquier dispositivo con navegador
+    - → solución <b>más coste-efectiva</b> cuando ambos modelos cubren las funcionalidades
+- Diseño de la interacción móvil
+  - Experiencia de usuario móvil: percepciones del usuario <b>antes, durante y tras</b> la interacción (navegador o app, en gran variedad de gamas)
+  - Obliga a repensar el diseño de escritorio/Web
+    - Características de los dispositivos: pantallas muy variables, conectividad y forma de uso restringidas
+    - <b>Contexto de uso</b>: siempre cambiante y difícil de identificar
+  - Relevancia de cada elemento según dispositivo (móvil/tablet) e interfaz (app/Mobile Web)
+  - Recomendaciones por elemento de UX móvil
+    - <b>Funcionalidad</b>: priorizar lo más relevante en movilidad · interacción con el mundo físico (lectores de <b>códigos de barras y QR</b>) · ciertas características en todos los canales
+    - <b>Arquitectura de información</b>: lo importante en la primera pantalla · navegación <b>más vertical</b> · <b>minimizar el nº de toques</b> · evitar que el usuario introduzca información · mecanismos descriptivos (etiquetas, indicadores)
+    - <b>Contenido</b>: simplificar · multimedia con control del usuario (sin autoplay, cuidando datos) · optimizar imágenes · evitar contenidos que requieran complementos (p. ej. Flash)
+    - <b>Diseño</b>: no es reducir la web, sino <b>repensar y rediseñar</b> · información de un vistazo · coherencia visual entre canales · orientaciones vertical y horizontal diferenciadas
+    - <b>Entrada de usuario</b>: limitar campos · valores por defecto · usar geolocalización · teclado numérico para datos numéricos · guardar la sesión iniciada
+    - <b>Contexto móvil</b>: el contexto de uso es primordial (luminosidad, geolocalización, movimiento) · usar las capacidades hardware · preferencias y ajustes del usuario
+    - <b>Usabilidad</b>: dejar claro qué se puede seleccionar/tocar/deslizar · elementos táctiles grandes y separados · seguir las guías oficiales de UI/UX · adaptar visibilidad (p. ej. modo noche)
+    - <b>Confiabilidad</b>: usuario cómodo y confiado · pedir solo <b>permisos realmente necesarios</b> · evitar preocupación por privacidad y seguridad · <b>simplicidad</b> (no largos Términos y Condiciones)
+  - Guías de estilo: Apple <b>Human Interface</b> vs Android <b>Material Design</b>

@@ -1,0 +1,74 @@
+---
+asignatura: te
+tema: T8
+num: "8"
+titulo: "Blockchain"
+clave: "<b>Blockchain</b> es un libro de registro distribuido (<b>DLT</b>): bloques encadenados por <b>hash</b> y replicados en una red <b>P2P</b> que solo se actualiza por <b>consenso</b>, aportando a Internet la <b>confianza</b> sin intermediarios."
+orden: 8
+---
+
+- Fundamentos de la cadena de bloques
+  - Aporta a Internet algo de lo que carecía: la <b>confianza</b> (pagar sin comisiones bancarias, abrir un apartamento de Airbnb, voto electrónico sin fraude)
+  - Técnicamente: <b>libro de registro distribuido</b> (<b><code>DLT</code></b>, <i>Distributed Ledger Technology</i>)
+    - Una <b>lista</b> de <b>bloques</b> (cada uno con una o más transacciones), criptográficamente asegurados
+    - Cada bloque contiene un <b>puntero hash</b> enlazado al <b>bloque anterior</b> → alterar uno altera todos los posteriores (inútil <i>hackear</i> un solo bloque)
+    - Distribuida en una red de nodos <b>P2P</b> (sin punto único de <i>hackeo</i>); solo se actualiza por <b>consenso</b>
+    - Muchas copias, ninguna principal o privilegiada; una copia modificada es rechazada por las demás
+  - <b>Bitcoin</b>: sistema de pagos P2P <b>sin intermediarios</b> (bancos, cámaras de compensación)
+    - Registro distribuido; nadie es dueño ni lo controla
+    - Enero 2019: <span class='mono'>10434</span> nodos; cadena de casi <span class='mono'>200 GB</span>
+- Plataformas: Bitcoin, Ethereum, Hyperledger
+  - <b>Hyperledger</b>: paraguas de proyectos de la <b>Linux Foundation</b>; destaca <b>Hyperledger Fabric</b> (principalmente <b>IBM</b>)
+  - <b>Sin permisos</b> (Bitcoin, Ethereum): cualquier nodo entra y sale cuando quiere
+  - <b>Con permisos</b> (Hyperledger): acceso y uso los determina el propietario u organización
+  - <b>Criptomoneda nativa</b>: Bitcoin y Ethereum sí · Hyperledger <b>no</b> (no hace falta en despliegues corporativos/consorcios)
+  - <b>Smart contracts</b>: solo <b>Ethereum e Hyperledger</b>
+- Contratos inteligentes (<i>Smart Contracts</i>)
+  - Aplicaciones que se ejecutan sobre una cadena de bloques; realizan las transacciones de un contrato, programadas de forma <b>autónoma</b>
+  - Encapsulan la <b>lógica de negocio</b> y se ejecutan al cumplirse ciertas condiciones
+  - <b>Ethereum</b>: plataforma por excelencia, lenguaje <b><code>Solidity</code></b> (de apuesta entre dos partes a contratos societarios multiparte)
+  - ¿Es jurídicamente un contrato?
+    - No pretende serlo: <b>autosuficiente</b>, sin apoyo de jurisdicción estatal
+    - Al prescindir de obligarse jurídicamente, no sería "contrato" y no podría buscar el apoyo del derecho
+    - Intermedio: ventajas prácticas sin renunciar a los remedios del derecho contractual tradicional
+- Fundamentos criptográficos (clave pública/privada)
+  - Transacción de Alicia a Bernardo
+    - Bernardo envía su <b>clave pública</b> a Alicia
+    - Alicia incluye la clave pública de Bernardo y la cantidad
+    - Alicia <b>firma con su clave privada</b>
+    - Se difunde a los nodos, que <b>validan firmas y valor</b> antes de retransmitirla
+    - La moneda queda definida como una <b>cadena de firmas digitales</b>; las erróneas/falsificadas no se transmiten
+  - Claves públicas <b>cortas</b> (QR, teléfono) y seguras → <b>criptografía de curva elíptica</b>
+    - Clave de curva elíptica de <span class='mono'>256 bits</span> ≈ clave <code>RSA</code> de <span class='mono'>2048 bits</span>
+- Minería de Bitcoins
+  - Minero: ejecuta un programa que verifica transacciones incluyéndolas en el registro inalterable; colabora en funcionamiento y seguridad
+  - Requiere gran capacidad de cómputo y hardware específico (múltiples GPUs)
+  - Resuelve el problema criptográfico del consenso <b>prueba de trabajo</b> (<b><i>Proof of Work</i></b>)
+  - El primero en resolverlo recibe Bitcoins nuevos; máximo <b>21 millones</b> de Bitcoins
+- Árboles de Merkle
+  - Patentado en <b>1979</b> por <b>Ralph Merkle</b>; árbol (binario o no) donde cada nodo no hoja lleva el <b>hash de la concatenación</b> de sus hijos
+  - En blockchain: transacciones por pares → hash <code>SHA-256</code> → se repite hasta la <b>raíz</b> (un único hash)
+  - Basta almacenar la raíz (se suele <b>firmar</b> para garantizar integridad)
+  - Permite comprobar si una transacción pertenece al árbol → <b>integridad</b> e <b>inmutabilidad</b>
+  - Verificación de pertenencia de una hoja: <b><span class='mono'>O(log(n))</span></b>
+- Aplicaciones y servicios: monederos (<i>wallets</i>) y casas de cambio (<i>exchanges</i>)
+  - Usuario: cómo recibir/enviar criptomonedas (<b>wallets</b>) y cómo comprarlas/venderlas (<b>exchanges</b>)
+  - <b>Monederos ligeros</b> (<i>light wallets</i>)
+    - Usables desde el primer momento <b>sin descargar toda la cadena</b>
+    - <b><code>SPV</code> (Simplified Payment Verification)</b>, del <i>paper</i> de <b>Satoshi Nakamoto</b>: obtienen de otros nodos las transacciones de sus direcciones y verifican que los bloques existen y son válidos
+    - Contrapartida: dependen de información externa → posibles ataques
+    - No existe el "saldo": suma de salidas recibidas aún no gastadas
+    - Direcciones <b>HD</b> (<i>Hierarchical Deterministic</i>): nueva dirección por transacción (anonimato)
+    - <b>Semilla de 12 palabras</b> → claves privadas ilimitadas (estándar <code>BIP 32</code>); permite restaurar en otro dispositivo
+  - <b>Monederos fríos</b> (<i>cold wallets</i>): soporte no electrónico con la clave privada
+    - <b><i>Paper wallets</i></b>: QR de la dirección pública y QR de la clave privada
+    - Uso: importar la clave o <b>"barrer"</b> el paper wallet (tras ello ya no tiene valor)
+  - <b><i>Hardware wallets</i></b> (p. ej. Ledger Nano S): USB; la <b>firma se hace en el propio dispositivo</b>, el wallet no accede a la clave privada
+  - <b>Casas de cambio</b> (<i>exchanges</i>)
+    - Dan <b>liquidez</b>: cambio <b>FIAT</b> ↔ criptomonedas y entre criptomonedas/<i>tokens</i>; cobran comisiones
+    - Órdenes a precio de mercado u otros criterios (apalancamiento, ventas a corto)
+    - A diferencia de un wallet, <b>custodian los fondos</b> (apuntes en su BD); al depositar se cede el control de los activos
+    - <b>Direcciones multifirma</b> (casa de cambio, usuario y tercero de confianza)
+    - Retirada al wallet propio con clave + <b>segundo factor</b> (SMS, TOTP)
+    - Grueso de activos en <b>cold wallets</b>; solo una fracción online
+    - Normativas <b><code>AML/KYC</code></b> (<i>Anti Money Laundering / Know Your Customer</i>): identificar identidad y domicilio, registrar operaciones
