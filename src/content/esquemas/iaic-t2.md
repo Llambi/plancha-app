@@ -1,0 +1,73 @@
+---
+asignatura: iaic
+tema: T2
+num: "2"
+titulo: "Búsqueda"
+clave: "Resolver por <b>búsqueda</b> es encontrar un camino del estado inicial a un estado meta; los algoritmos se comparan por <b>completitud, optimalidad y complejidad</b> en función de <code>b</code> y <code>d</code>, y la <b>heurística</b> (A* con <code>f = g + h</code>) reduce el árbol explorado."
+orden: 2
+---
+
+- Conceptos comunes de búsqueda
+  - Modelar el problema para que la <b>solución sea un camino</b> desde el estado inicial hasta un estado meta (rutas, logística, Rubik, mudanzas, plegado de proteínas…)
+  - Definición formal
+    - <b>Estados</b> (espacio de búsqueda) · <b>estado inicial</b> · <b>test de meta</b> (test objetivo) · <b>función de generación de sucesores</b> (acciones aplicables y estados resultantes)
+    - Supuestos del tema: entorno <b>estático, observable</b>, información completa, espacio <b>discreto</b>, acciones <b>deterministas</b>
+  - Espacio <b>explícito</b> (se sabe si un estado pertenece sin buscar ruta, p. ej. mapas) vs <b>implícito</b> (generado con sucesores)
+  - <b>Expandir</b> = aplicar la función de sucesores a un estado · <b>generar</b> = aparecer como sucesor
+    - Cada estado guarda padre, acción que lo generó y coste desde el inicio <code>g(s)</code>
+  - <b>Explosión combinatoria</b>: Rubik 3x3 ≈ <span class='mono'>4,32·10^19</span> estados → no vale la fuerza bruta
+  - Árbol de búsqueda: raíz = estado inicial · hojas = <b>lista abierta</b> (no expandidos) · interiores = <b>lista cerrada</b> (expandidos)
+  - <b>Detección de duplicados</b> (tabla <i>hash</i>)
+    - Nuevo camino de coste ≥ → se descarta · de menor coste → se actualizan coste, acción y padre (puede requerir <b>reexpandir</b>)
+  - Cuatro características de los algoritmos
+    - <b>Completitud</b>: con tiempo y memoria infinitos devuelve solución si la hay
+    - <b>Optimalidad</b>: la solución devuelta es de coste mínimo
+    - <b>Complejidad temporal</b> y <b>espacial</b>: en notación O grande, peor caso, según el tamaño del árbol
+  - Parámetros: <b>factor de ramificación <code>b</code></b> (máx. acciones aplicables en un estado) · <b>profundidad <code>d</code></b> (longitud mínima de una solución)
+    - <code>O(b^d)</code> = exponencial · <code>O(d)</code> = lineal en d
+- Búsqueda no informada (a ciegas)
+  - No usa información del estado; no discrimina estados más o menos prometedores
+  - <b>Búsqueda en anchura</b> (amplitud)
+    - Expande por <b>niveles/capas</b> (misma <code>g</code> en una capa) · <b>cola FIFO</b> · nunca reexpande (cada estado sale con su g mínima)
+    - <b>Completa</b>; <b>óptima si el coste de las acciones es uniforme</b>
+    - Tiempo y espacio <code>O(b^d)</code> → el factor más limitante suele ser la <b>memoria</b>
+    - <b>Búsqueda de costo uniforme</b> (costes no uniformes): solución al <b>expandir</b> (no generar) la meta; se expanden primero los de menor <code>g</code> (lista de listas por g)
+  - <b>Búsqueda en profundidad</b>
+    - Prefiere nodos de mayor profundidad; <b>backtracking</b> al llegar a un estado sin sucesores · <b>pila LIFO</b>
+    - Sin lista cerrada: solo guarda el <b>camino actual</b> (abierta = hermanos sin expandir)
+    - <b>Incompleta</b> en espacios infinitos; completa en finitos si se evitan ciclos (duplicados en el camino actual)
+    - <b>No óptima</b> · tiempo <code>O(b^d)</code> · espacio <b><code>O(bd)</code></b> (su gran ventaja)
+    - <b>Ramificación y acotación</b> (<i>branch and bound</i>): guardar coste de la solución y podar; la última es óptima, pero suele expandir muchos más nodos que la anchura
+    - <b>Tabla de transposición</b>: tabla hash como la cerrada pero limitada por un umbral de memoria, para reducir reexpansiones
+    - Usar costes no cambia nada (sin garantía de calidad)
+  - <b>Búsqueda de profundidad iterativa</b>
+    - Varias búsquedas en profundidad con <b>límite de profundidad creciente</b> (de 1 hasta d)
+    - <b>Completa y óptima</b>; espacio <code>O(bd)</code>; no cae en ciclos ni ramas infinitas
+    - Coste: regenerar niveles inferiores; poco relevante porque la última iteración domina (b=10, d=5: 123 450 frente a 111 110 nodos, &lt;25 % extra)
+    - Admite tablas de transposición (se pueden conservar entre iteraciones)
+    - Con costes: límite de <b>coste</b>; nuevo límite = coste mínimo entre los nodos podados (p. ej. 100 → 102); costes muy diversos ⇒ muchas iteraciones
+- Búsqueda informada
+  - Usa una <b>función heurística</b> <code>h(s)</code> dependiente del estado para estimar cómo de prometedor es un nodo (p. ej. distancia euclídea)
+  - Función de evaluación: <code>f(s) = α·g(s) + β·h(s)</code>; menor f = más idóneo; los pesos caracterizan el algoritmo
+  - Heurísticas = solución de una <b>versión relajada</b> del problema (quitar carreteras, ignorar capacidad de ascensores)
+  - Propiedades de una heurística
+    - <b>Admisible</b>: <b>nunca sobreestima</b> el coste a la meta más próxima; toda relajación da una heurística admisible; valores más altos ⇒ más informada
+    - <b>Consistente</b>: la f de un hijo nunca es menor que la del padre (f monotónicamente creciente) · <code>h(s) ≤ c(s,s') + h(s')</code>
+    - <b>Consistente ⇒ admisible</b>, pero no al revés
+  - <b>Algoritmo de escalada</b>: elegir siempre el sucesor de menor h
+    - <b>No completo</b> (ciclos, <b>mínimos locales</b>) y sin garantía de optimalidad
+  - <b>Algoritmos de mejor primero</b>
+    - Ordenan la abierta por <code>f</code> (cola con prioridad o lista de listas por f) y expanden el de menor f; mantienen abierta y cerrada
+    - Parada: la meta debe <b>expandirse</b>, no basta con generarla
+    - <b>Completos</b>; tiempo y espacio <code>O(b^d)</code>; cada nivel = una <b>capa f</b>
+    - Si se genera un estado con menor g: actualizar punteros y reinsertar en abierta
+    - Casos según los pesos
+      - <code>f = g</code>: <b>anchura con costes</b>; f monótona, nunca reexpande, <b>óptima</b>
+      - <code>f = h</code>: <b>búsqueda avariciosa o voraz</b>; converge rápido, <b>sin garantía de optimalidad</b>, depende de la heurística
+      - <code>f = g + h</code>: <b>A*</b>; <b>óptimo si h es admisible</b>; si h es <b>consistente</b> nunca reexpande y ningún otro algoritmo óptimo con la misma heurística expande menos nodos
+      - <code>f = g + W·h</code>, <code>W &gt; 1</code>: <b>A* ponderado</b>; puede hacer h inadmisible, no asegura optimalidad (óptimo en un factor de W); entre avariciosa y A*
+    - Ponderar <code>g</code> no tiene sentido (reduce la guía de la heurística); ponderar ambos equivale a ponderar uno
+    - <b>Romper empates</b> en la misma capa f: expandir primero el de <b>menor h</b>; crítico en la última capa f (domina el tamaño del árbol)
+  - <b>A* de profundidad iterativa</b>
+    - Problema de A*: consumo de memoria
+    - Como profundidad iterativa pero el <b>límite se determina por <code>f(s)</code></b> y no por <code>g(s)</code>; conserva las propiedades de A* con poca memoria
