@@ -1,0 +1,90 @@
+---
+asignatura: te
+tema: T4
+num: "4"
+titulo: "Diseño de la experiencia de usuario (UX)"
+clave: "La <b>UX</b> busca productos <b>útiles, usables y deseables</b> (en ese orden); el <b>DCU</b> es el método iterativo para lograrla, y su diseño sigue cuatro fases: <b>investigación, análisis, implementación y evaluación</b>."
+orden: 4
+---
+
+- Introducción a la experiencia de usuario (UX)
+  - Hoy tiene más importancia la <b>UX</b> que el propio desarrollo o la tecnología: vía de diferenciación y <b>fidelidad</b> a la marca (Apple, Nike, BMW)
+  - Concepto asociado a la interacción hombre-máquina (<i>Human-Computer Interaction</i>)
+    - Persigue que sensaciones y percepciones del usuario sobre un producto sean óptimas
+    - Engloba comportamiento, emociones y actitud al usar un producto o servicio
+  - Conceptos que no deben confundirse
+    - <b>Consumidor</b>: compra o adquiere un producto o servicio
+    - <b>Cliente</b>: compra de forma habitual productos de la misma empresa
+    - <b>Usuario</b>: quien disfruta del uso de un producto o servicio (al usarlo se produce una <b>interacción</b>)
+  - La UX va más allá de la <b>usabilidad</b> (facilidad de uso: lograr objetivos de modo eficiente y efectivo), que es <b>uno de sus atributos</b>
+  - Componentes de la UX, en este orden: <b>utilidad → usabilidad → deseabilidad</b>
+    - Requiere conocer contextos y hábitos de uso y necesidades; depende también de <b>emociones</b>
+  - <b>UXD</b> (User Experience Design) ≠ <b>UID</b> (User Interface Design)
+    - <b>UI</b>: aquello con lo que interactúa directamente el usuario, la cara visible (agrupación, iconos, indicadores visuales)
+    - <b>UX</b>: cómo disfruta globalmente el usuario del producto; la UI es el medio o herramienta
+  - Definición resumen de UX: conjunto de factores que provocan una percepción positiva o negativa de un producto/servicio tras la interacción, incluyendo datos objetivos y <b>emociones</b>
+- Diseño centrado en el usuario (<code>DCU</code> / <code>UCD</code>, <i>User-Centered Design</i>)
+  - Consenso: el mejor método para crear una adecuada UX
+  - Metodología centrada en satisfacer las necesidades concretas de los usuarios → mejor experiencia y máxima satisfacción
+    - Adapta la tecnología a las expectativas del usuario; interfaces que minimizan la complejidad
+    - Proceso fuertemente dirigido por la <b>información sobre los usuarios</b>
+  - Tres preguntas previas bien documentadas: <b>¿quiénes?</b>, <b>¿por qué?</b> y <b>¿cómo?</b> se usará el producto
+  - Diseños probados con usuarios reales → mejoras antes del lanzamiento, diseños validados
+  - Cambia el paradigma: en otros procesos es el usuario quien debe adaptarse (curva de aprendizaje)
+  - Proceso <b>cíclico e iterativo</b>; el <i>feedback</i> son la evaluación y las pruebas de usuarios; termina al alcanzar los objetivos de cada entrega
+  - Norma <b><code>ISO 13407</code></b>: cuatro etapas
+    - Definición del <b>contexto de uso</b>
+    - <b>Especificación de requisitos</b>
+    - Producir <b>soluciones de diseño</b>
+    - <b>Evaluación</b> de las soluciones
+  - Psicología y necesidades del usuario
+    - <b>Necesidad</b>: sensación de carencia física y/o psíquica; sin demanda real, difícil éxito
+    - <b>Pirámide de Maslow</b> (Psicología Humanista): cuanto más básica considere el usuario su necesidad del producto, más posibilidades de éxito
+    - Necesidades y prioridades son <b>dinámicas</b> (sociedad, situación personal, nuevos productos)
+    - <b>Psicología del usuario</b>: conjunto de reacciones cerebrales que provoca un diseño (apps, webs, bots, asistentes de voz)
+    - Un mismo diseño puede interpretarse de formas muy diferentes
+    - Bien diseñado: fácil de interpretar, con pistas (visuales) · mal diseñado: sin pistas o contradictorias → <b>frustración</b> (lo peor)
+- Metodología para el diseño de UX
+  - Estudia la relación usuario-producto de forma <b>holística</b>: del "antes" de la adquisición al "después" del fin de uso; incluye <b>emociones</b>
+  - Integra utilidad con placer y diversión del usuario
+  - Cuatro fases: <b>investigación → análisis → implementación → evaluación</b>
+  - <b>Investigación</b>: conocer la realidad y al usuario (implicar al cliente)
+    - Mejor método: la <b>observación</b> (centrada en dificultades e ineficiencias) + análisis; los diseñadores ofrecen la solución (cita de Henry Ford: "un caballo más rápido")
+    - <b>Encuestas y entrevistas</b>: cualitativas, preguntas estructuradas, postura <b>neutral</b>, guion escrito; <b><i>Focus Group</i></b> (interacción entre participantes)
+    - <b><i>Card sorting</i></b>: cómo ordenan y agrupan conceptos en tarjetas → <b>modelos mentales</b>
+      - Cualitativo o cuantitativo · <b>abierto</b> (agrupación libre) o <b>cerrado</b> (grupos predefinidos)
+      - Rápido, fiable y barato, pero puede inducir a errores sin análisis cuidadoso
+    - <b>Aproximación etnográfica</b>: observador integrado en el ambiente ("microsociedad"); validar o inspirar
+    - <b>"Personas" y "escenarios"</b>: personajes ficticios con características reales; <b>arquetipos</b>, no estereotipos
+      - Ficha: nombre, edad, foto, ocupación, vida personal, preocupaciones, hábitos…
+      - Escenario: situación concreta en la que el personaje interactúa con el producto
+  - <b>Análisis</b>: interacción usuario-producto y <b>puntos de contacto</b>
+    - <b><code>CJM</code> (Customer Journey Mapping)</b> / viaje por la experiencia: diagrama del proceso completo, desde antes de la compra hasta el fin de uso
+      - Con usuarios ficticios (diseño) o reales (vida útil)
+      - Etapas definidas por <b>momentos</b> (objetivos, duración, eficiencia), <b>artefactos</b> (puntos de interacción críticos) y <b>sensaciones</b> (estado emocional)
+      - Carácter visual y dinámico, trabajo en grupo en pizarra
+    - <b><i>Touch points</i></b>: cada interacción con la marca genera estímulos y emociones; claves antes de la compra; tras ella → fidelización o pérdida
+  - <b>Implementación</b>: concretar en un prototipo inicial
+    - <b><i>Blueprint</i> o plano de servicio</b>: visualiza especificaciones y procesos; implementa conclusiones del CJM; finaliza la formalización y diseño
+      - Pasos: <b>evidencia física</b> · <b>acciones del cliente</b> · <b>puntos de contacto</b> · <b>acciones no visibles</b> · <b>apoyos o soportes</b>
+  - <b>Evaluación</b>: cuantificar valoración, satisfacción y eficiencia
+    - <b>Prototipado</b>: probar la usabilidad antes de la puesta en marcha; al inicio o tras evaluar; involucrar usuarios y trabajadores
+      - <b><i>Role playing</i></b>: recrear el servicio en ensayo (clientes o empleados actuando como clientes)
+      - <b>Maquetas</b>: <i>wireframe</i>, modelado en papel, vídeo
+    - <b>Test de usuarios</b>: observar usuarios de perfiles diferentes realizando objetivos
+      - <b>Nielsen</b>: <b>15 personas</b> representativas, en <b>3 pruebas de 5</b>, para abarcar el 100 % de usuarios
+      - Protocolo <b><i>think aloud</i></b>: el usuario verbaliza sus pensamientos
+      - Ficheros <b>log</b> y <b><i>web usage mining</i></b> (relaciones estadísticas de navegación)
+    - Otras: <b>evaluación heurística</b> (análisis del diseño en busca de problemas de usabilidad), <b><i>eye tracking</i></b> (percepción visual), <i>shadowing</i>, grupos de discusión, triadas, <i>mistery shopping</i>
+  - Proceso <b>cíclico de mejora continua</b> con el usuario en el centro
+- Buenas prácticas en el prototipado
+  - Definir el <b>alcance</b>: los prototipos rápidos <b>no</b> evolucionan a soluciones operativas; solo ayudan a visualizar la UX
+  - ¿Qué prototipar? Interacciones complejas, nuevas funcionalidades, cambios de flujo, diseño o tecnología
+  - ¿Cuánto? Regla del <b>20 % de la funcionalidad que se usa el 80 % del tiempo</b>
+  - Dotar de una <b>historia</b>: caminos/escenarios de uso que simulará
+  - Dimensiones de la <b>fidelidad</b>
+    - <b>Visual</b> (boceto ↔ estilo definido): alta fidelidad demasiado pronto distrae
+    - <b>Funcional</b> (estático ↔ interactivo): distrae menos; permite pruebas de usabilidad
+    - <b>De contenido</b> (<i>lorem ipsum</i> ↔ textos reales): muy distractora, solo en las últimas etapas
+  - Qué hacer: colaborar con todas las partes · rebajar expectativas (medio, no fin) · incluir <b>retardos realistas</b> · reutilizar · advertir que es solo un prototipo
+  - Qué NO hacer: prototipar lo no implementable · tomar cada cambio como nuevo requisito · evaluar sin preguntas concretas · prototiparlo todo

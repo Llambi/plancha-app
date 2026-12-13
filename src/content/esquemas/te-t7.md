@@ -1,0 +1,72 @@
+---
+asignatura: te
+tema: T7
+num: "7"
+titulo: "Internet de las cosas (IoT) Parte II"
+clave: "Para reducir la latencia de la nube, el IoT procesa cerca de la fuente: <b>Edge</b> (en los propios dispositivos) y <b>Fog</b> (en la red local). Además: <b>smart cities</b>, <b>gemelos digitales</b> (necesitan datos reales del homólogo físico) y <b>gestión de proyectos IoT</b> (ciclos de vida, PMBOK, Scrum, Kanban)."
+orden: 7
+---
+
+- Más allá de la computación en la nube
+  - <i>Cloud computing</i>: flexibilidad, escalabilidad, seguridad, acceso simultáneo… pero modelo centralizado con <b>latencias</b> no cortas
+    - IoT genera enormes volúmenes de datos; al llegar a la nube suele ser tarde para actuar
+  - <b><i>Edge Computing</i></b> (computación en el extremo de la red)
+    - Lleva el procesamiento <b>cerca de la fuente de datos</b>, sin enviarlos a la nube → mejora velocidad y rendimiento
+    - Adecuada para dispositivos IoT con <b>conectividad pobre</b>
+    - Core vs borde: depende de su lugar en el <b>diagrama de red</b>, no de la ubicación física (un PC de sobremesa puede ser del extremo si el negocio está en la nube)
+  - <b><i>Fog Computing</i></b> (computación en la niebla)
+    - Estructura <b>descentralizada</b>, emergente como nueva generación de la nube
+    - Almacenamiento y procesamiento distribuidos de forma lógica y eficiente <b>entre la fuente y la nube</b>
+  - Ambas afrontan el aumento de ancho de banda y "acercan" la nube (menos latencia y costes, más calidad)
+  - <b>Diferencia clave</b>: Fog lleva la inteligencia de validación de datos a la <b>red local</b>; Edge, a los <b>propios dispositivos</b>
+  - Con <b>5G</b> (latencia de <span class='mono'>1 ms</span>): nodos de procesamiento y almacenamiento en la <b>red de acceso radio</b> ("nube en el extremo")
+    - Posición privilegiada de los <b>operadores con red de acceso radio propia</b> (no virtuales); con LPWAN cierran el círculo
+- Ciudades inteligentes (<i>smart cities</i>)
+  - Convergen IoT, <i>e-Mobility</i>, <i>Data Science</i>…
+  - Técnicas para la <b>transformación digital</b> de las ciudades: más acogedoras, eficientes, respetuosas con el medio ambiente, centradas en el ciudadano → más competitivas
+  - Parte muy importante: la <b>colaboración de una ciudadanía comprometida</b> (retroalimentación continua)
+    - Avisos por app de socavones, mobiliario dañado, semáforos, basuras → <b><i>crowdsourced city</i></b> (ciudad de colaboración abierta distribuida)
+  - Debate: <b>privacidad y soberanía de los datos</b>
+    - Riesgo de convertirse en aparato de control / vigilancia masiva (transporte, parquímetros con matrícula, telemetría de suministros)
+    - Ej.: "Crédito Social" en China
+- Gemelos digitales (<i>digital twin</i>)
+  - <b>Réplica digital</b> de un producto, proceso o sistema físico a partir de información de <b>sensores</b>
+    - Pretende ser réplica actualizada y exacta; información de elementos y dinámica a lo largo del ciclo de vida
+  - Objetivos (analítica + monitorización)
+    - <b>Anticiparse</b> a problemas o anomalías
+    - Probar modificaciones para nuevos productos
+    - Simular el funcionamiento tras ajustes personalizados de clientes
+  - Tecnologías: IA, <i>machine learning</i>, analítica predictiva, telemetría de sensores
+  - Resultados: <i>time to market</i> reducido <b>casi a la mitad</b>; productividad <b>+ casi 20 %</b>
+  - Esencial: <b>sin datos reales del homólogo físico no se puede construir</b>
+  - Mecánica: sensores en tiempo real → sistema local o nube (compara con histórico y modelos ideales) → gemelo digital → probar cambios → solo si se validan virtualmente, <b>producción física</b>
+  - Industrias: fabricación, energía, transporte, construcción (motores de aviación, locomotoras, plataformas petrolíferas, turbinas eólicas)
+- Proyectos IoT
+  - <b>Proyecto</b>: esfuerzo <b>temporal</b> para crear un <b>único</b> producto o servicio; ≠ <b>operaciones</b> (hacer una carretera vs mantenerla)
+  - <b>Gestión de proyectos</b>: aplicar conocimientos, habilidades, herramientas y técnicas para satisfacer a los interesados (<i>stakeholders</i>)
+  - Producto más habitual de un proyecto IoT: <b>software</b> (+ hardware con sensores/actuadores)
+  - <b>Ciclo de vida del software</b>: evolución desde la concepción hasta la retirada, en fases (marco de procesos, actividades y tareas)
+    - Modelos desde <b>1968</b>
+    - <b>Cascada</b>: verificación al final → corregir errores muy costoso
+    - <b>Espiral</b> (<b>Boehm, 1986</b>): gestión del riesgo y control de calidad; iterativo; participación continua del cliente; prototipos; exige equipos muy preparados
+    - <b>Iterativo e incremental</b>: de los más usados; valor continuo al cliente con pequeños entregables
+  - <b>Metodología</b>: conjunto de procedimientos para producir y mantener software (fases, actividades, tareas, participantes; usa técnicas)
+    - Ej.: MÉTRICA 3, <code>SSADM</code>, <code>RUP</code>, <code>XP</code>, <code>PRINCE2</code>, <code>IPMA</code>, <code>ISO 21500:2012</code>
+    - Definición de <b>requisitos</b>: paso crucial (lenguaje y alcance compartidos)
+  - <b>PMI</b> (Project Management Institute): asociación sin ánimo de lucro; certificación <b>PMP</b>
+    - <b><code>PMBOK</code></b>: <b>no es una metodología</b>, sino una guía de estándares/buenas prácticas adaptable; 6.ª versión en septiembre de 2017
+  - <b>Gestión ágil</b>: flexibilidad e inmediatez; útil con requisitos poco claros o cambiantes (Scrum, Kanban, Scrumban, XP)
+    - <b>Scrum</b>: Nonaka y Takeuchi, principios de los 80 (Fuji-Xerox, Canon, Honda); nombre del rugby (trabajo en equipo)
+      - Iteraciones (<b><i>sprints</i></b>) de <b>2 a 4 semanas</b>, cada una con un entregable
+      - <b>Pila de producto</b> priorizada (gestionada por el cliente con el equipo) y <b>pila del sprint</b> con responsable
+    - <b>Kanban</b>: Japón, ~<b>1950</b>, flujo de materiales en producción; soluciona el exceso de tareas en la pila
+      - <b>Visualización</b> del flujo (tarjetas en tablero)
+      - <b>Limitación del trabajo en curso</b> (<code>WIP</code>, Work In Progress)
+      - Medición del <b>tiempo de ciclo</b> (tiempo medio por elemento, lo más pequeño y predecible)
+  - Entornos: como mínimo <b>desarrollo/pruebas</b> y <b>producción</b> (ej.: aparcamiento con sensores LPWAN: pruebas en cinco calles → producción en varias ciudades)
+    - Examinar exhaustivamente producción: usuarios reales revelan situaciones no contempladas (seguridad)
+  - Estimación: tres líneas base <b>alcance, tiempo y coste</b>; se imponen las metodologías ágiles
+    - Costes ocultos: <b>complejidad estructural</b>, <b>complejidad del código</b> (librerías de terceros), <b>cambios en el entorno externo</b>
+    - Enfoque frecuente: prefijar <b>plazo y presupuesto</b> y lograr la mejor versión con entregas iterativas
+  - Gestión de equipos: expertos IoT escasos; <b>formación continua</b>; equipos de alto rendimiento (autonomía, <i>feedback</i>, expectativas claras)
+    - Perfiles: <b>analista de negocio</b> · <b>jefe de proyecto</b> · <b>arquitecto de sistemas</b> (infraestructura cloud escalable y tolerante a fallos) · <b>ingeniero de desarrollo</b> · <b>experto en IoT</b> (arquitectura global SW/HW) · también expertos en <b>UX</b>

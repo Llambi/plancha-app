@@ -1,0 +1,72 @@
+---
+asignatura: te
+tema: T3
+num: "3"
+titulo: "Servicios basados en localización"
+clave: "Los <b>LBS</b> integran la ubicación de un dispositivo con información de contexto para dar valor añadido; la localización puede ser <b>basada en red</b> o <b>basada en terminal</b> (sobre todo <b>GNSS</b>, mejorado con <b>A-GPS</b>), y en interiores se recurre a <b>beacons</b> BLE."
+orden: 3
+---
+
+- Servicios basados en localización (<code>LBS</code>, <i>Location Based Services</i>)
+  - Definición: servicios que integran la <b>ubicación</b> (geográfica, de red o conceptual) de un dispositivo móvil con otra <b>información de contexto</b> relevante, aportando <b>valor añadido</b>
+  - Coloquialmente "geolocalización móvil": desde mapas y guiado hasta realidad aumentada (fenómeno <i>Pokemon Go</i>)
+  - Clasificación según el objeto localizado
+    - <b>Orientados a personas</b>: determinar la ubicación de una persona o usarla para un servicio (p. ej. empleado de parques notifica una incidencia con su ubicación)
+      - La persona localizada <b>siempre controla</b> el servicio y decide explícitamente cuándo se obtiene/usa su ubicación (privacidad)
+      - Control explícito también de la <b>duración</b> de la cesión (WhatsApp, "compartir ubicación" de Google Maps)
+    - <b>Orientados a dispositivos</b>: externos al usuario; conocer la ubicación de dispositivos que la comparten
+      - Gestión de flotas, recuperación de vehículos robados (dispositivo embarcado, autónomo, sin intervención humana)
+      - <i>Carsharing</i>: vehículos cercanos + telemetría (nivel de batería)
+  - Clasificación según la intervención del sujeto
+    - <b>Reactivos</b>: siempre activados <b>explícitamente por el usuario</b> (p. ej. farmacias de guardia más próximas)
+      - Requieren interacción usuario-servicio; en monitorización continua, elevado tráfico → regular frecuencia de actualización
+    - <b>Proactivos</b> (tipo <b>Push</b>): se inician automáticamente ante un <b>evento de localización</b> predefinido (acercarse, entrar o salir de una zona)
+      - Ej.: marketing móvil con oferta al acercarse a una tienda (con consentimiento previo)
+      - Interacción <b>asíncrona</b> → requiere <b>monitorización continua</b> del usuario
+  - Exigencia de exactitud según la aplicación (Tabla 1)
+    - <b>Alta</b>: direcciones y guiado · emergencias · seguimiento de activos valiosos
+    - <b>Media-Alta</b>: realidad aumentada · comercio electrónico móvil · publicidad geolocalizada
+    - <b>Media</b>: gestión de flotas · <b>Media-Baja</b>: información de tráfico
+    - Ej.: guiar a un peatón a un cajero no es viable con exactitud de 500 m
+- Tecnologías para la localización móvil
+  - <b>Basada en red</b>: la localiza la <b>infraestructura del operador</b>
+    - Siempre disponible si el móvil está operativo y conectado; <b>independiente del tipo de dispositivo</b> (aunque no sea smartphone)
+    - El operador sabe como mínimo qué antena se usa (<code>BTS</code>/<code>Nodo-B</code>/<code>eNodoB</code>); <b>trilateración</b> con tres antenas
+  - <b>Basada en terminal</b>: el propio dispositivo, de forma <b>autónoma</b>, obtiene su posición (receptor GPS y sensores integrados de fábrica)
+- Localización basada en GNSS
+  - <code>GNSS</code> (Global Navigation Satellite System): constelación de satélites que transmiten señales con datos de tiempo y ayuda a la localización; el receptor calcula la ubicación
+  - Cobertura <b>global</b>: <b>GPS</b> (EE. UU.) · <b>Galileo</b> (UE) · <b>GLONASS</b> (Rusia) · <b>BeiDou</b> (China)
+  - Regionales: <code>IRNSS</code> (India) · <code>QZSS</code> (Japón)
+  - GPS: constelación de <b>24 satélites</b> alimentados por energía solar; posición como latitud, longitud y otros datos
+  - Opción más interesante basada en terminal (cobertura global, alta exactitud)
+  - Inconvenientes: <b>alto consumo energético</b> del receptor · tiempo alto para la primera posición · <b>mala cobertura en interiores</b>
+    - <b><code>TTFF</code> (Time To First Fix)</b>: tiempo de primera adquisición; alto al encender en un lugar distinto del último uso (puede ser varios minutos)
+  - <b>GNSS Asistido</b> · <b><code>A-GPS</code></b>: GPS integrado en las redes del operador, que ayudan a acelerar la búsqueda
+    - Mejoras: <b>más precisión</b>, <b>menos tiempo de adquisición</b>, <b>menor consumo</b>, <b>más sensibilidad</b> del receptor
+  - Localización física basada en terminal (Tabla 2)
+    - Satélite (GPS, Galileo): basado en terminal · señales GNSS
+    - Satélite + red móvil (A-GPS): basado en terminal <b>y</b> asistido por la red · GNSS + red móvil 2G/3G/4G
+  - En smartphones cabe esperar <b>peor precisión y exactitud</b> que en GNSS de propósito específico (espacio, batería, <b>antena GNSS integrada</b>)
+- Precisión y exactitud (Vocabulario Internacional de Metrología)
+  - <b>Exactitud</b>: proximidad entre un valor medido y el <b>valor verdadero</b> del mensurando
+  - <b>Precisión</b>: proximidad entre valores medidos en <b>mediciones repetidas</b> bajo condiciones específicas (repetibilidad/reproducibilidad)
+    - Asociada a la <b>dispersión</b> (desviación típica, varianza)
+  - Registro en grados decimales con <i>datum</i> <code>WGS-1984</code> (referencia original del GPS, equivalente al <code>ETRS-89</code> europeo)
+    - <b><i>Datum</i></b>: conjunto de parámetros que sirven de origen para medir en la Tierra (no es un elipsoide perfecto)
+  - Se transforman a coordenadas planimétricas en metros (<code>UTM</code>) respecto a un punto de referencia (X<sub>real</sub>, Y<sub>real</sub>)
+  - <span class='mono'>Exactitud<sub>i</sub> = √(e<sub>xi</sub>² + e<sub>yi</sub>²)</span>, con e<sub>xi</sub> = X<sub>i</sub> − X<sub>real</sub>, e<sub>yi</sub> = Y<sub>i</sub> − Y<sub>real</sub>
+  - <span class='mono'>Precisión<sub>i</sub> = √(DeltaX² + DeltaY²)</span>: usa la <b>media muestral</b> en lugar del valor real
+- Beacons: localización por proximidad
+  - En interiores la señal GNSS no llega o llega atenuada → potencia de señal WiFi, balizas, sensores geomagnéticos…
+  - <b>Balizas o <i>beacons</i></b>: dispositivos pequeños con <b>Bluetooth</b> que transmiten cíclicamente una señal a los móviles cercanos
+    - La señal incluye un <b>ID único</b> para cada baliza fabricada en el mundo
+    - Pila de hasta cuatro años
+  - Funcionamiento (móvil con Bluetooth y, a veces, app activa): detecta el beacon → obtiene su ID → con el ID obtiene información del contexto
+  - Ej.: aeropuerto, información de la cinta de equipaje y distancia restante
+  - Tipos
+    - <b><code>iBeacon</code></b>: ecosistema <b>Apple</b>
+    - <b><code>Eddystone</code></b>: de <b>Google</b> (Android); <b>más versátil</b>: envía además URL o telemetría (distancias → navegación en interiores)
+  - Inconveniente: muchos usuarios desactivan el Bluetooth por consumo; con <b><code>BLE</code> (Bluetooth Low Energy)</b> el consumo es realmente reducido
+  - Bluetooth clásico vs BLE (fig. 11)
+    - Ambos 2,4 GHz · alcance 30 m vs 50 m · tasa 1–3 Mbit/s vs 1 Mbit/s
+    - Latencia ~100 ms vs 6 ms · consumo 1 (referencia) vs 0,01–0,5 · seguridad BLE: AES de 128 bits
