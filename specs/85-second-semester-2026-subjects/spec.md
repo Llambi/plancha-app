@@ -46,13 +46,14 @@ mezclado con lo antiguo.
    (`<code>-t<N>.md`) con su `titulo` y `clave`.
 3. **Dado** la portada, **cuando** se carga, **entonces** aparece primero la
    sección «2º semestre 2026» (abierta) con las tarjetas de las asignaturas
-   nuevas, y después «Semestres anteriores» con DAR, SOA, SI, CL y MongoDB.
-4. **Dado** la sección «Semestres anteriores», **cuando** el usuario la pliega o
+   nuevas, y después «1er semestre 2026» (periodo `2026-1`) con DAR, SOA, SI, CL y
+   MongoDB.
+4. **Dado** una sección de semestre pasado («1er semestre 2026»), **cuando** el usuario la pliega o
    despliega y recarga, **entonces** se conserva el último estado (por defecto,
    plegada).
 5. **Dado** un filtro por tipo activo (`?tipo=practica|teoria|guia`), **cuando**
    una sección no tiene tarjetas de ese tipo, **entonces** la sección se oculta;
-   y si el filtro solo tiene resultados en «Semestres anteriores», esa sección se
+   y si el filtro solo tiene resultados en semestres pasados, esa sección se
    muestra desplegada.
 6. **Dado** las tarjetas de práctica antiguas, **cuando** hay progreso guardado,
    **entonces** la insignia de progreso y el «último estudio» se siguen viendo
@@ -91,6 +92,6 @@ mezclado con lo antiguo.
 
 ## Dudas abiertas
 
-- ¿A qué periodo pertenecen DAR, SOA, SI, CL y MongoDB? Si no se concreta, se
-  agrupan todas en «Semestres anteriores» sin subdividir.
+- ~~¿A qué periodo pertenecen DAR, SOA, SI, CL y MongoDB?~~ Resuelto (Hugo,
+  2026-12-13): 1er semestre 2026 → `periodo: '2026-1'`.
 - ¿Colores y siglas propuestos OK?

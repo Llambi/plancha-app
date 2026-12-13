@@ -15,13 +15,13 @@
   - Commit: `feat(asignaturas): register 2nd-semester 2026 subjects with periodo (refs #85)`
 
 - [ ] **T2 — Agrupar tarjetas por periodo (lógica pura)**
-  - Test (rojo): `tests/unit/home-groups.test.ts` — actual primero, omite vacíos, conserva orden, desconocido → anteriores.
+  - Test (rojo): `tests/unit/home-groups.test.ts` — actual primero, omite vacíos, conserva orden, desconocido → sección «Otros» al final.
   - Implementación: `src/lib/home-groups.ts`.
   - Commit: `feat(home): add pure grouping of home cards by periodo (refs #85)`
 
-- [ ] **T3 — Portada por secciones (actual + anteriores plegable)**
-  - Test (rojo): `tests/e2e/home-semestres.spec.ts` — orden de secciones, anteriores plegada por defecto, estado persistido, filtro oculta/abre secciones, 375 px sin desborde.
-  - Implementación: `src/pages/index.astro` (marcado, script, estilos, hero); ajuste mínimo de `tests/e2e/home-*.spec.ts` existentes con helper `openAnteriores`.
+- [ ] **T3 — Portada por secciones (actual + semestres pasados plegables)**
+  - Test (rojo): `tests/e2e/home-semestres.spec.ts` — orden de secciones, «1er semestre 2026» plegada por defecto, estado persistido, filtro oculta/abre secciones, 375 px sin desborde.
+  - Implementación: `src/pages/index.astro` (marcado, script, estilos, hero); ajuste mínimo de `tests/e2e/home-*.spec.ts` existentes con helper `openPeriodo`.
   - Commit: `feat(home): group home by semester with collapsible past section (refs #85)`
 
 - [ ] **T4 — Test de cobertura de esquemas**

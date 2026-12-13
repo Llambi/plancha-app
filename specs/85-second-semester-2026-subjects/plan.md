@@ -20,7 +20,7 @@ existentes por periodo con una función pura testeable, sin rehacer las tarjetas
 ├ ● 2º semestre 2026 ─────────────────────────── 5 asignaturas ─────────────────┤
 │  [AAMD Esquemas] [IAIC Esquemas] [IG Esquemas] [SMPC Esquemas] [TE Esquemas]  │
 │   (cuando lleguen los tests, sus tarjetas de Práctica aparecerán aquí solas)  │
-├ ▸ Semestres anteriores ─────────────────────── 5 asignaturas · 9 documentos ─┤
+├ ▸ 1er semestre 2026 ─────────────────────────── 5 asignaturas · 9 documentos ─┤
 │   (plegada por defecto; <details> nativo, estado en localStorage)             │
 │   DAR · SOA · SI · CL · MongoDB — misma rejilla de siempre                    │
 └ Copia de seguridad ───────────────────────────────────────────────────────────┘
@@ -28,10 +28,12 @@ existentes por periodo con una función pura testeable, sin rehacer las tarjetas
 
 - **Secciones = `<details>` nativo** (accesible por teclado y lector sin JS
   extra). La del semestre actual siempre abierta (sin plegar: `<section>` con
-  `<h2>`); la de anteriores, `<details>` con `<summary>` que contiene el `<h2>`.
-- **Estado recordado** en `localStorage('plancha:home:anteriores-open')`.
+  `<h2>`); cada semestre pasado, su propio `<details>` con `<summary>` que contiene
+  el `<h2>` (hoy solo «1er semestre 2026»; los futuros semestres pasados se
+  añaden solos al cambiar `PERIODO_ACTUAL`).
+- **Estado recordado** en `localStorage('plancha:home:open:<periodo>')`, por periodo.
 - **Filtro**: el script actual ya marca `hidden` por tarjeta; se amplía para
-  ocultar una sección sin coincidencias y abrir «anteriores» si es la única con
+  ocultar una sección sin coincidencias y abrir la(s) sección(es) pasada(s) si son las únicas con
   resultados (criterio 5). El mensaje «No hay documentos de este tipo» se
   mantiene para el caso global.
 - **Dentro de cada sección** se mantiene la ordenación actual (asignatura, tipo),
@@ -46,8 +48,8 @@ existentes por periodo con una función pura testeable, sin rehacer las tarjetas
 
 - `src/data/asignaturas.ts` — `AsignaturaMeta.periodo: string` (vocabulario de
   dominio en español); 5 entradas nuevas con `periodo: '2026-2'`; las antiguas con
-  `periodo: 'anteriores'`. Nuevo `PERIODOS` (id, label, orden) y
-  `PERIODO_ACTUAL = '2026-2'`. `meta()` fallback → `'anteriores'`.
+  `periodo: '2026-1'` (confirmado por Hugo). Nuevo `PERIODOS` (id, label, orden) y
+  `PERIODO_ACTUAL = '2026-2'`. `meta()` fallback → periodo pasado más reciente.
 - `src/lib/home-groups.ts` (nuevo) — `groupCardsByPeriodo(cards, periodos)` pura:
   devuelve secciones ordenadas (actual primero), sin secciones vacías.
 - `src/pages/index.astro` — renderiza secciones; script de filtro ampliado para
@@ -73,16 +75,16 @@ existentes por periodo con una función pura testeable, sin rehacer las tarjetas
     `periodo` está en `PERIODOS`.
   - `home-groups.test.ts`: orden (actual primero), omite periodos vacíos,
     conserva el orden de tarjetas dentro de la sección, periodo desconocido →
-    anteriores.
+    al final, en una sección «Otros».
   - `esquemas-coverage.test.ts`: vía `getCollection('esquemas')`, nº de temas por
     asignatura (11/10/10/12/10), `orden` 1..N sin huecos, y ningún `test`/
     `desarrollo` para las nuevas (criterio 8).
 - **E2E (Playwright)** `home-semestres.spec.ts`: sección actual primero y
-  abierta; anteriores plegada por defecto; pliega/despliega persiste tras recarga;
-  `?tipo=practica` oculta la sección actual (aún sin práctica) y abre anteriores;
+  abierta; «1er semestre 2026» plegada por defecto; pliega/despliega persiste tras recarga;
+  `?tipo=practica` oculta la sección actual (aún sin práctica) y abre «1er semestre 2026»;
   móvil 375 px sin scroll horizontal. Los e2e existentes de portada se ajustan
-  solo si necesitan desplegar «anteriores» antes de mirar tarjetas antiguas
-  (helper `openAnteriores(page)`), sin cambiar lo que afirman.
+  solo si necesitan desplegar «1er semestre 2026» antes de mirar tarjetas antiguas
+  (helper `openPeriodo(page, '2026-1')`), sin cambiar lo que afirman.
 - **a11y**: `a11y.spec.ts` (axe) ya cubre la home; se ejecuta con las secciones
   nuevas.
 - **Contenido**: `astro check` + `astro build`; revisión visual de un esquema por
@@ -101,8 +103,8 @@ existentes por periodo con una función pura testeable, sin rehacer las tarjetas
 
 ## Riesgos / decisiones
 
-- **Periodo de las antiguas desconocido** → se agrupan en «Semestres anteriores»
-  sin subdividir. Si Hugo indica sus semestres, basta con cambiar `periodo`.
+- **Periodo de las antiguas**: confirmado `2026-1`. Cambiar de semestre en el
+  futuro = nuevas entradas + `PERIODO_ACTUAL`; el resto pasa a plegable solo.
 - **E2E que buscan tarjetas antiguas** con la sección plegada: las tarjetas en un
   `<details>` cerrado no son visibles → se ajustan esos tests con el helper (o
   se abre automáticamente cuando hay `?tipo=` o hash). Riesgo bajo, acotado a
