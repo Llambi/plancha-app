@@ -6,7 +6,7 @@ import path from 'node:path';
 import yaml from 'js-yaml';
 
 /** Códigos de asignatura admitidos en todo el sitio. */
-const asignatura = z.enum(['dar', 'soa', 'si', 'cl', 'mongodb']);
+const asignatura = z.enum(['dar', 'soa', 'si', 'cl', 'mongodb', 'aamd', 'ig', 'iaic', 'smpc', 'te']);
 
 /* -------------------------------------------------------------------------- */
 /* Loader: un fichero YAML por asignatura, cada uno con un ARRAY de preguntas. */
