@@ -1,0 +1,80 @@
+---
+asignatura: iaic
+tema: T9
+num: "9"
+titulo: "Representación de conocimiento. Web Semántica"
+clave: "La <b>Web Semántica</b> es «una web de datos que puede ser procesada directa e indirectamente por máquinas» (Berners-Lee); se apoya en <b>URI</b>, <b>RDF</b> (tripletas), <b>RDFS</b> y <b>OWL</b>, y su piedra angular son las <b>ontologías</b>, que permiten <b>inferir</b> nuevo conocimiento bajo la <b>asunción de mundo abierto</b>."
+orden: 9
+---
+
+- Introducción y conceptos básicos
+  - Movimiento colaborativo liderado por el <b>W3C</b> para promover formatos estándar de representación de datos en internet
+  - Origen (años 60): <b>Semantic Network Model</b> (Collins, Quillian y Loftus): conocimiento semántico estructurado
+  - Aplicado a internet: añadir <b>metadatos</b> interpretables por ordenadores que describan cómo se relacionan las páginas → agentes automáticos más inteligentes
+  - Definición de <b>Tim Berners Lee (2001)</b>: «una web de datos que puede ser procesada directa e indirectamente por máquinas»
+  - La web clásica enlaza documentos sin información adicional: las máquinas <b>no comprenden el lenguaje natural</b>
+    - <b>Tags/keywords</b>: primer intento, información muy genérica, insuficiente
+  - Ejemplo de Labra Gayo: «vuelos a Praga para mañana» → un <b>buscador semántico</b> interpreta conceptos (transporte, localización, fecha, hora)
+  - Metadatos dan <b>significado</b> a la información → conocimiento
+- Web Semántica
+  - Objetivo: <b>dotar a la web de significado</b>
+  - Web 1.0 («sintáctica») → se pensó que la 2.0 sería la semántica, pero lo social/colaborativo la relegó a la <b>Web 3.0</b>
+  - <b>Pila de la Web Semántica</b>: URI/IRI → XML → RDF (intercambio de datos) → RDFS → OWL (ontología), SPARQL (consulta), RIF (reglas) → … → Trust → interfaz y aplicaciones
+- Especificaciones: URI, RDF, RDFS y OWL
+  - Estándares definidos con participación del W3C (excepción al «problema de los estándares»)
+  - <b>URI</b> (<i>Uniform Resource Identifier</i>): cadena que identifica <b>unívocamente</b> un recurso
+    - Frente a URL: la URL puede referir recursos que <b>varían en el tiempo</b> (URI, en teoría, fijos) y especifica cómo obtener el recurso
+  - <b>RDF</b> (<i>Resource Description Framework</i>)
+    - Familia de especificaciones del W3C; nació como modelo de datos para <b>metadatos</b>; hoy el método más general para modelar información en recursos Web
+    - <b>No nació para la Web Semántica</b>: recomendación W3C (serialización XML) en <span class='mono'>1999</span>
+    - Similar al modelo entidad-relación; declaraciones <b>sujeto-predicado-objeto (SPO)</b> = <b>tripletas</b>
+      - <b>Sujeto</b>: recurso del que se declara · <b>predicado</b>: característica o acción, relación sujeto-objeto · <b>objeto</b>: información del recurso
+    - Conjunto de tripletas = <b>grafo etiquetado y dirigido</b>
+    - Vocabulario: <code>rdf:XMLLiteral</code> (literales XML), <code>rdf:Property</code> (propiedades/relaciones), <code>rdf:type</code> (tipo de un recurso)
+    - Serializaciones: <b>RDF/XML, Turtle</b> (legible por humanos), <b>N-Triples</b> (menos compacto), <b>N3</b>, <b>JSON</b>
+  - <b>RDFS</b> (<i>RDF Schema</i>): elementos básicos para describir <b>ontologías</b>, con <b>expresividad limitada</b>
+    - <code>rdfs:Class</code> (p. ej. <code>foaf:Person</code>; instancias vía <code>rdf:type</code>)
+    - <code>rdfs:Literal</code> · <code>rdfs:Datatype</code> (propiedades de datos)
+    - <code>rdfs:subClassOf</code>: <b>jerarquía de clases</b> (Gato subclase de Mascota)
+    - <code>rdfs:domain</code> (clase del <b>sujeto</b>) y <code>rdfs:range</code> (clase del <b>objeto</b>) de una propiedad
+    - <code>rdfs:label</code> (nombre legible) · <code>rdfs:comment</code> (comentarios)
+  - <b>OWL</b> (<i>Ontology Web Language</i>): familia de lenguajes para ontologías basada en RDF, serialización tipo XML, respaldada por el W3C
+    - Antecedentes: <b>DAML</b> + <b>OIL</b> → <b>DAML+OIL</b> (capa sobre RDFS)
+    - Más <b>expresividad</b> que RDFS; especificaciones de 2004 y 2009 (OWL2), ambas en uso
+    - Sublenguajes
+      - <b>OWL Lite</b>: jerarquías y restricciones simples (cardinalidad solo 0 o 1); tesauros y taxonomías
+      - <b>OWL DL</b>: <b>máxima expresividad</b> manteniendo completitud computacional, <b>decidibilidad</b> y algoritmos de razonamiento
+      - <b>OWL Full</b>: compatibilidad con RDFS, pero <b>no decidible</b> (sin razonamiento completo)
+    - Perfiles de OWL2: <b>EL</b> (razonamiento en tiempo <b>polinómico</b>) · <b>QL</b> (acceso a datos en bases de datos) · <b>RL</b> (subconjunto de reglas)
+- Ontologías
+  - Sistemas de representación del conocimiento, <b>evolución de los tesauros</b>; <b>piedra angular</b> de la Web Semántica
+  - <b>Gruber (1992)</b>: «una especificación formal y explícita de una conceptualización compartida»
+  - Lenguaje: RDFS u OWL según la expresividad; con razonamiento, normalmente <b>OWL DL</b>
+  - Elementos principales
+    - <b>Clases</b>: modelado abstracto de un conjunto de elementos con características comunes (≈ POO)
+    - <b>Instancias</b> (<i>individuals</i>): objetos concretos de una clase
+    - <b>Atributos</b> (<i>Datatype Property</i>): el objeto de la tripleta es un <b>tipo de dato</b>; a diferencia de la POO, una clase puede tener valor
+    - <b>Relaciones</b>: el objeto es una <b>clase o instancia</b> (Juan tienePareja María)
+    - <b>Restricciones</b>: descripciones formales que deben cumplirse (p. ej. <code>owl:minCardinality 2</code>)
+    - <b>Axiomas</b>: conocimiento base que se supone cierto; sustentan la inferencia
+    - <b>Reglas</b>: sentencias <b>if-then</b> (antecedente-consecuente); base de hechos + reglas + <b>razonador</b>
+  - Software: editores (<b>Protégé</b>, KAON2, NeOn, OBo-Edit) y APIs (<b>Jena</b> y <b>OWL API</b> en Java; SemWeb y doNetRDF, rdflib, arc2, redland)
+- Inferencia / razonamiento
+  - <b>Razonamiento</b>: obtener nuevas conclusiones de unas premisas (el objetivo) · <b>inferencia</b>: el mecanismo (la implementación)
+  - <b>Deductivo</b>: premisas ciertas ⇒ conclusión cierta (cuidado con los cuantificadores)
+  - <b>Inductivo</b>: conclusión <b>probablemente</b> cierta
+  - (El abductivo no se trata)
+  - Ejemplo familiar: axiomas (mismos padres ⇒ hermanos; hermanos ⇒ mismos padres; padre y madre de un tercero ⇒ pareja) permiten inferir nuevas tripletas
+  - <b>Open World Assumption (OWA)</b>: lo no declarado ni inferido es <b>desconocido</b> (Web Semántica, razonadores)
+  - <b>Closed World Assumption (CWA)</b>: lo que no es cierto es <b>falso</b> (bases de datos SQL)
+- Linked Data
+  - Método de <b>publicación de datos estructurados interconectados</b> y navegables; servir datos en vez de páginas
+  - Basado en <b>RDF, URI y HTTP</b>; término de <b>Tim Berners-Lee</b>
+  - <b>5 estrellas</b> (cada una incluye las anteriores)
+    - ★ Disponibles en la web con <b>licencia abierta</b>
+    - ★★ Legibles por máquina (Excel en vez de imagen escaneada)
+    - ★★★ Formato <b>no propietario</b> (CSV en vez de Excel)
+    - ★★★★ Estándares abiertos del W3C (<b>RDF y SPARQL</b>) para identificar cosas
+    - ★★★★★ <b>Enlazar</b> tus datos a los de otros para dar contexto
+  - <b>Datasets</b> enlazados → <b>Linked Open Data Cloud</b>, con <b>DBpedia</b> (volcado RDF de Wikipedia) como núcleo
+  - Navegación entre datasets con <code>owl:sameAs</code> (conceptos equivalentes) y <code>rdfs:seeAlso</code>
