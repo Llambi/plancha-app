@@ -31,3 +31,23 @@ orden: 11
   - Toman las características extraídas para <b>clasificar automáticamente</b> los objetos de la imagen
   - Se desarrollan algoritmos de clasificación que usan la información de las características
   - <b>Medidas de distancia o similaridad</b> para comparar objetos y sus <b>vectores de características</b>
+- Vocabulario (diapositivas)
+  - <b>Característica</b>: propiedad medible expresada con un número · <b>vector de características</b> <span class='mono'>x = (x₁, …, xₙ)</span> · <b>patrón</b>: los valores medidos de un objeto · <b>espacio de características</b>: cada patrón es un punto
+  - <b>Función discriminante</b> <span class='mono'>dₖ(x)</span>: se asigna la clase con mayor valor · <b>frontera de decisión</b>: donde dos funciones empatan
+  - El clasificador no ve la imagen, solo el vector; más características no siempre es mejor
+- Características geométricas
+  - Área, perímetro, centroide <span class='mono'>(Σr/A, Σc/A)</span>, caja envolvente
+  - <b>Circularidad</b> <span class='mono'>C = 4π · A / P²</span> (1 para un círculo) · <b>elongación</b> = eje mayor / eje menor
+  - Momentos (orientación θ; Hu: siete momentos invariantes a traslación, rotación y escala) · <b>número de Euler</b> = objetos − agujeros
+- Características de histograma: media, varianza, <b>energía</b> <span class='mono'>Σ p(g)²</span>, <b>entropía</b> <span class='mono'>−Σ p(g) log₂ p(g)</span>
+- Selección de características
+  - Buena característica: valores distintos entre clases, parecidos dentro de la clase, no redundante y rápida de calcular
+  - <b>Muestra de aprendizaje</b>: entrenamiento (ajustar), validación (comparar opciones) y test (estimar el acierto real, una sola vez)
+  - <b>Cociente de Fisher</b> <span class='mono'>F = (μ₁ − μ₂)² / (σ₁² + σ₂²)</span>: mayor F, mejor separa · covarianza/correlación alta = información redundante
+- Clasificadores
+  - <b>Supervisado</b> (a priori, con clase conocida) frente a <b>no supervisado</b> (k-medias)
+  - <b>Euclídeo de mínima distancia</b>: distancia a los centroides; fronteras = <b>hiperplanos</b>
+  - <b>Mahalanobis</b>: tiene en cuenta la dispersión de cada clase (fronteras cuádricas)
+  - <b>k vecinos</b>: vota la clase de los k más próximos; k = 1 memoriza, k grande suaviza
+  - <b>Bayes</b>: usa además las <b>probabilidades a priori</b> de las clases
+  - Evaluación con la <b>matriz de confusión</b>
