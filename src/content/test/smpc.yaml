@@ -1,0 +1,3948 @@
+# Banco de preguntas SMPC (issue #87)
+# REGLA: contenido VERBATIM. No editar a mano.
+# Fuente: quizzes de las diapositivas del profesor (diapositivas/*.html): tN = Tema N,
+# r3/r10 = Repaso T1-T3/T1-T10 (la correcta va primera en el original), sim = Simulacro
+# «Banco oficial UNIR» del Repaso T1-T12 (oficial), a3 = Actividad 3.
+# Etiquetas HTML de Tema 3/4 y Actividad 3 convertidas a texto plano (sin cambiar el texto).
+# Duplicados idénticos entre presentaciones fusionados (se conserva la primera aparición).
+- id: t1-01
+  asignatura: smpc
+  type: single
+  question: ¿Cuál de estas características no la poseen los agentes?
+  options:
+    - Proactivo.
+    - Autónomo.
+    - Pasivo.
+    - Comunicativo.
+  correct:
+    - 2
+  tema: T1
+  explicacion: 'Los agentes son autónomos, proactivos y comunicativos. «Pasivo» es justo lo contrario de la proactividad: un agente toma la iniciativa, no espera órdenes.'
+- id: t1-02
+  asignatura: smpc
+  type: single
+  question: ¿Qué significa que un agente sea benevolente?
+  options:
+    - Que es voluntario.
+    - Que tiene buenas intenciones.
+    - Que es el último en ejecutarse.
+    - Que usa solamente recursos fiables.
+  correct:
+    - 1
+  tema: T1
+  explicacion: 'Un agente benevolente trata siempre de realizar lo que se le pide: actúa con buenas intenciones hacia quien le encarga la tarea.'
+- id: t1-03
+  asignatura: smpc
+  type: single
+  question: ¿Cuál de estos es un lenguaje de comunicación de agentes?
+  options:
+    - ACL.
+    - XML.
+    - Java.
+    - C#.
+  correct:
+    - 0
+  tema: T1
+  explicacion: ACL (Agent Communication Language, de FIPA) es el lenguaje de comunicación estándar entre agentes. XML es un formato de datos; Java y C#, lenguajes de programación.
+- id: t1-04
+  asignatura: smpc
+  type: single
+  question: ¿Cuál es la organización que ha creado estándares para los agentes?
+  options:
+    - IEEE.
+    - JADE.
+    - DARPA.
+    - FIPA.
+  correct:
+    - 3
+  tema: T1
+  explicacion: La FIPA (Foundation for Intelligent Physical Agents) es la asociación creada en 1996 para estandarizar la tecnología de agentes. JADE es una plataforma, no una organización de estándares.
+- id: t1-05
+  asignatura: smpc
+  type: single
+  question: 'BDI significa:'
+  options:
+    - Benevolencia, Deseos, Idiomas.
+    - Creencias, Deseos, Intenciones.
+    - Creencias, Deseos, Iniciativa.
+    - Creencias, Dinámica, Intenciones.
+  correct:
+    - 1
+  tema: T1
+  explicacion: 'Beliefs, Desires, Intentions: lo que el agente sabe (aunque sea incompleto), lo que quiere lograr y aquello a lo que se ha comprometido.'
+- id: t1-06
+  asignatura: smpc
+  type: single
+  question: 'Un agente es racional porque:'
+  options:
+    - No tiene emociones.
+    - Solamente tiene emociones positivas.
+    - Actúa para conseguir sus objetivos.
+    - No necesita planificar sus acciones.
+  correct:
+    - 2
+  tema: T1
+  explicacion: Racional significa que actúa para alcanzar sus metas —y nunca para impedirlas—, no que carezca de emociones.
+- id: t1-07
+  asignatura: smpc
+  type: single
+  question: 'Un sistema multiagente es:'
+  options:
+    - Un agente compuesto de otros agentes.
+    - Un agente muy complejo.
+    - Un robot con más de un componente.
+    - Un conjunto de agentes que se comunican entre sí.
+  correct:
+    - 3
+  tema: T1
+  explicacion: Un SMA es una comunidad de agentes que interactúan y se comunican entre sí, con objetivos comunes o conflictivos.
+- id: t1-08
+  asignatura: smpc
+  type: single
+  question: 'La planificación centralizada en un SMA se caracteriza:'
+  options:
+    - Porque existe un agente encargado de realizar la planificación.
+    - Porque cada agente se planifica por sí mismo.
+    - Porque un programa externo establece los objetivos y los pasos.
+    - Porque todos los agentes ejecutan el mismo plan parametrizado.
+  correct:
+    - 0
+  tema: T1
+  explicacion: En la planificación centralizada un único agente planificador construye el plan completo y lo distribuye; en la distribuida cada agente planifica su parte.
+- id: t1-09
+  asignatura: smpc
+  type: single
+  question: 'Un protocolo de negociación entre agentes ayuda a los agentes a:'
+  options:
+    - Conseguir los mayores beneficios para los propietarios.
+    - No ayuda porque no es factible implementarlo.
+    - Permite a los agentes enviar mensajes en diferentes lenguajes.
+    - Coordinarse.
+  correct:
+    - 3
+  tema: T1
+  explicacion: 'La negociación es una técnica de coordinación: comunicación entre agentes para alcanzar un acuerdo mutuamente aceptado.'
+- id: t1-10
+  asignatura: smpc
+  type: single
+  question: 'Cuando se ha hablado de interoperabilidad, es en referencia a:'
+  options:
+    - Los agentes pueden cambiar variables en el software de la empresa.
+    - Comunicación entre agentes de diferentes plataformas.
+    - Los agentes acceden a la memoria del sistema.
+    - Los lenguajes de contenido son mutuamente comprensibles.
+  correct:
+    - 1
+  tema: T1
+  explicacion: 'Interoperabilidad es que agentes de plataformas distintas (JADE, FIPA-OS, Zeus…) se comuniquen y trabajen juntos: el propósito central de la FIPA.'
+- id: r3-01
+  asignatura: smpc
+  type: single
+  question: ¿Cuál de estas características NO es propia de un agente?
+  options:
+    - Pasividad
+    - Proactividad
+    - Autonomía
+    - Capacidad social
+  correct:
+    - 0
+  tema: T1
+  explicacion: 'Los agentes son activos: perciben, reaccionan y toman la iniciativa.'
+- id: r3-02
+  asignatura: smpc
+  type: single
+  question: Un agente "benevolente" es aquel que…
+  options:
+    - Siempre intenta realizar lo que se le pide
+    - Nunca comunica información falsa a sabiendas
+    - Puede viajar entre nodos de una red
+    - Se adapta a los deseos de su usuario
+  correct:
+    - 0
+  tema: T1
+  explicacion: No mentir = veraz; viajar = móvil; adaptarse = aprendizaje.
+- id: r3-03
+  asignatura: smpc
+  type: single
+  question: BDI significa…
+  options:
+    - Creencias, Deseos, Intenciones
+    - Benevolencia, Deseos, Idiomas
+    - Creencias, Dinámica, Intenciones
+    - Creencias, Deseos, Iniciativa
+  correct:
+    - 0
+  tema: T1
+  explicacion: Belief–Desire–Intention, modelo de Rao y Georgeff basado en lógica modal.
+- id: r3-04
+  asignatura: smpc
+  type: single
+  question: En el sistema PRS, las intenciones son…
+  options:
+    - Deseos con los que el agente se ha comprometido
+    - Toda la información que el agente tiene del entorno
+    - Los cursos de acción disponibles
+    - Las tareas asignadas sin filtrar
+  correct:
+    - 0
+  tema: T1
+  explicacion: Creencias = información; deseos = tareas/metas; planes = cursos de acción.
+- id: r3-05
+  asignatura: smpc
+  type: single
+  question: La arquitectura de subsunción de Brooks es un ejemplo de arquitectura…
+  options:
+    - Reactiva
+    - BDI
+    - Basada en lógica
+    - Deliberativa simbólica
+  correct:
+    - 0
+  tema: T1
+  explicacion: Capas de máquinas de estado finito conectadas a sensores; sin modelo simbólico central.
+- id: r3-06
+  asignatura: smpc
+  type: single
+  question: 'Principal desventaja de la arquitectura en capas VERTICAL:'
+  options:
+    - 'No es tolerante a fallos: si falla una capa, falla todo'
+    - Necesita una función de mediación entre capas
+    - Genera mⁿ interacciones posibles
+    - No puede tener comportamiento reactivo
+  correct:
+    - 0
+  tema: T1
+  explicacion: La mediación y las mⁿ interacciones son problemas de la arquitectura horizontal.
+- id: r3-07
+  asignatura: smpc
+  type: single
+  question: ¿Qué diferencia fundamental hay entre un agente y un objeto?
+  options:
+    - El agente decide por sí mismo si realiza una acción que se le pide
+    - Los agentes no tienen encapsulación
+    - Los objetos siempre tienen hilo de control propio
+    - Los agentes no usan paso de mensajes
+  correct:
+    - 0
+  tema: T1
+  explicacion: Autonomía, comportamiento flexible y hilo de control propio.
+- id: r3-08
+  asignatura: smpc
+  type: single
+  question: La planificación multiagente centralizada se caracteriza porque…
+  options:
+    - Un agente coordinador recoge los planes parciales y elimina conflictos
+    - Cada agente se planifica por sí mismo
+    - Un programa externo fija objetivos y pasos
+    - Todos los agentes ejecutan el mismo plan parametrizado
+  correct:
+    - 0
+  tema: T1
+  explicacion: En la distribuida, cada agente mantiene un modelo de los planes de los demás.
+- id: r3-09
+  asignatura: smpc
+  type: single
+  question: La negociación cooperativa se usa cuando…
+  options:
+    - Los agentes deben alcanzar un objetivo común
+    - Los agentes tienen objetivos independientes
+    - Los agentes no comparten información
+    - Hay una subasta entre competidores
+  correct:
+    - 0
+  tema: T1
+  explicacion: 'La competitiva: objetivos independientes, sin compartir información.'
+- id: r3-10
+  asignatura: smpc
+  type: single
+  question: ¿Cuál fue el primer lenguaje de comunicación de agentes ampliamente aceptado?
+  options:
+    - KQML
+    - FIPA ACL
+    - ARCOL
+    - FIPA-SL
+  correct:
+    - 0
+  tema: T1
+  explicacion: KQML (años 90, ARPA), con contenido en KIF. Hoy el más usado es FIPA ACL.
+- id: r3-11
+  asignatura: smpc
+  type: single
+  question: ¿Por qué FIPA eligió ARCOL frente a KQML como base de su ACL?
+  options:
+    - Por estar sustentado por una semántica formal
+    - Por ser más antiguo
+    - Por ser un estándar del IEEE
+    - Por usar XML
+  correct:
+    - 0
+  tema: T1
+  explicacion: ARCOL (France Télécom) ganó el debate gracias a su semántica formal.
+- id: r3-12
+  asignatura: smpc
+  type: single
+  question: OASIS es…
+  options:
+    - Un sistema de control de tráfico aéreo BDI usado en Sídney
+    - Una plataforma de agentes Java
+    - Un lenguaje de contenido de FIPA
+    - Un rover de exploración autónoma
+  correct:
+    - 0
+  tema: T1
+  explicacion: Ejemplo de SMA en sistemas críticos, abiertos y complejos.
+- id: r3-13
+  asignatura: smpc
+  type: single
+  question: ¿Qué lenguaje de agentes es puramente declarativo?
+  options:
+    - FLUX
+    - JACK
+    - Jason
+    - 3APL
+  correct:
+    - 0
+  tema: T1
+  explicacion: JACK es imperativo; 3APL y Jason son híbridos.
+- id: r3-14
+  asignatura: smpc
+  type: single
+  question: La interoperabilidad se refiere a…
+  options:
+    - La comunicación entre agentes de diferentes plataformas
+    - Que los agentes cambien variables del software de la empresa
+    - Que los agentes accedan a la memoria del sistema
+    - Que todos usen el mismo lenguaje de programación
+  correct:
+    - 0
+  tema: T1
+  explicacion: Es el propósito central de FIPA.
+- id: r3-15
+  asignatura: smpc
+  type: single
+  question: ¿Cuál es el único parámetro obligatorio en todo mensaje FIPA ACL?
+  options:
+    - performative
+    - receiver
+    - content
+    - conversation-id
+  correct:
+    - 0
+  tema: T2
+  explicacion: Aunque casi todos los mensajes llevan también sender, receiver y content.
+- id: r3-16
+  asignatura: smpc
+  type: single
+  question: Una performativa indica…
+  options:
+    - La intención con la que se envía el mensaje
+    - La fecha límite de respuesta
+    - La ontología del contenido
+    - El número de saltos del mensaje
+  correct:
+    - 0
+  tema: T2
+  explicacion: 'Es el acto comunicativo: informar, pedir, proponer…'
+- id: r3-17
+  asignatura: smpc
+  type: single
+  question: El parámetro reply-by contiene…
+  options:
+    - Una fecha/hora límite para responder
+    - La expresión que el receptor pondrá en in-reply-to
+    - El lenguaje de contenido
+    - La performativa de la respuesta
+  correct:
+    - 0
+  tema: T2
+  explicacion: reply-with ↔ in-reply-to sirven para enlazar mensajes.
+- id: r3-18
+  asignatura: smpc
+  type: single
+  question: En Contract Net, un participante recibe accept-proposal. ¿Qué había enviado él antes?
+  options:
+    - propose
+    - cfp
+    - query-ref
+    - inform
+  correct:
+    - 0
+  tema: T2
+  explicacion: El iniciador envía cfp; el participante responde propose; el iniciador acepta o rechaza.
+- id: r3-19
+  asignatura: smpc
+  type: single
+  question: ¿Qué lenguaje de contenido ha sido promovido a estándar FIPA?
+  options:
+    - FIPA-SL
+    - FIPA-KIF
+    - FIPA-RDF
+    - XML
+  correct:
+    - 0
+  tema: T2
+  explicacion: Existen especificaciones para varios, pero solo SL es estándar.
+- id: r3-20
+  asignatura: smpc
+  type: single
+  question: ¿En qué subnivel de la pila FIPA se definen XML, String y Bit-Efficient?
+  options:
+    - Codificación
+    - Transporte
+    - Ontología
+    - Protocolo de interacción
+  correct:
+    - 0
+  tema: T2
+  explicacion: 'Transporte: IIOP, WAP, HTTP.'
+- id: r3-21
+  asignatura: smpc
+  type: single
+  question: Según FIPA, el AMS es…
+  options:
+    - Obligatorio y único por plataforma (páginas blancas)
+    - Opcional y federable (páginas amarillas)
+    - El servicio de transporte de mensajes
+    - El lenguaje de contenido
+  correct:
+    - 0
+  tema: T2
+  explicacion: El DF es el opcional y federable.
+- id: r3-22
+  asignatura: smpc
+  type: single
+  question: El DF es un servicio de registro y búsqueda de agentes…
+  options:
+    - Por los servicios que ofrecen
+    - Por su nombre
+    - Por su localización
+    - Por su buzón de mensajes
+  correct:
+    - 0
+  tema: T2
+  explicacion: Páginas amarillas.
+- id: r3-23
+  asignatura: smpc
+  type: single
+  question: Si un agente recibe un mensaje que no puede procesar, como mínimo debe responder…
+  options:
+    - not-understood
+    - refuse
+    - failure
+    - cancel
+  correct:
+    - 0
+  tema: T2
+  explicacion: Requisito para ser totalmente compatible con FIPA.
+- id: r3-24
+  asignatura: smpc
+  type: single
+  question: 'En Request, tras el agree, la acción termina bien y se quieren enviar los resultados:'
+  options:
+    - inform-result
+    - inform-done
+    - confirm
+    - agree
+  correct:
+    - 0
+  tema: T2
+  explicacion: inform-done solo indica que se ha hecho.
+- id: r3-25
+  asignatura: smpc
+  type: single
+  question: ¿Qué parámetro identifica todos los mensajes de una misma interacción?
+  options:
+    - conversation-id
+    - reply-with
+    - protocol
+    - ontology
+  correct:
+    - 0
+  tema: T2
+  explicacion: Único, no nulo, asignado por el iniciador.
+- id: r3-26
+  asignatura: smpc
+  type: single
+  question: En Contract Net, ¿qué pasa con las propuestas recibidas después del reply-by?
+  options:
+    - Se rechazan automáticamente por tardías
+    - Se aceptan igualmente
+    - Reinician el protocolo
+    - El iniciador espera indefinidamente
+  correct:
+    - 0
+  tema: T2
+  explicacion: El plazo evita que el iniciador espere para siempre.
+- id: r3-27
+  asignatura: smpc
+  type: single
+  question: El contenido de un mensaje request en FIPA-SL es…
+  options:
+    - Una acción
+    - Una proposición
+    - Una expresión referencial iota
+    - Una ontología
+  correct:
+    - 0
+  tema: T2
+  explicacion: Proposición → inform; iota → inform-ref / query-ref.
+- id: r3-28
+  asignatura: smpc
+  type: single
+  question: ¿Qué añade SL1 respecto a SL0?
+  options:
+    - Conectivas booleanas (no, y, o)
+    - Lógica modal
+    - El operador iota
+    - 'Nada: son iguales'
+  correct:
+    - 0
+  tema: T2
+  explicacion: SL2 añade lógica modal y operadores de construcción, manteniéndose decidible.
+- id: r3-29
+  asignatura: smpc
+  type: single
+  question: JADE fue desarrollado inicialmente por…
+  options:
+    - Telecom Italia (CSELT)
+    - France Télécom
+    - El IEEE
+    - ARPA
+  correct:
+    - 0
+  tema: T3
+  explicacion: A finales de 1998, para validar las especificaciones FIPA.
+- id: r3-30
+  asignatura: smpc
+  type: single
+  question: ¿Bajo qué licencia se distribuye JADE?
+  options:
+    - LGPL
+    - GPL
+    - MIT
+    - Propietaria
+  correct:
+    - 0
+  tema: T3
+  explicacion: Permite combinarlo con software propietario.
+- id: r3-31
+  asignatura: smpc
+  type: single
+  question: ¿Cuántos hilos de ejecución tiene un agente en JADE?
+  options:
+    - Uno
+    - Dos
+    - Tantos como comportamientos
+    - Comportamientos + 1
+  correct:
+    - 0
+  tema: T3
+  explicacion: Cada agente tiene su propio hilo para controlar su ciclo de vida.
+- id: r3-32
+  asignatura: smpc
+  type: single
+  question: ¿Qué agentes se crean automáticamente al lanzar el Main Container?
+  options:
+    - AMS y DF
+    - RMA y DF
+    - AMS y RMA
+    - Ninguno
+  correct:
+    - 0
+  tema: T3
+  explicacion: El RMA solo aparece con la opción -gui.
+- id: r3-33
+  asignatura: smpc
+  type: single
+  question: ¿Qué hace "java jade.Boot -gui"?
+  options:
+    - Lanza el contenedor principal y la GUI del agente RMA
+    - Lanza un agente llamado gui
+    - Añade "gui" al CLASSPATH
+    - Esa opción no existe
+  correct:
+    - 0
+  tema: T3
+  explicacion: La GUI la proporciona el Remote Monitoring Agent.
+- id: r3-34
+  asignatura: smpc
+  type: single
+  question: La GADT es…
+  options:
+    - La tabla global de descriptores de agentes del Main Container
+    - La tabla local de cada contenedor
+    - La tabla de contenedores
+    - El registro del DF
+  correct:
+    - 0
+  tema: T3
+  explicacion: Cada contenedor tiene su LADT y una caché de la GADT.
+- id: r3-35
+  asignatura: smpc
+  type: single
+  question: Sobre el Main Container es correcto afirmar que…
+  options:
+    - No es cuello de botella, pero sí punto único de fallo
+    - Es cuello de botella y punto único de fallo
+    - No es ninguna de las dos cosas
+    - Es cuello de botella pero no punto de fallo
+  correct:
+    - 0
+  tema: T3
+  explicacion: La caché local evita el cuello de botella; la replicación mitiga el punto de fallo.
+- id: r3-36
+  asignatura: smpc
+  type: single
+  question: ¿Qué política de reemplazo usa la caché de la GADT?
+  options:
+    - LRU
+    - FIFO
+    - LFU
+    - Aleatoria
+  correct:
+    - 0
+  tema: T3
+  explicacion: 'Menos recientemente usado: optimiza conversaciones largas.'
+- id: r3-37
+  asignatura: smpc
+  type: single
+  question: ¿Cuál es el MTP que se lanza por defecto?
+  options:
+    - HTTP
+    - IIOP
+    - RMI
+    - WAP
+  correct:
+    - 0
+  tema: T3
+  explicacion: IIOP existe pero se usa poco; RMI es el IMTP interno.
+- id: r3-38
+  asignatura: smpc
+  type: single
+  question: Las herramientas gráficas de JADE están en…
+  options:
+    - jade.tools
+    - jade.core
+    - jade.util
+    - jade.proto
+  correct:
+    - 0
+  tema: T3
+  explicacion: jade.gui son componentes Swing reutilizables.
+- id: r3-39
+  asignatura: smpc
+  type: single
+  question: Los protocolos de interacción están en…
+  options:
+    - jade.proto
+    - jade.mtp
+    - jade.core
+    - jade.wrapper
+  correct:
+    - 0
+  tema: T3
+  explicacion: jade.mtp = protocolos de transporte.
+- id: r3-40
+  asignatura: smpc
+  type: single
+  question: La clase ACLMessage está en…
+  options:
+    - jade.lang.acl
+    - jade.content
+    - jade.domain
+    - jade.core.messaging
+  correct:
+    - 0
+  tema: T3
+  explicacion: Junto con el parser, el codificador y las plantillas de mensajes.
+- id: r3-41
+  asignatura: smpc
+  type: single
+  question: ¿Cómo se forma el nombre global de un agente en JADE?
+  options:
+    - nombre local + @ + nombre de plataforma
+    - IP + puerto
+    - Nombre de la clase Java
+    - Número secuencial del AMS
+  correct:
+    - 0
+  tema: T3
+  explicacion: 'Ej.: comprador@192.168.1.10:1099/JADE'
+- id: r3-42
+  asignatura: smpc
+  type: single
+  question: ¿Para qué sirve federar varios DF?
+  options:
+    - 'Para que baste con consultar a uno: la búsqueda se propaga'
+    - Para ahorrar memoria
+    - Para guardar más datos
+    - Para acelerar la llegada de mensajes
+  correct:
+    - 0
+  tema: T3
+  explicacion: Registros cruzados entre DF; útil para dominios y subdominios.
+- id: r10-43
+  asignatura: smpc
+  type: single
+  question: ¿Qué herramienta de JADE sirve para ver las conversaciones entre varios agentes?
+  options:
+    - Sniffer
+    - Introspector
+    - DummyAgent
+    - Log Manager
+  correct:
+    - 0
+  tema: T4
+  explicacion: El Sniffer dibuja flechas (mensajes) y colores (conversaciones). El Introspector mira dentro de un solo agente.
+- id: r10-44
+  asignatura: smpc
+  type: single
+  question: La consola RMA se lanza normalmente con…
+  options:
+    - La opción -gui
+    - La opción -container
+    - La opción -name
+    - El fichero sniffer.inf
+  correct:
+    - 0
+  tema: T4
+  explicacion: RMA = jade.tools.rma.rma; -gui lo arranca y se suscribe al AMS.
+- id: r10-45
+  asignatura: smpc
+  type: single
+  question: Un «paso» en el Introspector equivale a…
+  options:
+    - Una ejecución del método action() de un comportamiento
+    - Una línea de código Java
+    - Un mensaje enviado
+    - Un tick de reloj
+  correct:
+    - 0
+  tema: T4
+  explicacion: 'No es un depurador de IDE: avanza comportamiento a comportamiento.'
+- id: r10-46
+  asignatura: smpc
+  type: single
+  question: ¿Dónde deben ir las inicializaciones de un agente JADE?
+  options:
+    - En setup()
+    - En el constructor
+    - En takeDown()
+    - En main()
+  correct:
+    - 0
+  tema: T4
+  explicacion: En el constructor el agente aún no está enlazado con el runtime de JADE.
+- id: r10-47
+  asignatura: smpc
+  type: single
+  question: ¿Qué ocurre al llamar a doDelete()?
+  options:
+    - JADE invoca takeDown() y elimina el agente
+    - El agente se suspende
+    - Se reinicia setup()
+    - Se borra su registro del DF automáticamente
+  correct:
+    - 0
+  tema: T4
+  explicacion: doDelete() lo llamas tú; takeDown() lo llama JADE justo antes para limpiar.
+- id: r10-48
+  asignatura: smpc
+  type: single
+  question: getArguments() devuelve…
+  options:
+    - Un Object[]
+    - Un String
+    - Un AID
+    - Una List<String>
+  correct:
+    - 0
+  tema: T4
+  explicacion: Desde la línea de comandos solo llegan cadenas; desde código, cualquier objeto.
+- id: r10-49
+  asignatura: smpc
+  type: single
+  question: Si lanzas Pedro sin la opción -name en el host tatooine, su GUID será…
+  options:
+    - Pedro@tatooine:1099/JADE
+    - Pedro@plataforma-1
+    - tatooine@Pedro
+    - Pedro
+  correct:
+    - 0
+  tema: T4
+  explicacion: JADE forma el nombre de la plataforma con host y puerto del Main Container.
+- id: r10-50
+  asignatura: smpc
+  type: single
+  question: ¿Qué opción del menú contextual pertenece al CONTENEDOR en el RMA?
+  options:
+    - Instalar o eliminar un MTP
+    - Clonar
+    - Migrar
+    - Suspender
+  correct:
+    - 0
+  tema: T4
+  explicacion: Clonar, migrar y suspender son del menú del agente.
+- id: r10-51
+  asignatura: smpc
+  type: single
+  question: En JADE, varios comportamientos de un mismo agente se ejecutan…
+  options:
+    - Por turnos en un único hilo (concurrencia cooperativa)
+    - Cada uno en su propio hilo
+    - En paralelo en varios núcleos
+    - Solo uno durante toda la vida del agente
+  correct:
+    - 0
+  tema: T5
+  explicacion: El scheduler alterna action() de cada behaviour; un hilo Java por agente.
+- id: r10-52
+  asignatura: smpc
+  type: single
+  question: ¿Qué devuelve done() en un CyclicBehaviour?
+  options:
+    - Siempre false
+    - Siempre true
+    - true tras la primera ejecución
+    - Depende de step
+  correct:
+    - 0
+  tema: T5
+  explicacion: Por eso se repite mientras viva el agente.
+- id: r10-53
+  asignatura: smpc
+  type: single
+  question: Para avisar UNA vez dentro de 10 segundos usarías…
+  options:
+    - WakerBehaviour
+    - TickerBehaviour
+    - CyclicBehaviour
+    - OneShotBehaviour con while
+  correct:
+    - 0
+  tema: T5
+  explicacion: Waker llama a onWake() tras el retardo y termina.
+- id: r10-54
+  asignatura: smpc
+  type: single
+  question: Un TickerBehaviour termina…
+  options:
+    - Cuando se llama a stop() o se elimina
+    - Tras el primer onTick()
+    - Cuando done() devuelve true sola
+    - Al llegar un mensaje
+  correct:
+    - 0
+  tema: T5
+  explicacion: No termina por sí solo.
+- id: r10-55
+  asignatura: smpc
+  type: single
+  question: Si un comportamiento se aborta con removeBehaviour()…
+  options:
+    - No se ejecuta onEnd()
+    - Se ejecuta onEnd() dos veces
+    - Se ejecuta onStart() de nuevo
+    - Se elimina el agente
+  correct:
+    - 0
+  tema: T5
+  explicacion: onEnd() solo corre al terminar normalmente.
+- id: r10-56
+  asignatura: smpc
+  type: single
+  question: ¿Qué pasa si action() contiene un while(true) que no retorna?
+  options:
+    - Bloquea las demás tareas de ese agente
+    - El scheduler lo interrumpe
+    - JADE crea otro hilo
+    - Nada, es lo recomendado
+  correct:
+    - 0
+  tema: T5
+  explicacion: 'Regla de oro: toda llamada a action() debe devolver el control.'
+- id: r10-57
+  asignatura: smpc
+  type: single
+  question: ¿Por qué el vendedor añade el libro al catálogo en el onStart() de GestorPrecios y no desde la GUI?
+  options:
+    - Para que lo haga el hilo del agente y evitar carreras
+    - Porque la GUI no puede llamar a métodos
+    - Porque onStart() es más rápido
+    - Porque lo exige FIPA
+  correct:
+    - 0
+  tema: T5
+  explicacion: Acceder a los recursos del agente desde su propio hilo evita problemas de sincronización.
+- id: r10-58
+  asignatura: smpc
+  type: single
+  question: receive() sin mensajes en el buzón…
+  options:
+    - Devuelve null inmediatamente
+    - Espera hasta que llegue uno
+    - Lanza una excepción
+    - Bloquea el hilo del agente
+  correct:
+    - 0
+  tema: T6
+  explicacion: Por eso se combina con block().
+- id: r10-59
+  asignatura: smpc
+  type: single
+  question: Behaviour.block()…
+  options:
+    - Aplaza ese comportamiento hasta que llegue un mensaje, sin bloquear el hilo
+    - Bloquea el hilo del agente
+    - Elimina el comportamiento
+    - Descarta los mensajes pendientes
+  correct:
+    - 0
+  tema: T6
+  explicacion: blockingReceive() sí bloquea el hilo.
+- id: r10-60
+  asignatura: smpc
+  type: single
+  question: ¿Para qué sirve MessageTemplate?
+  options:
+    - Seleccionar del buzón solo los mensajes que cumplen un criterio
+    - Crear mensajes vacíos
+    - Registrar servicios en el DF
+    - Cifrar mensajes
+  correct:
+    - 0
+  tema: T6
+  explicacion: 'Ej.: MatchPerformative(ACLMessage.CFP). Los demás mensajes siguen en la cola.'
+- id: r10-61
+  asignatura: smpc
+  type: single
+  question: En un mensaje ACL, la ontología aporta…
+  options:
+    - El vocabulario compartido y su significado
+    - La sintaxis del contenido
+    - La dirección de transporte
+    - El tiempo máximo de respuesta
+  correct:
+    - 0
+  tema: T6
+  explicacion: El lenguaje da la sintaxis; la ontología el significado.
+- id: r10-62
+  asignatura: smpc
+  type: single
+  question: El receptor indica a qué mensaje contesta mediante…
+  options:
+    - in-reply-to
+    - reply-with
+    - conversation-id
+    - reply-by
+  correct:
+    - 0
+  tema: T6
+  explicacion: El emisor pone reply-with; el receptor responde con in-reply-to.
+- id: r10-63
+  asignatura: smpc
+  type: single
+  question: ¿Qué clase describe el servicio concreto que se publica en el DF?
+  options:
+    - ServiceDescription
+    - DFAgentDescription
+    - AID
+    - ACLMessage
+  correct:
+    - 0
+  tema: T6
+  explicacion: DFAgentDescription = quién (AID + servicios); ServiceDescription = qué (tipo, nombre...).
+- id: r10-64
+  asignatura: smpc
+  type: single
+  question: Para que el comprador se entere al instante de nuevos vendedores, lo más adecuado es…
+  options:
+    - Suscribirse al DF (FIPA-Subscribe)
+    - Buscar una sola vez en setup()
+    - Usar blockingReceive()
+    - Pasar los vendedores como argumentos
+  correct:
+    - 0
+  tema: T6
+  explicacion: El ejemplo usa búsqueda periódica con Ticker; la suscripción es más adecuada.
+- id: r10-65
+  asignatura: smpc
+  type: single
+  question: En la notación I(r,c), r y c son…
+  options:
+    - Fila y columna
+    - Rojo y cian
+    - Resolución y contraste
+    - Radio y centro
+  correct:
+    - 0
+  tema: T7
+  explicacion: 'Ojo: las resoluciones se escriben ancho × alto.'
+- id: r10-66
+  asignatura: smpc
+  type: single
+  question: Delimitar dónde está el producto respecto a la cinta transportadora es…
+  options:
+    - Segmentación
+    - Clasificación
+    - Compresión
+    - Restauración
+  correct:
+    - 0
+  tema: T7
+  explicacion: Segmentar = dónde; clasificar = qué categoría.
+- id: r10-67
+  asignatura: smpc
+  type: single
+  question: Modelar un desenfoque conocido e intentar invertirlo es…
+  options:
+    - Restauración
+    - Mejora
+    - Compresión
+    - Segmentación
+  correct:
+    - 0
+  tema: T7
+  explicacion: La mejora solo busca que se vea mejor, sin reconstruir el original.
+- id: r10-68
+  asignatura: smpc
+  type: single
+  question: Una cámara analógica necesita un digitalizador porque…
+  options:
+    - Entrega una señal continua que hay que muestrear y cuantificar
+    - Solo capta infrarrojo
+    - No tiene sensor
+    - Ya genera píxeles
+  correct:
+    - 0
+  tema: T7
+  explicacion: El ordenador trabaja con valores discretos.
+- id: r10-69
+  asignatura: smpc
+  type: single
+  question: ¿Qué afirmación es correcta?
+  options:
+    - Los sensores pueden medir bandas que el ojo no ve, como IR o rayos X
+    - El ojo humano ve todo el espectro
+    - Una imagen siempre es una foto en luz visible
+    - La ecografía es una banda del espectro electromagnético
+  correct:
+    - 0
+  tema: T7
+  explicacion: La ecografía es acústica; imagen ≠ fotografía visible.
+- id: r10-70
+  asignatura: smpc
+  type: single
+  question: En visión por computador, la salida típica es…
+  options:
+    - Una etiqueta, medida, alerta u orden
+    - Siempre una imagen más bonita
+    - Un vídeo entrelazado
+    - Un fichero comprimido
+  correct:
+    - 0
+  tema: T7
+  explicacion: En visión humana el destinatario es una persona.
+- id: r10-71
+  asignatura: smpc
+  type: single
+  question: Las tres etapas del análisis de imágenes son…
+  options:
+    - Preprocesamiento, reducción de datos y análisis de características
+    - Captura, compresión y visualización
+    - Muestreo, cuantificación y codificación
+    - Segmentación, clasificación y entrega
+  correct:
+    - 0
+  tema: T8
+  explicacion: Y con un bucle de realimentación.
+- id: r10-72
+  asignatura: smpc
+  type: single
+  question: La negación de un píxel de 8 bits es…
+  options:
+    - 255 − I(r,c)
+    - I(r,c) − 255
+    - 1 / I(r,c)
+    - I(r,c) × −1
+  correct:
+    - 0
+  tema: T8
+  explicacion: Es una operación puntual.
+- id: r10-73
+  asignatura: smpc
+  type: single
+  question: Para añadir textura a una imagen se usa…
+  options:
+    - La multiplicación
+    - La conjunción (AND)
+    - La disyunción (OR)
+    - La negación
+  correct:
+    - 0
+  tema: T8
+  explicacion: AND borra píxeles; OR añade píxeles; multiplicar modula el brillo.
+- id: r10-74
+  asignatura: smpc
+  type: single
+  question: La ecualización del histograma…
+  options:
+    - Redistribuye los niveles para mejorar el contraste, sin crear información
+    - Crea detalle nuevo
+    - Elimina el ruido sal y pimienta
+    - Detecta bordes
+  correct:
+    - 0
+  tema: T8
+  explicacion: Redistribuye lo que ya hay.
+- id: r10-75
+  asignatura: smpc
+  type: single
+  question: Una máscara 3×3 con todos los pesos a 1/9…
+  options:
+    - Suaviza (promedia vecinos)
+    - Detecta bordes
+    - Realza
+    - No hace nada
+  correct:
+    - 0
+  tema: T8
+  explicacion: Identidad = 1 en el centro y 0 alrededor.
+- id: r10-76
+  asignatura: smpc
+  type: single
+  question: ¿Por qué no suavizar siempre antes de analizar?
+  options:
+    - Porque también difumina bordes y detalles útiles
+    - Porque aumenta el ruido
+    - Porque es una operación puntual
+    - Porque solo funciona en color
+  correct:
+    - 0
+  tema: T8
+  explicacion: Cada filtro regala algo y cobra algo.
+- id: r10-77
+  asignatura: smpc
+  type: single
+  question: El término DC de la transformada de Fourier está relacionado con…
+  options:
+    - El valor medio (brillo medio) de la imagen
+    - Los bordes
+    - El ruido
+    - La fase
+  correct:
+    - 0
+  tema: T9
+  explicacion: Es la componente de frecuencia cero.
+- id: r10-78
+  asignatura: smpc
+  type: single
+  question: Los armónicos son…
+  options:
+    - Sinusoides de frecuencias múltiplo de la fundamental
+    - Ruidos aleatorios
+    - Píxeles del borde
+    - Filtros de paso banda
+  correct:
+    - 0
+  tema: T9
+  explicacion: La fundamental es el primer armónico.
+- id: r10-79
+  asignatura: smpc
+  type: single
+  question: La FFT…
+  options:
+    - 'Calcula la misma DFT pero más rápido: O(n² log n)'
+    - Es otra transformada distinta
+    - Solo sirve para audio
+    - Pierde información
+  correct:
+    - 0
+  tema: T9
+  explicacion: Cambia el coste, no el resultado.
+- id: r10-80
+  asignatura: smpc
+  type: single
+  question: Según el teorema de la convolución…
+  options:
+    - Convolucionar en el espacio equivale a multiplicar en frecuencia
+    - Sumar en frecuencia equivale a multiplicar en el espacio
+    - La convolución no tiene equivalente
+    - Solo vale para imágenes binarias
+  correct:
+    - 0
+  tema: T9
+  explicacion: Por eso filtrar en frecuencia es multiplicar por H(u,v).
+- id: r10-81
+  asignatura: smpc
+  type: single
+  question: Para eliminar la trama periódica de una foto escaneada sin perder nitidez, el mejor filtro es…
+  options:
+    - Notch (elimina banda)
+    - Paso bajo
+    - Paso alto
+    - Identidad
+  correct:
+    - 0
+  tema: T9
+  explicacion: Recorta solo los picos de la trama y sus simétricos.
+- id: r10-82
+  asignatura: smpc
+  type: single
+  question: El efecto anillo (ringing) aparece sobre todo con…
+  options:
+    - El filtro paso bajo ideal
+    - El filtro gaussiano
+    - La ecualización
+    - La negación
+  correct:
+    - 0
+  tema: T9
+  explicacion: El corte brusco en frecuencia genera ondulaciones; el gaussiano no.
+- id: r10-83
+  asignatura: smpc
+  type: single
+  question: En la matriz de frecuencias SIN desplazar, las bajas frecuencias están…
+  options:
+    - En las esquinas
+    - En el centro
+    - En la diagonal
+    - En la primera fila solo
+  correct:
+    - 0
+  tema: T9
+  explicacion: fftshift lleva el DC al centro para visualizar.
+- id: r10-84
+  asignatura: smpc
+  type: single
+  question: Desplazar una imagen en el espacio…
+  options:
+    - Solo cambia la fase, no el módulo del espectro
+    - Cambia el módulo
+    - Gira el espectro
+    - Duplica el DC
+  correct:
+    - 0
+  tema: T9
+  explicacion: Propiedad de traslación; la rotación sí gira el espectro.
+- id: r10-85
+  asignatura: smpc
+  type: single
+  question: ¿Qué describe mejor la textura de una región?
+  options:
+    - La organización local de sus patrones
+    - Su tamaño
+    - Su color predominante
+    - Su brillo medio
+  correct:
+    - 0
+  tema: T10
+  explicacion: Dos tejidos con el mismo color pueden distinguirse por su trama.
+- id: r10-86
+  asignatura: smpc
+  type: single
+  question: ¿Qué filtro ayuda a suavizar el histograma antes de buscar un valle entre sus lóbulos?
+  options:
+    - Paso bajo
+    - Paso alto
+    - Notch
+    - Detector de bordes
+  correct:
+    - 0
+  tema: T10
+  explicacion: Reduce los picos pequeños para distinguir el mínimo entre dos grupos de intensidades.
+- id: r10-87
+  asignatura: smpc
+  type: single
+  question: ¿Qué es un texel en segmentación por textura?
+  options:
+    - Un elemento básico de la textura
+    - Un píxel sin color
+    - Una región que contiene toda la imagen
+    - El nivel de gris más frecuente
+  correct:
+    - 0
+  tema: T10
+  explicacion: Es una unidad del patrón; no equivale necesariamente a un solo píxel.
+- id: r10-88
+  asignatura: smpc
+  type: single
+  question: ¿Cuál es la salida típica de una umbralización simple?
+  options:
+    - Una máscara binaria
+    - El negativo de la imagen
+    - Un histograma ecualizado
+    - Una lista de contornos
+  correct:
+    - 0
+  tema: T10
+  explicacion: La máscara distingue primer plano y fondo mediante dos valores.
+- id: r10-89
+  asignatura: smpc
+  type: single
+  question: ¿Qué estadísticas se pueden calcular en cada ventana para describir una textura en un análisis ascendente?
+  options:
+    - Media y varianza
+    - Ancho y alto totales de la imagen
+    - Número de canales del archivo
+    - Longitud del contorno externo
+  correct:
+    - 0
+  tema: T10
+  explicacion: La media resume el brillo local y la varianza su dispersión; son descriptores sencillos, no una descripción completa del patrón.
+- id: r10-90
+  asignatura: smpc
+  type: single
+  question: ¿Qué método aísla un objeto de gris medio si el fondo contiene tonos muy claros y muy oscuros?
+  options:
+    - Umbralización de banda
+    - Un corte global que solo acepta valores altos
+    - Un corte global que solo acepta valores bajos
+    - Ecualización sin umbral
+  correct:
+    - 0
+  tema: T10
+  explicacion: Dos límites forman un intervalo y descartan los dos extremos.
+- id: r10-91
+  asignatura: smpc
+  type: single
+  question: ¿Cuándo es razonable un umbral fijo para toda la imagen?
+  options:
+    - Cuando hay suficiente separación de intensidades entre el objeto y el fondo
+    - Cuando la imagen es siempre muy brillante
+    - Cuando el histograma es plano
+    - Cuando las intensidades del fondo y del objeto coinciden
+  correct:
+    - 0
+  tema: T10
+  explicacion: Lo importante es el contraste que permite separar las clases, no el brillo absoluto.
+- id: r10-92
+  asignatura: smpc
+  type: single
+  question: ¿Qué permite hacer la multiumbralización?
+  options:
+    - Separar varias clases de niveles de gris
+    - Procesar varios archivos con un solo corte
+    - Eliminar todo el ruido sin perder bordes
+    - Encontrar la orientación exacta de cada borde
+  correct:
+    - 0
+  tema: T10
+  explicacion: Dos cortes ordenados definen hasta tres clases de intensidad.
+- id: r10-93
+  asignatura: smpc
+  type: single
+  question: ¿Qué hace la semiumbralización si interesa mantener los matices de la pieza?
+  options:
+    - Elimina el fondo y conserva el valor de los píxeles de la pieza
+    - Pone blancos todos los píxeles de la pieza
+    - Segmenta solo la mitad de la imagen
+    - Sustituye toda la imagen por su media
+  correct:
+    - 0
+  tema: T10
+  explicacion: A diferencia de la binarización, los píxeles conservados mantienen su intensidad.
+- id: r10-94
+  asignatura: smpc
+  type: single
+  question: ¿Qué distingue al umbral adaptativo?
+  options:
+    - Su valor varía según el vecindario del píxel
+    - Usa siempre el mismo corte
+    - Conserva todos los niveles de gris
+    - Necesita exactamente dos cortes globales
+  correct:
+    - 0
+  tema: T10
+  explicacion: El cálculo local permite responder a la iluminación desigual.
+- id: r10-95
+  asignatura: smpc
+  type: single
+  question: Si el gradiente apunta a la derecha, ¿qué orientación tiene el borde ideal?
+  options:
+    - Vertical
+    - Horizontal
+    - Siempre diagonal
+    - No hay borde si el gradiente es horizontal
+  correct:
+    - 0
+  tema: T10
+  explicacion: El gradiente apunta hacia el cambio de brillo, perpendicular a la dirección del borde.
+- id: r10-96
+  asignatura: smpc
+  type: single
+  question: Si dos píxeles de color idéntico están en extremos opuestos de la imagen, ¿pueden quedar en el mismo grupo?
+  options:
+    - Sí, si solo agrupamos por color
+    - No, el agrupamiento siempre exige conexión espacial
+    - No, salvo si forman parte de un borde
+    - Solo si usamos Canny
+  correct:
+    - 0
+  tema: T10
+  explicacion: El agrupamiento puede ignorar la posición. El crecimiento por vecindad obtiene regiones conexas.
+- id: t3-01
+  asignatura: smpc
+  type: single
+  question: ¿Quién inició el desarrollo de JADE y cuándo?
+  options:
+    - Sun Microsystems, en 1995, junto con el lenguaje Java
+    - Telecom Italia (entonces CSELT), a finales de 1998
+    - La FIPA, en el año 2000, como implementación oficial
+    - La red Agentcities, en 2002
+  correct:
+    - 1
+  tema: T3
+  explicacion: Según la presentación, los primeros desarrollos de JADE fueron iniciados por Telecom Italia (antes CSELT) a finales de 1998. Sun creó Java, no JADE. 2000 es el año en que JADE se liberó como código abierto, y FIPA define estándares, no fue quien lo desarrolló. Agentcities fue una red que usó JADE como middleware, no su creadora.
+- id: t3-02
+  asignatura: smpc
+  type: single
+  question: ¿Qué motivó inicialmente el desarrollo de JADE?
+  options:
+    - Crear un nuevo lenguaje de programación de agentes
+    - Sustituir a Java RMI en las aplicaciones distribuidas
+    - Validar las primeras especificaciones de FIPA
+    - Desarrollar una plataforma comercial de pago
+  correct:
+    - 2
+  tema: T3
+  explicacion: 'JADE nació por la necesidad de validar las primeras especificaciones de FIPA. Al principio ni siquiera se esperaba llegar a desarrollar una plataforma completa. JADE no es un lenguaje nuevo: usa Java. No pretende sustituir RMI; de hecho lo usa como IMTP por defecto. No era comercial de pago: se liberó como código abierto.'
+- id: t3-03
+  asignatura: smpc
+  type: single
+  question: ¿Qué hizo que el proyecto pasara de “validar especificaciones” a “plataforma de middleware de pleno derecho”?
+  options:
+    - Una orden de la FIPA
+    - El apoyo financiero parcial recibido
+    - La compra del proyecto por Oracle
+    - La publicación de la licencia GPL
+  correct:
+    - 1
+  tema: T3
+  explicacion: 'La presentación indica: “Gracias al apoyo financiero parcial se decidió ir más allá de conseguir validar las especificaciones de la FIPA para desarrollar una plataforma de middleware de pleno derecho”. FIPA no ordenó nada: define estándares. No hay ninguna compra por Oracle. JADE usa LGPL, no GPL, y la licencia no fue la causa del cambio.'
+- id: t3-04
+  asignatura: smpc
+  type: single
+  question: ¿En qué año y con qué licencia se liberó JADE como código abierto?
+  options:
+    - En 1998, con licencia GPL
+    - En 2000, con licencia Apache
+    - En 2000, con licencia LGPL
+    - En 2002, con licencia propietaria
+  correct:
+    - 2
+  tema: T3
+  explicacion: 'JADE fue liberada como código abierto en el 2000 y distribuida por Telecom Italia bajo la licencia LGPL. 1998 es el inicio del desarrollo, y la licencia no es GPL. La licencia no es Apache. No es propietaria: es código abierto.'
+- id: t3-05
+  asignatura: smpc
+  type: single
+  question: ¿Cuál es la diferencia fundamental entre la LGPL (la de JADE) y la GPL según la sesión?
+  options:
+    - La LGPL prohíbe el uso comercial y la GPL lo permite
+    - La LGPL no impone restricciones al software que utiliza JADE y permite fusionarlo con software propietario
+    - La LGPL no permite acceder al código fuente
+    - La LGPL obliga a publicar el código de cualquier aplicación que use JADE
+  correct:
+    - 1
+  tema: T3
+  explicacion: 'A diferencia de la GPL, la LGPL no pone ninguna restricción en el software que utilice JADE, y permite que se fusione software propietario con el software cubierto por LGPL. Falso: la LGPL sí permite el uso en productos comerciales. Falso: la LGPL permite acceder al código y modificarlo. Esa obligación es justo lo que caracteriza a la GPL, no a la LGPL.'
+- id: t3-06
+  asignatura: smpc
+  type: single
+  question: ¿Cuál fue el gran énfasis de diseño de la API de JADE?
+  options:
+    - La simplicidad y facilidad de uso, incluso para quien no conoce FIPA
+    - La máxima velocidad aunque fuera difícil de usar
+    - La compatibilidad exclusiva con C++
+    - El uso obligatorio de XML en todos los mensajes
+  correct:
+    - 0
+  tema: T3
+  explicacion: El objetivo era que los servicios fueran accesibles a desarrolladores experimentados y novatos con poco o ningún conocimiento de FIPA; por eso se hizo hincapié en la simplicidad y facilidad de uso de su API. No se sacrificó la usabilidad por la velocidad. JADE está en Java, no en C++. No se impone XML en los mensajes.
+- id: t3-07
+  asignatura: smpc
+  type: single
+  question: ¿Por qué un agente JADE no proporciona retrollamadas (callbacks) ni referencias a su propio objeto a otros agentes?
+  options:
+    - Porque Java no permite pasar referencias entre objetos
+    - Para mejorar el rendimiento de la red
+    - Para evitar que otras entidades coopten el control de sus servicios, preservando su autonomía
+    - Porque FIPA prohíbe usar Java
+  correct:
+    - 2
+  tema: T3
+  explicacion: 'Es consecuencia de que el agente es autónomo y proactivo: si otro tuviera una referencia directa, podría invocar sus métodos y controlar sus servicios. Se evita “cualquier posibilidad de que otras entidades coopten el control de sus servicios”. Java sí permite pasar referencias; es una decisión de diseño, no una limitación. El motivo no es el rendimiento. FIPA no prohíbe Java; JADE cumple FIPA y está en Java.'
+- id: t3-08
+  asignatura: smpc
+  type: single
+  question: Respecto a los hilos de ejecución, en JADE...
+  options:
+    - todos los agentes de la plataforma comparten un único hilo
+    - cada agente tiene su propio hilo, con el que controla su ciclo de vida y decide cuándo hacer qué
+    - solo el contenedor principal tiene un hilo
+    - los agentes no usan hilos, sino procesos del sistema operativo independientes
+  correct:
+    - 1
+  tema: T3
+  explicacion: Un agente debe tener su propio hilo de ejecución, usándolo para controlar su ciclo de vida y decidir de forma autónoma cuándo realizar qué acciones. Un único hilo compartido contradiría la autonomía. No es solo el contenedor principal. Los procesos (JVM) son los contenedores; los agentes son hilos dentro de ellos.
+- id: t3-09
+  asignatura: smpc
+  type: single
+  question: ¿Cuál es la forma básica de comunicación entre agentes JADE?
+  options:
+    - Llamadas síncronas a métodos remotos
+    - Memoria compartida entre agentes
+    - Comunicación asíncrona basada en mensajes
+    - Escritura y lectura de ficheros comunes
+  correct:
+    - 2
+  tema: T3
+  explicacion: “Una comunicación asincrónica basada en mensajes es la forma básica de comunicación entre los agentes JADE”. Es lo que hace que estén débilmente acoplados y puedan decir “no”. Las llamadas síncronas acoplan fuertemente y romperían la autonomía. Memoria compartida y ficheros no son el mecanismo de JADE.
+- id: t3-10
+  asignatura: smpc
+  type: single
+  question: “No hay dependencia temporal entre emisor y receptores” significa que...
+  options:
+    - los mensajes se entregan siempre en menos de un segundo
+    - el receptor puede no estar disponible cuando el emisor envía el mensaje
+    - emisor y receptor deben estar sincronizados con el mismo reloj
+    - el emisor queda bloqueado hasta recibir la respuesta
+  correct:
+    - 1
+  tema: T3
+  explicacion: 'La presentación lo concreta así: “Un receptor puede no estar disponible cuando el emisor emite el mensaje”. El mensaje espera y se procesa cuando el receptor puede. No se habla de garantías de tiempo de entrega. No se requiere sincronización de relojes. Quedar bloqueado esperando respuesta sería comunicación síncrona: lo contrario.'
+- id: t3-11
+  asignatura: smpc
+  type: single
+  question: Para enviar un mensaje a otro agente, ¿qué necesita conocer el emisor?
+  options:
+    - La referencia Java al objeto receptor
+    - La dirección IP y el puerto exactos del receptor
+    - Solo la identidad (nombre) del receptor; el sistema de transporte la resuelve en direcciones
+    - El número de hilo del receptor
+  correct:
+    - 2
+  tema: T3
+  explicacion: “No hay necesidad de obtener la referencia del objeto de los agentes receptores, sino solo de nombrar sus identidades. El sistema de transporte de mensajes es capaz de resolverlas en direcciones de transporte adecuadas.” Obtener la referencia es justo lo que se evita. La IP/puerto los resuelve la plataforma (transparencia de ubicación). El hilo es interno al agente.
+- id: t3-12
+  asignatura: smpc
+  type: single
+  question: Un agente quiere enviar un mensaje a “todos los agentes que prestan el servicio VentaDeLibros” sin conocer sus nombres. ¿Cómo se denomina este mecanismo en la sesión?
+  options:
+    - Agrupación intencional
+    - Difusión síncrona
+    - Referencia federada
+    - Migración de mensajes
+  correct:
+    - 0
+  tema: T3
+  explicacion: 'Cuando la identidad exacta del receptor es desconocida, el remitente puede definir un conjunto de receptores mediante una agrupación intencional (el ejemplo literal es “todos los agentes que prestan el servicio de VentaDeLibros”). La otra alternativa citada es usar un agente proxy (p. ej., “propagar a todo el dominio casadellibro.es”). No es síncrona: la comunicación es asíncrona. “Referencia federada” y “migración de mensajes” no son términos de la sesión.'
+- id: t3-13
+  asignatura: smpc
+  type: single
+  question: ¿Qué significa que la API de JADE es “transparente a la ubicación”?
+  options:
+    - Que los agentes solo pueden ejecutarse en una máquina
+    - Que el programador se comunica igual con un agente esté en la misma máquina o en otra de la red
+    - Que el código fuente es público
+    - Que la interfaz gráfica es transparente
+  correct:
+    - 1
+  tema: T3
+  explicacion: 'JADE hace transparente la red subyacente mediante una API que no depende de la ubicación del agente: los agentes se ejecutan en cualquier máquina y se comunican transparentemente con los de otras máquinas. Por eso es un sistema realmente distribuido. Es justo lo contrario: varias máquinas. “Código público” se refiere a la licencia, no a la transparencia. No tiene que ver con la GUI.'
+- id: t3-14
+  asignatura: smpc
+  type: single
+  question: ¿En qué red internacional de plataformas se utilizó JADE como middleware, según la sesión?
+  options:
+    - Agentcities
+    - ARPANET
+    - Erasmus+
+    - GéANT
+  correct:
+    - 0
+  tema: T3
+  explicacion: JADE participó con éxito en todos los eventos de interoperabilidad de FIPA y se utilizó como middleware para muchas plataformas en la red Agentcities. Las demás opciones son redes o programas reales, pero no se mencionan en relación con JADE.
+- id: t3-15
+  asignatura: smpc
+  type: single
+  question: Sobre el transporte de mensajes, ¿qué afirmación es correcta?
+  options:
+    - Todos los mensajes se convierten siempre al formato FIPA, incluso dentro de la misma plataforma
+    - La plataforma decide cuándo no es necesario empaquetar ni desempaquetar los mensajes, lo que hace el transporte eficiente
+    - Los mensajes nunca pueden salir de la plataforma donde se crearon
+    - Solo se pueden enviar mensajes síncronos a otras plataformas
+  correct:
+    - 1
+  tema: T3
+  explicacion: 'Los mensajes pueden salir de la plataforma pasando de la representación Java a la representación estándar FIPA, pero “la propia plataforma es capaz de decidir cuándo no es necesario empaquetar los mensajes, tampoco desempaquetarlos”. Por eso el transporte es eficiente. “Siempre” es falso: precisamente se evita cuando no hace falta. Sí pueden salir de la plataforma. Los mensajes son asíncronos.'
+- id: t3-16
+  asignatura: smpc
+  type: single
+  question: El servicio que registra a cada agente con su identificador único y su dirección de transporte para poder localizarlo se llama...
+  options:
+    - Servicio de páginas amarillas
+    - Servicio de páginas blancas
+    - Servicio de suscripción
+    - Servicio de introspección
+  correct:
+    - 1
+  tema: T3
+  explicacion: 'Al crearse, cada agente recibe un identificador único global y una dirección de transporte, y queda registrado en un servicio que permite localizarlo: es un servicio de páginas blancas, distinto del de páginas amarillas, que registra servicios. Amarillas = servicios, no identidades. Suscripción = notificación de eventos. Introspección = depuración.'
+- id: t3-17
+  asignatura: smpc
+  type: single
+  question: Sobre la movilidad de agentes en JADE, ¿qué es correcto?
+  options:
+    - Solo puede migrar el estado, nunca el código
+    - El código y, bajo ciertas restricciones, el estado pueden migrar, y la migración es transparente para quienes se comunican con el agente
+    - La comunicación con el agente queda interrumpida durante la migración
+    - La migración solo es posible dentro de la misma máquina
+  correct:
+    - 1
+  tema: T3
+  explicacion: “Tanto el código del agente como, bajo ciertas restricciones, el estado del agente pueden migrar entre procesos y máquinas. La migración se hace transparentemente para los agentes que se comunican, que pueden seguir interactuando incluso durante el proceso”. El código sí migra. La comunicación no se interrumpe. Puede migrar entre máquinas.
+- id: t3-18
+  asignatura: smpc
+  type: single
+  question: ¿Quién puede suscribirse a la plataforma para ser notificado de sus eventos?
+  options:
+    - Solo el AMS
+    - Solo los agentes del contenedor principal
+    - Los agentes e incluso aplicaciones externas
+    - 'Nadie: JADE no tiene mecanismo de suscripción'
+  correct:
+    - 2
+  tema: T3
+  explicacion: JADE ofrece un mecanismo de suscripción para los agentes, e incluso para aplicaciones externas, que deseen ser notificados de todos los eventos de la plataforma (ciclo de vida, envío/llegada de mensajes...). No está limitado al AMS ni al contenedor principal. Sí existe el mecanismo.
+- id: t3-19
+  asignatura: smpc
+  type: single
+  question: ¿Cuál de estas capacidades ofrecen las herramientas gráficas de JADE según la sesión?
+  options:
+    - Compilar automáticamente el código Java a C
+    - Supervisar y emular conversaciones, controlar agentes remotamente y depurar paso a paso
+    - Diseñar ontologías en UML exclusivamente
+    - Sustituir la máquina virtual de Java
+  correct:
+    - 1
+  tema: T3
+  explicacion: '“Las conversaciones pueden ser supervisadas y emuladas y la ejecución de un agente se puede controlar de forma remota. Hay soporte para la introspección, incluyendo la depuración remota paso a paso.” (En la práctica: Sniffer, Dummy Agent, Introspector, RMA). Las otras opciones no son funciones de JADE.'
+- id: t3-20
+  asignatura: smpc
+  type: single
+  question: ¿Para qué necesitan los agentes ontologías y lenguajes de contenido?
+  options:
+    - Para intercambiar contenido que describa su propósito y que ambos entiendan
+    - Para comprimir los mensajes
+    - Para cifrar las comunicaciones
+    - Para elegir el puerto TCP
+  correct:
+    - 0
+  tema: T3
+  explicacion: “Para poder diseñar aplicaciones complejas los agentes necesitan poder intercambiar el contenido que describe su propósito”, y para eso hacen falta ontologías y lenguajes de contenido. La plataforma incluso puede supervisar cada mensaje para comprobar la ontología que dice usar y su codificación. No tienen que ver con compresión, cifrado ni puertos.
+- id: t3-21
+  asignatura: smpc
+  type: single
+  question: ¿Cómo se implementan los protocolos de interacción que ofrece JADE?
+  options:
+    - Como scripts de Python
+    - Como varias máquinas de estados finitos concurrentes
+    - Como procedimientos almacenados en una base de datos
+    - Como hilos del sistema operativo sin estado
+  correct:
+    - 1
+  tema: T3
+  explicacion: La sesión indica que los protocolos de interacción se implementan como varias máquinas de estados finitos concurrentes, y pueden representarse de esa forma. Se ofrecen como esqueletos listos para personalizar (paquete jade.proto).
+- id: t3-22
+  asignatura: smpc
+  type: single
+  question: El kernel de JADE es extensible y se inspira en la programación orientada a aspectos. ¿Qué hace JADE para mantener la compatibilidad con J2ME, que no admite aspectos?
+  options:
+    - Desactiva el kernel en J2ME
+    - Usa un enfoque especial de filtros de composición
+    - Traduce el código a C++
+    - Obliga a usar IIOP
+  correct:
+    - 1
+  tema: T3
+  explicacion: “Para mantener la compatibilidad con el entorno J2ME, que no admite código orientado a aspectos, JADE utiliza un enfoque de filtro de composición especial.” No desactiva el kernel. No traduce a C++. IIOP es un MTP, sin relación con esto.
+- id: t3-23
+  asignatura: smpc
+  type: single
+  question: ¿En qué perfiles de J2ME puede ejecutarse JADE según la sesión?
+  options:
+    - Solo en J2EE
+    - CDC y CLDC
+    - Solo en Android
+    - En ninguno; solo en J2SE
+  correct:
+    - 1
+  tema: T3
+  explicacion: “En las plataformas J2ME-CDC y J2ME-CLDC se puede ejecutar también JADE”, gracias a un conjunto uniforme de APIs que soporta J2ME y J2SE. Por eso ofrece compatibilidad con comunicación inalámbrica.
+- id: t3-24
+  asignatura: smpc
+  type: single
+  question: ¿Dónde se ejecutan los agentes en JADE?
+  options:
+    - Directamente sobre la plataforma, sin intermediarios
+    - Dentro de contenedores, que son procesos que corren sobre la JVM
+    - Dentro del navegador web
+    - En el núcleo del sistema operativo
+  correct:
+    - 1
+  tema: T3
+  explicacion: Los agentes no se ejecutan directamente sobre la plataforma JADE, sino que son albergados por contenedores, procesos que se ejecutan sobre la máquina virtual Java y que constituyen el runtime de JADE. La primera opción es justo lo que la sesión niega. Navegador y núcleo del SO no son correctos.
+- id: t3-25
+  asignatura: smpc
+  type: single
+  question: ¿Qué característica permite afirmar que JADE es una plataforma “verdaderamente distribuida”?
+  options:
+    - Que usa licencia LGPL
+    - Que sus contenedores pueden estar en máquinas diferentes de una red
+    - Que está escrita en Java
+    - Que tiene interfaz gráfica
+  correct:
+    - 1
+  tema: T3
+  explicacion: “Los contenedores pueden estar en máquinas diferentes de una red. Esta última posibilidad es lo que permite decir que JADE es una plataforma verdaderamente distribuida.” Licencia, lenguaje e interfaz gráfica son ciertos, pero no son la razón de que sea distribuida.
+- id: t3-26
+  asignatura: smpc
+  type: single
+  question: ¿Qué nombres reciben por defecto los contenedores?
+  options:
+    - Root, Node-1, Node-2...
+    - Main Container para el principal y Container-1, Container-2... para los demás
+    - Master y Slave
+    - Server y Client-1, Client-2...
+  correct:
+    - 1
+  tema: T3
+  explicacion: Por defecto el contenedor principal se denomina Main Container y los demás Container-1, Container-2, etc. Existen opciones de línea de comandos para cambiar estos nombres.
+- id: t3-27
+  asignatura: smpc
+  type: single
+  question: ¿Qué relación tienen los contenedores secundarios con el contenedor principal?
+  options:
+    - 'Ninguna: son totalmente independientes'
+    - Deben registrarse con el contenedor principal y permanecen enlazados a él
+    - El principal se registra en cada secundario
+    - Se comunican solo por correo electrónico
+  correct:
+    - 1
+  tema: T3
+  explicacion: El contenedor principal es el primero en lanzarse e inicia la plataforma; los demás permanecerán enlazados porque deben registrarse con el contenedor principal (quedando en la Tabla de Contenedores).
+- id: t3-28
+  asignatura: smpc
+  type: single
+  question: ¿Qué información contiene la GADT (Tabla Global de Descriptores de Agentes)?
+  options:
+    - Las referencias de todos los contenedores y sus direcciones de transporte
+    - Todos los agentes que se ejecutan en la plataforma, con su ubicación y su estado en cada instante
+    - Los servicios ofrecidos por cada agente
+    - Los ficheros jar del CLASSPATH
+  correct:
+    - 1
+  tema: T3
+  explicacion: 'La GADT es la tabla donde se registran todos los agentes que se están ejecutando en la plataforma, y contiene también la ubicación y el estado de los agentes en cada instante. La primera opción describe la TC (Tabla de Contenedores): es la confusión típica. Los servicios los registra el DF. El CLASSPATH no tiene relación.'
+- id: t3-29
+  asignatura: smpc
+  type: single
+  question: ¿Qué almacena la Tabla de Contenedores (TC) del Main Container?
+  options:
+    - Las referencias de todos los contenedores de la plataforma y las direcciones de transporte de sus nodos
+    - Los mensajes pendientes de entregar
+    - Los agentes y su estado
+    - Las ontologías registradas
+  correct:
+    - 0
+  tema: T3
+  explicacion: El contenedor principal mantiene las referencias de todos los contenedores como objetos en una tabla, la TC, que tiene también registradas las direcciones de transporte de todos los nodos. Agentes y estado = GADT. Mensajes y ontologías no se guardan en la TC.
+- id: t3-30
+  asignatura: smpc
+  type: single
+  question: ¿Qué agentes especiales se crean e inician automáticamente al lanzar el contenedor principal?
+  options:
+    - El AMS y el DF
+    - Solo el RMA
+    - El Sniffer y el Introspector
+    - Ninguno; hay que crearlos manualmente
+  correct:
+    - 0
+  tema: T3
+  explicacion: 'Cuando se lanza el contenedor principal, automáticamente se crean instancias de dos agentes especiales: el AMS y el DF, cuyos roles define el estándar de Gestión de Agentes FIPA. El RMA (consola gráfica) aparece al usar -gui; no es uno de los dos agentes FIPA obligatorios. Sniffer e Introspector se lanzan a demanda desde las herramientas.'
+- id: t3-31
+  asignatura: smpc
+  type: single
+  question: Un agente comprador quiere encontrar a cualquier agente que ofrezca el servicio “traducción”, sin conocer sus nombres. ¿A qué agente debe consultar?
+  options:
+    - Al AMS, porque es el servicio de páginas blancas
+    - Al DF, porque es el servicio de páginas amarillas
+    - Al RMA, porque es la interfaz gráfica
+    - Al contenedor Container-1
+  correct:
+    - 1
+  tema: T3
+  explicacion: Buscar por servicio es tarea de las páginas amarillas, que implementa el DF (Facilitador de Directorios). El AMS (páginas blancas) sirve para localizar por identidad, no por servicio. El RMA es solo la GUI. Un contenedor no es un servicio de directorio.
+- id: t3-32
+  asignatura: smpc
+  type: single
+  question: ¿Cómo construye JADE el nombre único global de un agente (dentro del AID)?
+  options:
+    - Con la dirección IP del ordenador y un número aleatorio
+    - Concatenando el nombre definido por el usuario (nombre local) y el nombre de la plataforma
+    - Con el nombre de la clase Java del agente
+    - Con el número de hilo del agente
+  correct:
+    - 1
+  tema: T3
+  explicacion: 'El nombre del agente es un identificador único global que JADE construye concatenando un nombre definido por el usuario (nombre local) más el nombre de la plataforma. Ejemplo: librero1@tatooine:1099/JADE. El nombre local basta para desambiguar la comunicación dentro de la plataforma.'
+- id: t3-33
+  asignatura: smpc
+  type: single
+  question: ¿A qué corresponde cada dirección contenida en el AID de un agente?
+  options:
+    - A un terminal MTP (Protocolo de Transporte de Mensajes) donde se pueden enviar y recibir mensajes FIPA
+    - A una fila de la base de datos del DF
+    - Al puerto del depurador remoto
+    - Al directorio jade/lib
+  correct:
+    - 0
+  tema: T3
+  explicacion: Las direcciones de los agentes son direcciones de transporte heredadas de la plataforma, donde cada dirección corresponde a un terminal MTP adonde pueden enviarse y recibirse mensajes compatibles con FIPA. Además, el programador puede añadir direcciones propias si implementa un MTP privado.
+- id: t3-34
+  asignatura: smpc
+  type: single
+  question: ¿Qué contiene el archivo jadeAll.zip?
+  options:
+    - Solo los jar precompilados
+    - Solo la documentación
+    - 'Los cuatro archivos anteriores: jadeBin, jadeDoc, jadeExamples y jadeSrc'
+    - Los complementos de la comunidad
+  correct:
+    - 2
+  tema: T3
+  explicacion: jadeAll.zip contiene todos los cuatro archivos enumerados anteriormente. Jar precompilados = jadeBin.zip. Documentación = jadeDoc.zip. Los complementos se distribuyen aparte de la distribución principal.
+- id: t3-35
+  asignatura: smpc
+  type: single
+  question: ¿Cuál es el punto de partida recomendado para principiantes tras descomprimir JADE?
+  options:
+    - jade/lib/jade.jar
+    - jade/doc/index.html
+    - jade/src/FIPA
+    - License
+  correct:
+    - 1
+  tema: T3
+  explicacion: 'El archivo jade/doc/index.html es un buen punto de partida para los principiantes: enlaza a tutoriales, guía del programador y administrador, javadoc y otros documentos de apoyo.'
+- id: t3-36
+  asignatura: smpc
+  type: single
+  question: ¿Cuál es el MTP que se lanza por defecto al arrancar la plataforma?
+  options:
+    - El basado en IIOP (iiop.jar)
+    - El basado en HTTP (http.jar)
+    - El basado en SMTP
+    - El basado en FTP
+  correct:
+    - 1
+  tema: T3
+  explicacion: http.jar contiene el MTP basado en HTTP, que es el MTP por defecto lanzado al arrancar la plataforma. El IIOP existe (iiop.jar, FIPA75), pero no se utiliza a menudo. SMTP y FTP no se mencionan.
+- id: t3-37
+  asignatura: smpc
+  type: single
+  question: ¿Qué contiene el fichero jade.jar?
+  options:
+    - Únicamente las herramientas gráficas
+    - Todos los paquetes de JADE excepto complementos, MTPs y herramientas gráficas
+    - Solo el códec Base64
+    - Los ejemplos compilados
+  correct:
+    - 1
+  tema: T3
+  explicacion: jade.jar contiene todos los paquetes JADE excepto complementos, MTPs y las herramientas gráficas. Herramientas gráficas = jadeTools.jar. Códec Base64 = commons-codec-1.3.jar. Los ejemplos se compilan con el target ANT examples.
+- id: t3-38
+  asignatura: smpc
+  type: single
+  question: ¿Qué target de ANT genera los archivos jar en el subdirectorio lib?
+  options:
+    - jade
+    - lib
+    - doc
+    - examples
+  correct:
+    - 1
+  tema: T3
+  explicacion: 'Lib: para generar los archivos jar de Java en el subdirectorio lib. jade compila las fuentes y deja los .class en classes. doc genera el javadoc. examples compila los ejemplos.'
+- id: t3-39
+  asignatura: smpc
+  type: single
+  question: Además de los jar de JADE, ¿qué más debe ser accesible a través del CLASSPATH para cargar un agente?
+  options:
+    - El archivo de clase del propio agente
+    - El archivo License
+    - El navegador web
+    - Nada más
+  correct:
+    - 0
+  tema: T3
+  explicacion: 'La sesión lo recalca: “con el fin de cargar un agente en la plataforma, su archivo de clase también debe ser accesible a través de la CLASSPATH”. Si no, la JVM no encuentra el bytecode del agente y no puede crearlo.'
+- id: t3-40
+  asignatura: smpc
+  type: single
+  question: ¿Qué comando lanza el contenedor principal junto con la interfaz gráfica de JADE?
+  options:
+    - java jade.Boot -gui
+    - jade start --window
+    - java -jar gui.jar
+    - ant gui
+  correct:
+    - 0
+  tema: T3
+  explicacion: 'El comando de la sesión es java jade.Boot -gui: java arranca la JVM, jade.Boot es la clase de arranque y -gui lanza la consola gráfica (RMA). Las demás opciones no existen en JADE.'
+- id: t3-41
+  asignatura: smpc
+  type: single
+  question: El contenedor principal se ejecuta en el host “tatooine”. ¿Qué comando lanza un contenedor NO principal en la máquina actual y lo conecta a él?
+  options:
+    - java jade.Boot -gui tatooine
+    - java jade.Boot -container -host tatooine
+    - java jade.Boot -main tatooine
+    - java tatooine -container jade.Boot
+  correct:
+    - 1
+  tema: T3
+  explicacion: '-container indica que es un contenedor secundario y -host tatooine indica dónde está el contenedor principal en el que debe registrarse. Así: java jade.Boot -container -host tatooine. -gui lanzaría la interfaz gráfica, no un contenedor secundario. -main no es la opción de la sesión. La última tiene el orden alterado (tatooine no es una clase Java). Nota: en la imagen de la diapositiva 33 los elementos aparecen desordenados; esta es la forma correcta.'
+- id: t3-42
+  asignatura: smpc
+  type: single
+  question: ¿En qué paquete está la clase fundamental Agent?
+  options:
+    - jade.lang.acl
+    - jade.core
+    - jade.domain
+    - jade.tools
+  correct:
+    - 1
+  tema: T3
+  explicacion: jade.core implementa el núcleo de JADE e incluye la clase fundamental jade.core.Agent, además de las clases básicas del runtime para los contenedores. jade.lang.acl = mensajes ACL. jade.domain = AMS y DF. jade.tools = herramientas gráficas.
+- id: t3-43
+  asignatura: smpc
+  type: single
+  question: ¿Qué subpaquete permite replicar el contenedor principal como opción de conmutación por error ante fallos graves?
+  options:
+    - jade.core.nodeMonitoring
+    - jade.core.replication
+    - jade.core.mobility
+    - jade.util
+  correct:
+    - 1
+  tema: T3
+  explicacion: jade.core.replication permite la replicación del contenedor principal como una opción de conmutación por error en caso de fallos graves. nodeMonitoring permite detectar contenedores inalcanzables o muertos, pero no replica. mobility es la migración de agentes. util son utilidades.
+- id: t3-44
+  asignatura: smpc
+  type: single
+  question: ¿Dónde se encuentra la clase ACLMessage?
+  options:
+    - jade.lang.acl
+    - jade.mtp
+    - jade.proto
+    - jade.gui
+  correct:
+    - 0
+  tema: T3
+  explicacion: jade.lang.acl contiene soporte para el Lenguaje de Comunicación de Agentes de la FIPA (ACL), incluyendo la clase ACLMessage, el analizador, el codificador y las plantillas de mensajes. jade.mtp = transporte entre plataformas. jade.proto = protocolos de interacción. jade.gui = componentes Swing.
+- id: t3-45
+  asignatura: smpc
+  type: single
+  question: ¿Cuál es el IMTP (protocolo de transporte interno) por defecto de JADE?
+  options:
+    - jade.mtp.http, basado en HTTP
+    - jade.imtp.rmi, basado en Java RMI
+    - jade.mtp.iiop, basado en IIOP
+    - jade.core.messaging, basado en SMTP
+  correct:
+    - 1
+  tema: T3
+  explicacion: 'El subpaquete jade.imtp.rmi es el IMTP por defecto de JADE, basado en Java RMI. Atención a la confusión típica: el IMTP es el transporte interno (entre contenedores de la misma plataforma), mientras que el MTP es para comunicarse con otras plataformas (por defecto HTTP, alternativo IIOP).'
+- id: t3-46
+  asignatura: smpc
+  type: single
+  question: ¿Qué paquete contiene la implementación de los agentes AMS y DF?
+  options:
+    - jade.core
+    - jade.domain
+    - jade.wrapper
+    - jade.content
+  correct:
+    - 1
+  tema: T3
+  explicacion: jade.domain contiene la implementación de los agentes AMS y DF, según los estándares FIPA, y sus extensiones específicas de JADE. También alberga las ontologías de gestión (FIPA-Agent-Management, JADE-Mobility, etc.).
+- id: t3-47
+  asignatura: smpc
+  type: single
+  question: ¿Qué permiten jade.wrapper, junto con jade.core.Profile y jade.core.Runtime?
+  options:
+    - Cifrar los mensajes ACL
+    - Que aplicaciones Java externas utilicen JADE como una biblioteca
+    - Generar documentación javadoc
+    - Monitorizar contenedores muertos
+  correct:
+    - 1
+  tema: T3
+  explicacion: jade.wrapper junto con las clases jade.core.Profile y jade.core.Runtime proporcionan soporte para que aplicaciones Java externas utilicen JADE como una biblioteca (lanzar contenedores y agentes desde código). El cifrado no se menciona. El javadoc se genera con ANT doc. Monitorizar contenedores = jade.core.nodeMonitoring.
+- id: t3-48
+  asignatura: smpc
+  type: single
+  question: ¿Qué ontología usa la GUI del DF para interactuar con él y permite múltiples interfaces gráficas del mismo DF, incluso como applets?
+  options:
+    - FIPA-Agent-Management
+    - JADE-Introspection
+    - DFApplet-Management
+    - JADE-Persistence
+  correct:
+    - 2
+  tema: T3
+  explicacion: 'DFApplet-Management (paquete jade.domain.DFGUIManagement) es la ontología utilizada por la GUI del DF y permite múltiples GUIs del mismo DF, incluidas las implementadas como applets. FIPA-Agent-Management: interactuar con AMS y DF según FIPA. JADE-Introspection: seguimiento de sucesos de la plataforma. JADE-Persistence: persistencia de agentes.'
+- id: t3-49
+  asignatura: smpc
+  type: single
+  question: ¿Qué contiene el paquete/directorio FIPA de las fuentes de JADE?
+  options:
+    - El módulo IDL especificado por FIPA para el MTP basado en IIOP
+    - El agente AMS
+    - Las herramientas gráficas
+    - La licencia LGPL
+  correct:
+    - 0
+  tema: T3
+  explicacion: FIPA es un paquete que incluye el módulo IDL (Interface Definition Language) especificado por la FIPA para el MTP basado en IIOP. El AMS está en jade.domain. Las herramientas en jade.tools. La licencia es el fichero License.
+- id: t4-01
+  asignatura: smpc
+  type: single
+  question: ¿Quién inició el desarrollo de JADE y con qué objetivo?
+  options:
+    - La FIPA, para crear un lenguaje de agentes
+    - Telecom Italia (antes CSELT), a finales de 1998, para validar las primeras especificaciones FIPA
+    - Sun Microsystems, para promocionar Java
+    - Una universidad, para docencia
+  correct:
+    - 1
+  tema: T4
+  explicacion: JADE lo inician Telecom Italia (antes CSELT) a finales de 1998, por la necesidad de validar las primeras especificaciones de FIPA. FIPA define los estándares, pero no desarrolló JADE; Sun creó Java, no JADE.
+- id: t4-02
+  asignatura: smpc
+  type: single
+  question: ¿Qué diferencia a la licencia LGPL de JADE de la GPL?
+  options:
+    - La LGPL prohíbe el uso comercial
+    - La LGPL no da acceso al código fuente
+    - La LGPL no impone restricciones al software que usa JADE y permite combinarlo con software propietario
+    - La LGPL obliga a publicar el código de cualquier aplicación que use JADE
+  correct:
+    - 2
+  tema: T4
+  explicacion: La LGPL no pone ninguna restricción al software que utilice JADE y permite fusionarlo con software propietario. Permite el uso comercial y el acceso al código. La obligación de liberar la aplicación es propia de la GPL.
+- id: t4-03
+  asignatura: smpc
+  type: single
+  question: ¿Por qué un agente JADE no ofrece retrollamadas ni referencias a su propio objeto?
+  options:
+    - Porque Java no lo permite
+    - Para evitar que otras entidades se apropien del control de sus servicios
+    - Para ahorrar memoria
+    - Porque FIPA prohíbe los objetos
+  correct:
+    - 1
+  tema: T4
+  explicacion: 'Es una consecuencia de la autonomía: si otro tuviera su referencia, podría invocar sus métodos y controlarlo. Java sí lo permitiría; es una decisión de diseño, no una limitación técnica.'
+- id: t4-04
+  asignatura: smpc
+  type: single
+  question: ¿Cuál es la forma básica de comunicación entre agentes JADE?
+  options:
+    - Llamadas síncronas a métodos
+    - Memoria compartida
+    - Mensajes asíncronos
+    - Ficheros compartidos
+  correct:
+    - 2
+  tema: T4
+  explicacion: 'La comunicación básica es asíncrona y basada en mensajes. Por eso los agentes están débilmente acoplados y pueden decir «no». El Tema 4 lo confirma: los agentes no interactúan mediante llamadas a métodos.'
+- id: t4-05
+  asignatura: smpc
+  type: single
+  question: ¿Dónde se ejecutan los agentes?
+  options:
+    - Directamente sobre la plataforma
+    - Dentro de contenedores, procesos que se ejecutan sobre la JVM
+    - En el navegador
+    - En el kernel del sistema operativo
+  correct:
+    - 1
+  tema: T4
+  explicacion: Los agentes no se ejecutan directamente sobre la plataforma; los albergan los contenedores, procesos sobre la máquina virtual Java que forman el runtime de JADE.
+- id: t4-06
+  asignatura: smpc
+  type: single
+  question: ¿Qué contiene la GADT?
+  options:
+    - Los contenedores y sus direcciones de transporte
+    - Todos los agentes de la plataforma con su ubicación y estado
+    - Los servicios de cada agente
+    - Los jar del classpath
+  correct:
+    - 1
+  tema: T4
+  explicacion: La Tabla Global de Descriptores de Agentes registra todos los agentes en ejecución con su ubicación y estado. Los contenedores y sus direcciones están en la TC; los servicios, en el DF.
+- id: t4-07
+  asignatura: smpc
+  type: single
+  question: Un agente quiere encontrar quién ofrece el servicio «traducción». ¿A quién consulta?
+  options:
+    - Al AMS
+    - Al DF
+    - Al RMA
+    - Al Sniffer
+  correct:
+    - 1
+  tema: T4
+  explicacion: Buscar por servicio es tarea de las páginas amarillas, es decir, del DF. El AMS (páginas blancas) localiza por identidad; RMA y Sniffer son herramientas gráficas.
+- id: t4-08
+  asignatura: smpc
+  type: single
+  question: ¿Qué agentes se crean automáticamente al lanzar el contenedor principal?
+  options:
+    - El AMS y el DF
+    - Solo el RMA
+    - El Sniffer y el DummyAgent
+    - Ninguno
+  correct:
+    - 0
+  tema: T4
+  explicacion: Al lanzar el Main Container se crean e inician automáticamente el AMS y el DF, según el estándar de gestión de agentes FIPA. El RMA aparece al usar -gui; Sniffer y Dummy se lanzan cuando se necesitan.
+- id: t4-09
+  asignatura: smpc
+  type: single
+  question: ¿Cuál es el MTP que se lanza por defecto?
+  options:
+    - IIOP
+    - HTTP
+    - SMTP
+    - RMI
+  correct:
+    - 1
+  tema: T4
+  explicacion: http.jar contiene el MTP basado en HTTP, el que se lanza por defecto (por eso las direcciones son del tipo http://host:7778/acc). IIOP existe pero se usa poco; RMI es el IMTP interno.
+- id: t4-10
+  asignatura: smpc
+  type: single
+  question: ¿Qué es jade.imtp.rmi?
+  options:
+    - El MTP por defecto para hablar con otras plataformas
+    - El IMTP por defecto, basado en Java RMI, para la comunicación interna de la plataforma
+    - Un paquete de herramientas gráficas
+    - La implementación del DF
+  correct:
+    - 1
+  tema: T4
+  explicacion: jade.imtp.rmi es el IMTP (transporte interno) por defecto, basado en Java RMI. No hay que confundirlo con el MTP, que sirve para hablar con otras plataformas (HTTP por defecto).
+- id: t4-11
+  asignatura: smpc
+  type: single
+  question: ¿Qué permite jade.wrapper, junto con jade.core.Profile y jade.core.Runtime?
+  options:
+    - Cifrar mensajes
+    - Usar JADE como biblioteca desde una aplicación Java externa
+    - Generar javadoc
+    - Detectar contenedores caídos
+  correct:
+    - 1
+  tema: T4
+  explicacion: Permite que aplicaciones Java externas usen JADE como biblioteca. Es la «interfaz en proceso» que el Tema 4 menciona como otra forma de lanzar agentes.
+- id: t4-12
+  asignatura: smpc
+  type: single
+  question: El Main Container está en el host tatooine. ¿Qué comando lanza un contenedor secundario conectado a él?
+  options:
+    - java jade.Boot -gui tatooine
+    - java jade.Boot -container -host tatooine
+    - java tatooine -container jade.Boot
+    - java jade.Boot -main tatooine
+  correct:
+    - 1
+  tema: T4
+  explicacion: '-container indica que es un contenedor secundario y -host tatooine, dónde está el principal en el que debe registrarse. El orden correcto es: java, la clase jade.Boot y después las opciones.'
+- id: t4-13
+  asignatura: smpc
+  type: single
+  question: ¿Qué contiene jadeAll.zip?
+  options:
+    - Solo los jar
+    - Solo la documentación
+    - Los cuatro archivos jadeBin, jadeDoc, jadeExamples y jadeSrc
+    - Los complementos
+  correct:
+    - 2
+  tema: T4
+  explicacion: jadeAll.zip contiene los cuatro archivos anteriores. Los jar precompilados solos son jadeBin.zip; los complementos se distribuyen aparte.
+- id: t4-14
+  asignatura: smpc
+  type: single
+  question: ¿Por qué son especialmente difíciles de gestionar y depurar las aplicaciones multiagente?
+  options:
+    - Porque solo funcionan en Windows
+    - Porque están distribuidas en varios hosts, tienen muchos procesos multihilo y son dinámicas (los agentes aparecen, desaparecen y migran)
+    - Porque no pueden imprimir por consola
+    - Porque no admiten Java
+  correct:
+    - 1
+  tema: T4
+  explicacion: 'El tema da tres motivos: distribución en varios hosts, cientos de procesos multihilo (cada agente con su hilo) y dinamismo (agentes que aparecen, desaparecen y migran). Las demás opciones son falsas.'
+- id: t4-15
+  asignatura: smpc
+  type: single
+  question: ¿En qué archivo están empaquetadas las herramientas gráficas de gestión y depuración?
+  options:
+    - jade.jar
+    - http.jar
+    - jadeTools.jar
+    - commons-codec.jar
+  correct:
+    - 2
+  tema: T4
+  explicacion: Todas las herramientas están en jadeTools.jar. jade.jar contiene el resto de paquetes salvo complementos, MTP y herramientas; http.jar es el MTP HTTP; commons-codec, el códec Base64.
+- id: t4-16
+  asignatura: smpc
+  type: single
+  question: ¿Qué servicio constituye la base de la consola de administración RMA?
+  options:
+    - El servicio de páginas amarillas
+    - El servicio de notificación de eventos
+    - El servicio de movilidad
+    - El servicio de persistencia
+  correct:
+    - 1
+  tema: T4
+  explicacion: 'JADE tiene un servicio de notificación de eventos (ENS) que es la base de la consola RMA. Por eso el RMA se suscribe al AMS: para enterarse de todo lo que pasa en la plataforma.'
+- id: t4-17
+  asignatura: smpc
+  type: single
+  question: ¿Qué es el RMA?
+  options:
+    - Un protocolo de transporte
+    - Una consola gráfica de gestión de la plataforma, implementada como agente
+    - Un fichero de configuración
+    - Un tipo de contenedor
+  correct:
+    - 1
+  tema: T4
+  explicacion: El RMA (Remote Monitoring Agent) es una herramienta del sistema que implementa una consola gráfica de gestión. Es un agente, implementado por jade.tools.rma.rma.
+- id: t4-18
+  asignatura: smpc
+  type: single
+  question: ¿Cuál es la forma más habitual de lanzar el RMA?
+  options:
+    - Con la opción -gui en la línea de comandos
+    - Con el target ANT rma
+    - Abriendo jadeTools.jar con doble clic
+    - Solo desde el DF
+  correct:
+    - 0
+  tema: T4
+  explicacion: Aunque la clase es jade.tools.rma.rma, lo más usual es lanzarlo con la opción -gui, por ejemplo java jade.Boot -gui.
+- id: t4-19
+  asignatura: smpc
+  type: single
+  question: ¿Puede haber varios RMA en la misma plataforma?
+  options:
+    - No, solo uno
+    - Sí, siempre que cada uno tenga un nombre de agente distinto
+    - Sí, pero solo uno por máquina
+    - Solo si la plataforma no tiene DF
+  correct:
+    - 1
+  tema: T4
+  explicacion: 'Se pueden ejecutar varios RMA en la misma plataforma si cada instancia tiene un nombre de agente diferente. Tiene lógica: son agentes, y el nombre local debe ser único.'
+- id: t4-20
+  asignatura: smpc
+  type: single
+  question: Al iniciarse, ¿con qué agente se suscribe el RMA para recibir los eventos de la plataforma?
+  options:
+    - Con el DF
+    - Con el AMS
+    - Con el Sniffer
+    - Con el DummyAgent
+  correct:
+    - 1
+  tema: T4
+  explicacion: El RMA se suscribe con el AMS para ser notificado de todos los eventos de la plataforma. El AMS supervisa toda la plataforma; el DF solo gestiona servicios.
+- id: t4-21
+  asignatura: smpc
+  type: single
+  question: ¿Qué clase implementa el árbol del panel izquierdo del RMA, reutilizado por la mayoría de las herramientas?
+  options:
+    - jade.gui.AclGui
+    - jade.gui.AgentTree
+    - jade.gui.AIDGui
+    - jade.tools.rma.rma
+  correct:
+    - 1
+  tema: T4
+  explicacion: El árbol de contenedores y agentes lo implementa jade.gui.AgentTree, que reutilizan casi todas las herramientas (el Sniffer, por ejemplo). AclGui compone mensajes, AIDGui compone AID y jade.tools.rma.rma es el RMA entero.
+- id: t4-22
+  asignatura: smpc
+  type: single
+  question: ¿Qué tres tipos de nodo hay en el árbol del RMA?
+  options:
+    - Plataforma de agentes, contenedor y agente
+    - Servidor, cliente y proxy
+    - AMS, DF y MTP
+    - Mensaje, conversación y performativa
+  correct:
+    - 0
+  tema: T4
+  explicacion: 'Hay tres tipos de nodo: plataforma de agentes, contenedor y agente. Es la misma jerarquía de la arquitectura: una plataforma tiene contenedores y los contenedores tienen agentes (las hojas).'
+- id: t4-23
+  asignatura: smpc
+  type: single
+  question: ¿Qué acción ofrece el menú contextual de un AGENTE en el RMA?
+  options:
+    - Instalar un MTP
+    - Guardar el contenedor con todos sus agentes
+    - Clonar el agente
+    - Ver el perfil AP de la plataforma
+  correct:
+    - 2
+  tema: T4
+  explicacion: Sobre un agente se puede suspender, reanudar, matar, clonar, salvar, congelar, migrar y enviarle un mensaje. Instalar un MTP y guardar el contenedor son del menú del contenedor; ver el AP es del menú de la plataforma.
+- id: t4-24
+  asignatura: smpc
+  type: single
+  question: ¿Qué acción pertenece al menú contextual de un CONTENEDOR?
+  options:
+    - Migrar el agente a otro contenedor
+    - Instalar o eliminar un MTP
+    - Suspender el agente
+    - Congelar el agente
+  correct:
+    - 1
+  tema: T4
+  explicacion: Sobre un contenedor se puede crear un agente, cargar uno existente, instalar o eliminar un MTP, guardar y cargar el contenedor con sus agentes y terminarlo. Migrar, suspender y congelar se hacen sobre un agente.
+- id: t4-25
+  asignatura: smpc
+  type: single
+  question: Al seleccionar una plataforma en el RMA, ¿qué se puede visualizar?
+  options:
+    - El código fuente de los agentes
+    - 'El perfil de la plataforma (AP): su descripción FIPA con el nombre y los servicios'
+    - El contenido de sniffer.inf
+    - Los niveles de log
+  correct:
+    - 1
+  tema: T4
+  explicacion: El menú de la plataforma permite ver el AP, la estructura de datos que describe la plataforma según FIPA, con su nombre y servicios, y gestionar sus MTP.
+- id: t4-26
+  asignatura: smpc
+  type: single
+  question: ¿Por qué la raíz del árbol del RMA se llama «AgentPlatforms», en plural?
+  options:
+    - Por un error de traducción
+    - Porque el RMA puede controlar un conjunto de plataformas, siempre que sean compatibles con FIPA
+    - Porque cada contenedor es una plataforma
+    - Porque hay una plataforma por agente
+  correct:
+    - 1
+  tema: T4
+  explicacion: 'El plural indica que el RMA puede controlar varias plataformas, siempre que todas sean compatibles con FIPA. Un contenedor no es una plataforma: una plataforma agrupa varios contenedores.'
+- id: t4-27
+  asignatura: smpc
+  type: single
+  question: ¿Por qué el RMA no puede mostrar el árbol de contenedores de una plataforma remota?
+  options:
+    - Porque la red es demasiado lenta
+    - Porque el concepto de contenedor no está especificado por FIPA
+    - Porque las plataformas remotas no tienen agentes
+    - Porque falta el DF
+  correct:
+    - 1
+  tema: T4
+  explicacion: Con una plataforma remota solo se pueden usar los mensajes y acciones definidos por FIPA, y el contenedor no es una abstracción de FIPA, sino de JADE. Por eso se ve el AP y la lista de agentes, pero no el árbol.
+- id: t4-28
+  asignatura: smpc
+  type: single
+  question: Para comunicarse con una plataforma remota desde el RMA, ¿qué hay que proporcionar?
+  options:
+    - La contraseña del administrador remoto
+    - El AID de su AMS, con su nombre y al menos una dirección de transporte válida
+    - El fichero sniffer.inf remoto
+    - El nombre del Main Container remoto
+  correct:
+    - 1
+  tema: T4
+  explicacion: Hay que dar el identificador (AID) del AMS remoto, que debe incluir su nombre y al menos una dirección de transporte válida. Encaja con la idea del Tema 4 de que las direcciones del AID solo se usan para hablar con otra plataforma.
+- id: t4-29
+  asignatura: smpc
+  type: single
+  question: ¿Para qué se utiliza el DummyAgent?
+  options:
+    - Como esqueleto para programar agentes
+    - Solo para recibir mensajes
+    - Para supervisar los mensajes que intercambian otros agentes
+    - Para enviar mensajes personalizados a otros agentes y comprobar su reacción
+  correct:
+    - 3
+  tema: T4
+  explicacion: El DummyAgent envía estímulos en forma de mensajes ACL personalizados para comprobar el comportamiento de otro agente. No es un esqueleto de programación; también recibe mensajes (no solo recibe), y supervisar conversaciones es trabajo del Sniffer.
+- id: t4-30
+  asignatura: smpc
+  type: single
+  question: ¿Cuántos DummyAgent puede haber en un sistema?
+  options:
+    - Uno
+    - Dos
+    - Uno por contenedor
+    - Todos los que se quiera
+  correct:
+    - 3
+  tema: T4
+  explicacion: Se pueden lanzar muchas instancias del DummyAgent, como y donde se requiera, desde el menú del RMA o desde la línea de comandos. No hay límite de uno ni de uno por contenedor.
+- id: t4-31
+  asignatura: smpc
+  type: single
+  question: ¿Qué comando lanza un DummyAgent con nombre local miDummy?
+  options:
+    - java jade.Boot miDummy:jade.tools.DummyAgent.DummyAgent
+    - java jade.Boot -dummy miDummy
+    - java DummyAgent miDummy
+    - java jade.Boot jade.tools.DummyAgent.DummyAgent:miDummy
+  correct:
+    - 0
+  tema: T4
+  explicacion: 'Se usa el formato nombreLocal:claseCompleta: miDummy:jade.tools.DummyAgent.DummyAgent. La opción -dummy no existe y en la última el orden está invertido.'
+- id: t4-32
+  asignatura: smpc
+  type: single
+  question: En la interfaz del DummyAgent, ¿qué muestra el panel de la derecha?
+  options:
+    - El árbol de la plataforma
+    - La lista de mensajes enviados y recibidos
+    - Los niveles de log
+    - Los comportamientos del agente
+  correct:
+    - 1
+  tema: T4
+  explicacion: El panel derecho muestra la lista de mensajes enviados y recibidos; el izquierdo sirve para componer mensajes. Los comportamientos se ven en el Introspector y los niveles de log en el Log Manager.
+- id: t4-33
+  asignatura: smpc
+  type: single
+  question: ¿Qué implementa la clase jade.gui.AclGui?
+  options:
+    - Una interfaz para componer y visualizar mensajes ACL
+    - Una interfaz para crear agentes
+    - Una interfaz para la plataforma
+    - Una interfaz para el DF
+  correct:
+    - 0
+  tema: T4
+  explicacion: jade.gui.AclGui sirve para componer y visualizar un ACLMessage; es el panel de composición del DummyAgent, separado en una clase reutilizable.
+- id: t4-34
+  asignatura: smpc
+  type: single
+  question: ¿Qué implementa la clase jade.gui.AIDGui?
+  options:
+    - Una interfaz para registrar servicios en el DF
+    - Una interfaz para gestionar contenedores
+    - Una interfaz para componer y visualizar un identificador de agente (AID)
+    - El árbol de la plataforma
+  correct:
+    - 2
+  tema: T4
+  explicacion: jade.gui.AIDGui sirve para componer y visualizar un AID, por ejemplo al indicar el receptor de un mensaje en el Dummy. El árbol es AgentTree; registrar servicios es cosa del DF.
+- id: t4-35
+  asignatura: smpc
+  type: single
+  question: ¿A qué se dedica el agente Sniffer?
+  options:
+    - A crear agentes nuevos
+    - A registrar agentes en el AMS
+    - A mostrar los mensajes que se intercambian los agentes
+    - A mostrar las propiedades de un agente
+  correct:
+    - 2
+  tema: T4
+  explicacion: El Sniffer se usa para depurar o documentar las conversaciones entre agentes, mostrando los mensajes que intercambian. No crea ni registra agentes; las propiedades internas de un agente se ven con el Introspector.
+- id: t4-36
+  asignatura: smpc
+  type: single
+  question: En el diagrama del Sniffer, ¿qué representan las flechas y los colores?
+  options:
+    - Flecha = agente; color = contenedor
+    - Flecha = mensaje; color = conversación
+    - Flecha = conversación; color = performativa
+    - Flecha = comportamiento; color = estado
+  correct:
+    - 1
+  tema: T4
+  explicacion: En el panel derecho cada flecha representa un mensaje y cada color identifica una conversación.
+- id: t4-37
+  asignatura: smpc
+  type: single
+  question: ¿Cómo se puede guardar información desde el Sniffer?
+  options:
+    - No se puede guardar nada
+    - Un mensaje como archivo de texto o una conversación entera serializada en binario
+    - Solo como imagen PNG
+    - Solo en la base de datos del DF
+  correct:
+    - 1
+  tema: T4
+  explicacion: Se puede guardar un mensaje en disco como texto o serializar una conversación entera como archivo binario, algo útil, por ejemplo, para documentar.
+- id: t4-38
+  asignatura: smpc
+  type: single
+  question: ¿Qué contiene el fichero sniffer.inf?
+  options:
+    - Los mensajes ya intercambiados
+    - La lista de agentes que el Sniffer debe observar y, opcionalmente, un filtro de performativas
+    - La configuración de logging
+    - El classpath
+  correct:
+    - 1
+  tema: T4
+  explicacion: 'Es una secuencia de líneas con el nombre de un agente y, opcionalmente, una lista de performativas que actúa como filtro. No guarda mensajes: dice a quién vigilar y qué tipo de mensajes.'
+- id: t4-39
+  asignatura: smpc
+  type: single
+  question: 'Un sniffer.inf contiene dos líneas: «ams inform propose» y «d*». ¿Qué hace el Sniffer?'
+  options:
+    - Vigila todos los mensajes del AMS y nada más
+    - Vigila al AMS (solo mensajes inform o propose) y a cualquier agente cuyo nombre empiece por «d», sin filtro
+    - Vigila solo a los agentes llamados inform y propose
+    - Borra los mensajes de los agentes que empiezan por «d»
+  correct:
+    - 1
+  tema: T4
+  explicacion: 'Primera línea: agente ams con filtro de performativas inform y propose. Segunda: el comodín d* abarca cualquier agente que empiece por «d», sin filtro. El Sniffer nunca borra mensajes.'
+- id: t4-40
+  asignatura: smpc
+  type: single
+  question: ¿Dónde busca el Sniffer el fichero sniffer.inf al arrancar?
+  options:
+    - En jade/lib
+    - En el directorio de trabajo actual o en uno de sus directorios padre
+    - En la carpeta del usuario
+    - En el Main Container
+  correct:
+    - 1
+  tema: T4
+  explicacion: Si existe un sniffer.inf en el directorio de trabajo actual o en un directorio padre, el Sniffer lo lee al iniciarse.
+- id: t4-41
+  asignatura: smpc
+  type: single
+  question: ¿Para qué se debe usar el agente Introspector?
+  options:
+    - Para supervisar conversaciones entre muchos agentes
+    - Para depurar el comportamiento de un solo agente
+    - Para cambiar niveles de log
+    - Para crear contenedores
+  correct:
+    - 1
+  tema: T4
+  explicacion: 'El Sniffer es para conversaciones; el Introspector, para depurar un solo agente: ciclo de vida, colas de mensajes enviados y recibidos y cola de comportamientos, con ejecución paso a paso.'
+- id: t4-42
+  asignatura: smpc
+  type: single
+  question: En el Introspector, ¿qué es «un paso» de un comportamiento?
+  options:
+    - Una línea de código Java
+    - Una ejecución del método action() de un comportamiento
+    - Un mensaje enviado
+    - Un segundo de reloj
+  correct:
+    - 1
+  tema: T4
+  explicacion: Un paso es una ejecución del método action() de una instancia de Behaviour. El tema insiste en que no tiene relación directa con ejecutar el código Java línea a línea.
+- id: t4-43
+  asignatura: smpc
+  type: single
+  question: ¿Qué permite hacer el agente Log Manager?
+  options:
+    - Borrar los mensajes antiguos
+    - Modificar en tiempo de ejecución los niveles de registro de los componentes de la plataforma, incluidos los nodos remotos
+    - Lanzar el Main Container
+    - Registrar servicios
+  correct:
+    - 1
+  tema: T4
+  explicacion: El Log Manager ofrece una interfaz para modificar en tiempo de ejecución los niveles de registro de cada componente, también en nodos remotos e incluso los registros de la propia aplicación.
+- id: t4-44
+  asignatura: smpc
+  type: single
+  question: ¿En qué API se basa el registro (logging) de JADE?
+  options:
+    - log4j
+    - java.util.logging
+    - System.err exclusivamente
+    - Una API propia sin relación con Java
+  correct:
+    - 1
+  tema: T4
+  explicacion: El registro de JADE se basa en java.util.logging. Cada clase usa su propio Logger, llamado con el nombre completo de la clase, con su nivel y sus manipuladores.
+- id: t4-45
+  asignatura: smpc
+  type: single
+  question: Con un logging.properties que tiene «.level = OFF» y «jade.core.messaging.level = FINEST», ¿qué se registra?
+  options:
+    - Absolutamente todo
+    - Nada
+    - Solo los mensajes de registro del subsistema de mensajería (paquete jade.core.messaging)
+    - Solo los errores graves
+  correct:
+    - 2
+  tema: T4
+  explicacion: .level = OFF apaga el registro por defecto y jade.core.messaging.level = FINEST lo activa al máximo detalle solo para el paquete de mensajería. El contenedor registrará únicamente esos mensajes.
+- id: t4-46
+  asignatura: smpc
+  type: single
+  question: ¿Qué diferencia hay entre la configuración estática y la dinámica del logging?
+  options:
+    - No hay diferencia
+    - 'Estática: con un fichero de configuración al lanzar la JVM. Dinámica: con el Log Manager en tiempo de ejecución'
+    - 'Estática: desde el RMA. Dinámica: desde un fichero'
+    - La estática solo funciona en Linux
+  correct:
+    - 1
+  tema: T4
+  explicacion: 'Estática: indicando un fichero de configuración de java.util.logging al arrancar (-Djava.util.logging.config.file=...). Dinámica: con el agente Log Manager, sin reiniciar la plataforma.'
+- id: t4-47
+  asignatura: smpc
+  type: single
+  question: ¿Qué hace falta, como mínimo, para crear un agente en JADE?
+  options:
+    - Implementar la interfaz Runnable
+    - Definir una clase que extienda jade.core.Agent e implemente setup()
+    - Escribir un fichero XML
+    - Registrarlo antes en el DF
+  correct:
+    - 1
+  tema: T4
+  explicacion: Basta con una clase que extienda jade.core.Agent e implemente setup(). Registrarse en el DF es opcional y, si se hace, se hace dentro de setup().
+- id: t4-48
+  asignatura: smpc
+  type: single
+  question: ¿Para qué se utiliza el método setup()?
+  options:
+    - Para poner en marcha la plataforma
+    - Para realizar las inicializaciones del agente
+    - Para lanzar un contenedor
+    - Para terminar el agente
+  correct:
+    - 1
+  tema: T4
+  explicacion: 'setup() está pensado para las inicializaciones: mostrar una GUI, abrir una conexión a una base de datos, registrar servicios en páginas amarillas y arrancar los comportamientos iniciales. El trabajo real va en los comportamientos.'
+- id: t4-49
+  asignatura: smpc
+  type: single
+  question: ¿Por qué se recomienda no definir constructor en una clase de agente?
+  options:
+    - Porque Java no permite constructores en subclases
+    - Porque al construirse el agente aún no está enlazado con el runtime y algunos métodos heredados podrían no funcionar
+    - Porque el constructor se ejecuta dos veces
+    - Porque ralentiza la red
+  correct:
+    - 1
+  tema: T4
+  explicacion: En el momento de la construcción el agente todavía no está enlazado con el runtime de JADE, así que algunos métodos heredados de Agent podrían no funcionar. Por eso las inicializaciones van en setup().
+- id: t4-50
+  asignatura: smpc
+  type: single
+  question: ¿En qué se diferencia un agente de un objeto Java normal?
+  options:
+    - En nada
+    - El agente lo instancia siempre el runtime de JADE, su referencia no se da a conocer fuera y se comunica por mensajes, no por llamadas a métodos
+    - El agente no puede tener atributos
+    - El agente se escribe en otro lenguaje
+  correct:
+    - 1
+  tema: T4
+  explicacion: A los objetos normales se les maneja por su referencia. Un agente lo instancia siempre el runtime de JADE, no se da a conocer su referencia (salvo que él lo haga explícitamente) y no interactúa por llamadas a métodos sino por mensajes asíncronos.
+- id: t4-51
+  asignatura: smpc
+  type: single
+  question: ¿Se pueden ejecutar varias instancias de la clase AgenteHolaMundo a la vez?
+  options:
+    - No, una clase solo admite un agente
+    - Sí, la clase representa un tipo de agente y puede haber varias instancias, cada una con un nombre local distinto
+    - Solo si están en máquinas distintas
+    - Solo una por contenedor
+  correct:
+    - 1
+  tema: T4
+  explicacion: La clase representa un tipo de agente, como una clase Java representa un tipo de objeto, y se pueden iniciar varias instancias. Eso sí, cada una necesita un nombre local único en la plataforma.
+- id: t4-52
+  asignatura: smpc
+  type: single
+  question: Para eliminar un agente de la plataforma se invoca...
+  options:
+    - killAgent()
+    - takeDown()
+    - setup()
+    - doDelete()
+  correct:
+    - 3
+  tema: T4
+  explicacion: Para que el agente termine se llama a doDelete(). takeDown() lo invoca JADE justo antes, para limpiar; killAgent() no es un método de Agent.
+- id: t4-53
+  asignatura: smpc
+  type: single
+  question: ¿Cuándo y para qué se invoca takeDown()?
+  options:
+    - Al crear el agente, para inicializarlo
+    - Justo antes de que el agente termine, para realizar operaciones de limpieza
+    - Cada vez que llega un mensaje
+    - Para detener un comportamiento
+  correct:
+    - 1
+  tema: T4
+  explicacion: Igual que setup() se invoca para inicializar, takeDown() se invoca justo antes de que el agente termine, para hacer la limpieza (cerrar conexiones, darse de baja en el DF, etc.).
+- id: t4-54
+  asignatura: smpc
+  type: single
+  question: Un agente termina su setup() y no tiene comportamientos ni llama a doDelete(). ¿Qué ocurre?
+  options:
+    - Termina automáticamente
+    - Sigue vivo en la plataforma
+    - Lanza una excepción
+    - Migra a otro contenedor
+  correct:
+    - 1
+  tema: T4
+  explicacion: 'El tema lo explica con el Hola Mundo: aunque no tenga nada más que hacer, el agente sigue vivo. Para que termine hay que llamar a doDelete().'
+- id: t4-55
+  asignatura: smpc
+  type: single
+  question: ¿Qué devuelve getArguments() y qué tipo de argumentos admite la línea de comandos?
+  options:
+    - Un String; cualquier tipo
+    - Un array de Object; desde la línea de comandos solo cadenas, entre paréntesis y separadas por espacios
+    - Un int; solo números
+    - Una lista de AID; solo nombres de agentes
+  correct:
+    - 1
+  tema: T4
+  explicacion: getArguments() devuelve un array de Object. Desde la línea de comandos los argumentos van entre paréntesis y separados por espacios y solo pueden ser cadenas; si el agente se lanza desde código se pueden pasar objetos de cualquier tipo.
+- id: t4-56
+  asignatura: smpc
+  type: single
+  question: En JADE, ¿qué es el nombre local de un agente?
+  options:
+    - Su AID completo
+    - El nombre (apodo) que le asigna su creador al ponerlo en marcha, único dentro de la plataforma
+    - El nombre de su contenedor
+    - El nombre de su máquina virtual
+  correct:
+    - 1
+  tema: T4
+  explicacion: El nombre local es el «apodo» que asigna el creador al lanzar el agente (Pedro, Pepe...) y debe ser único en la plataforma. El AID es un objeto que contiene el GUID y las direcciones; contenedor y JVM son otra cosa.
+- id: t4-57
+  asignatura: smpc
+  type: single
+  question: ¿Qué ocurre si se intenta crear un agente con un nombre local que ya existe en la plataforma?
+  options:
+    - Se sobrescribe el antiguo
+    - El runtime de JADE impide la creación del nuevo agente
+    - Se le añade un número automáticamente
+    - Se crea en otra plataforma
+  correct:
+    - 1
+  tema: T4
+  explicacion: 'El nombre local debe ser único: si ya existe un agente con ese nombre, el runtime impide crear el nuevo.'
+- id: t4-58
+  asignatura: smpc
+  type: single
+  question: ¿Qué método de AID devuelve el nombre único global (GUID)?
+  options:
+    - getLocalName()
+    - getName()
+    - getAllAddresses()
+    - getGUIDAddress()
+  correct:
+    - 1
+  tema: T4
+  explicacion: getName() devuelve el GUID; getLocalName(), el nombre local; getAllAddresses(), un iterador con las direcciones. getGUIDAddress() no existe.
+- id: t4-59
+  asignatura: smpc
+  type: single
+  question: Se lanza «java jade.Boot Pedro:AgenteHolaMundo» en el host Tatooine sin la opción -name. ¿Cuál será el GUID?
+  options:
+    - Pedro
+    - Pedro@plataforma-1
+    - Pedro@Tatooine:1099/JADE
+    - http://Tatooine:7778/acc
+  correct:
+    - 2
+  tema: T4
+  explicacion: 'Sin -name, JADE crea un nombre de plataforma por defecto con el host y el puerto del Main Container: Tatooine:1099/JADE. El GUID es Pedro@Tatooine:1099/JADE. Pedro es solo el nombre local, plataforma-1 requeriría -name y la última opción es una dirección, no un GUID.'
+- id: t4-60
+  asignatura: smpc
+  type: single
+  question: ¿Para qué sirve la opción -name al iniciar el contenedor principal?
+  options:
+    - Para dar nombre al agente
+    - Para asignar un nombre a la plataforma, que pasa a formar parte del GUID de los agentes
+    - Para cambiar el nombre del host
+    - Para nombrar el fichero de log
+  correct:
+    - 1
+  tema: T4
+  explicacion: '-name asigna nombre a la plataforma. Con -name plataforma-1, el GUID de Pedro pasa a ser Pedro@plataforma-1.'
+- id: t4-61
+  asignatura: smpc
+  type: single
+  question: Sobre el GUID y las direcciones de un AID, ¿qué afirmación es correcta?
+  options:
+    - El GUID es la dirección de red del agente
+    - Aunque el GUID parezca una dirección, no lo es; las direcciones del AID solo se usan para comunicarse con agentes de otra plataforma FIPA
+    - Las direcciones son necesarias para cualquier mensaje dentro de la plataforma
+    - Un AID nunca tiene direcciones
+  correct:
+    - 1
+  tema: T4
+  explicacion: 'El tema avisa: aunque el GUID puede verse como una dirección, no es una dirección. Las direcciones del AID son las de la plataforma y solo se usan para comunicarse con agentes de otra plataforma compatible con FIPA.'
+- id: t4-62
+  asignatura: smpc
+  type: single
+  question: Conociendo solo el nombre local «Pedro», ¿cómo se obtiene su AID?
+  options:
+    - new AID("Pedro", AID.ISGUID)
+    - new AID("Pedro", AID.ISLOCALNAME)
+    - getAID("Pedro")
+    - AID.find("Pedro")
+  correct:
+    - 1
+  tema: T4
+  explicacion: Con new AID("Pedro", AID.ISLOCALNAME); el runtime añade automáticamente el nombre de la plataforma al GUID. AID.ISGUID se usa cuando la cadena ya es el GUID completo (Pedro@plataforma-1).
+- id: t4-63
+  asignatura: smpc
+  type: single
+  question: El AID de Pedro muestra una sola dirección. ¿Por qué?
+  options:
+    - Porque los agentes solo pueden tener una dirección
+    - Porque en ese momento solo hay un MTP activo en la plataforma
+    - Porque no se usó -gui
+    - Porque el nombre local es corto
+  correct:
+    - 1
+  tema: T4
+  explicacion: 'Las direcciones del AID son las de los MTP de la plataforma: el de Pedro incluye una sola dirección porque únicamente hay un MTP activo (el HTTP por defecto).'
+- id: t4-64
+  asignatura: smpc
+  type: single
+  question: En «java jade.Boot -container -host tatooine Pepe:HelloWorldAgent», ¿qué es HelloWorldAgent?
+  options:
+    - El nombre local del agente
+    - El nombre totalmente cualificado de la clase Java del agente
+    - El nombre del contenedor
+    - El nombre de la plataforma
+  correct:
+    - 1
+  tema: T4
+  explicacion: El formato es nombreLocal:clase, separados por dos puntos. Pepe es el nombre local y HelloWorldAgent el nombre totalmente cualificado de la clase (aquí sin paquete).
+- id: t4-65
+  asignatura: smpc
+  type: single
+  question: Además de la línea de comandos, ¿de qué otras formas se puede lanzar un agente según el tema?
+  options:
+    - Solo por línea de comandos
+    - Desde la interfaz gráfica de administración, con código que haga una petición al AMS o mediante la interfaz en proceso
+    - Solo enviando un correo al DF
+    - Reiniciando la máquina
+  correct:
+    - 1
+  tema: T4
+  explicacion: 'El tema cita tres alternativas: la interfaz gráfica (RMA), código que solicita la creación al AMS y la interfaz en proceso (jade.wrapper).'
+- id: t4-66
+  asignatura: smpc
+  type: single
+  question: En el HelloWorldAgent, ¿qué ocurre cuando receive() devuelve null?
+  options:
+    - El agente termina
+    - Se llama a block() y el comportamiento queda a la espera de un nuevo mensaje
+    - Se lanza una excepción
+    - Se envía un mensaje vacío
+  correct:
+    - 1
+  tema: T4
+  explicacion: 'receive() no bloquea: si no hay mensajes devuelve null y el código llama a block(), que deja el comportamiento en espera hasta que llegue un mensaje. En el Introspector se ve pasar a la cola de bloqueados.'
+- id: t7-01
+  asignatura: smpc
+  type: single
+  question: ¿Qué describe mejor la segmentación de una imagen?
+  options:
+    - Reducir el tamaño del archivo.
+    - Separar regiones u objetos de interés a partir de los datos de imagen.
+    - Convertir una imagen a formato JPEG.
+    - Medir la velocidad de una cámara.
+  correct:
+    - 1
+  tema: T7
+  explicacion: La segmentación suele ayudar a localizar objetos o regiones de nivel más alto a partir de los datos en bruto.
+- id: t7-02
+  asignatura: smpc
+  type: single
+  question: ¿Para qué sirve la extracción de características?
+  options:
+    - Para obtener información de nivel más alto, como forma o color.
+    - Para conectar la cámara al ordenador.
+    - Para indicar la proporción entre ancho y alto.
+    - Para guardar la imagen sin datos.
+  correct:
+    - 0
+  tema: T7
+  explicacion: Las características resumen información útil de la imagen. Pueden describir, por ejemplo, color, forma o textura.
+- id: t7-03
+  asignatura: smpc
+  type: single
+  question: ¿Qué significa analizar una imagen?
+  options:
+    - Cambiar siempre su formato.
+    - Examinar los datos de imagen para resolver un problema concreto.
+    - Aumentar necesariamente su resolución.
+    - Mostrarla en una pantalla.
+  correct:
+    - 1
+  tema: T7
+  explicacion: El análisis de imágenes investiga los datos para extraer la información que requiere una aplicación.
+- id: t7-04
+  asignatura: smpc
+  type: single
+  question: ¿Qué puede aportar una transformación de imagen?
+  options:
+    - Encontrar otra representación, por ejemplo para estudiar frecuencias espaciales.
+    - Garantizar que la escena se reconoce correctamente.
+    - Aumentar el número real de muestras capturadas.
+    - Sustituir al sensor.
+  correct:
+    - 0
+  tema: T7
+  explicacion: Las transformaciones permiten expresar los datos de otra forma; algunas facilitan el estudio de frecuencias espaciales.
+- id: t7-05
+  asignatura: smpc
+  type: single
+  question: ¿Qué se entiende por compresión de imagen?
+  options:
+    - Separar objetos del fondo.
+    - Reducir la cantidad de datos necesaria para representar la imagen.
+    - Convertir píxeles en objetos.
+    - Recuperar siempre la escena original.
+  correct:
+    - 1
+  tema: T7
+  explicacion: La compresión busca reducir datos, aprovechando redundancia y, según el método, eliminando información. Puede ser con o sin pérdida.
+- id: t7-06
+  asignatura: smpc
+  type: single
+  question: ¿Qué distingue principalmente a la restauración de la mejora?
+  options:
+    - La restauración intenta modelar y revertir una degradación conocida o estimada.
+    - La mejora siempre reduce el tamaño del archivo.
+    - La restauración solo se aplica a imágenes en color.
+    - No existe diferencia entre ambas.
+  correct:
+    - 0
+  tema: T7
+  explicacion: La restauración modela la degradación y trata de invertirla; la mejora busca que la imagen sea visualmente más útil o clara.
+- id: t7-07
+  asignatura: smpc
+  type: single
+  question: ¿Para qué se utiliza la clasificación de patrones?
+  options:
+    - Para conectar sensores en red.
+    - Para identificar o asignar categorías a objetos usando información de la imagen.
+    - Para muestrear una señal analógica.
+    - Para cambiar la relación de aspecto.
+  correct:
+    - 1
+  tema: T7
+  explicacion: La clasificación toma información de nivel alto —por ejemplo características— y determina qué objeto o categoría aparece.
+- id: t7-08
+  asignatura: smpc
+  type: single
+  question: ¿Qué es un píxel?
+  options:
+    - Un elemento de imagen asociado a una posición y sus valores.
+    - Un estándar de vídeo analógico.
+    - Una técnica para comprimir imágenes.
+    - Una conexión de cámara.
+  correct:
+    - 0
+  tema: T7
+  explicacion: En una imagen digital, cada píxel corresponde a una posición de la matriz. Puede contener brillo o varios valores de color.
+- id: t7-09
+  asignatura: smpc
+  type: single
+  question: 'En el contexto del vídeo, una señal analógica es:'
+  options:
+    - Continua.
+    - Una matriz de píxeles.
+    - Un conjunto de objetos clasificados.
+    - Siempre una señal comprimida.
+  correct:
+    - 0
+  tema: T7
+  explicacion: Una señal analógica varía de forma continua; para procesarla digitalmente se muestrea y se representa mediante valores numéricos.
+- id: t7-10
+  asignatura: smpc
+  type: single
+  question: ¿Qué estructura representa habitualmente una imagen digital?
+  options:
+    - Una cola de mensajes.
+    - Un árbol binario.
+    - Una matriz de píxeles.
+    - Una lista de direcciones de red.
+  correct:
+    - 2
+  tema: T7
+  explicacion: 'La imagen se organiza como una matriz bidimensional: filas y columnas. Cada posición contiene el valor correspondiente al píxel.'
+- id: t8-01
+  asignatura: smpc
+  type: single
+  question: 'El preprocesamiento se utiliza para:'
+  options:
+    - Eliminar el ruido de una imagen.
+    - Restaurar una imagen.
+    - Segmentar una imagen.
+    - Comprimir una imagen.
+  correct:
+    - 0
+  tema: T8
+  explicacion: El preprocesamiento elimina el ruido y la información irrelevante, que es visualmente innecesaria, antes de las etapas siguientes.
+- id: t8-02
+  asignatura: smpc
+  type: single
+  question: ¿A qué se denomina ruido en el procesamiento de imágenes?
+  options:
+    - Los píxeles sin color.
+    - La información no deseada.
+    - Las pérdidas por compresión.
+    - Las imágenes desenfocadas.
+  correct:
+    - 1
+  tema: T8
+  explicacion: El ruido es la información no deseada que puede resultar del proceso de adquisición de imágenes.
+- id: t8-03
+  asignatura: smpc
+  type: single
+  question: 'Filtrar una imagen es:'
+  options:
+    - Eliminar colores.
+    - Copiar los objetos.
+    - Transformarla.
+    - Eliminar las distorsiones.
+  correct:
+    - 2
+  tema: T8
+  explicacion: 'Un filtro aplica una función de transferencia a la señal de entrada para obtener una de salida: transforma la imagen.'
+- id: t8-04
+  asignatura: smpc
+  type: single
+  question: 'La conjunción de imágenes se usa para:'
+  options:
+    - Borrar píxeles de una imagen.
+    - Añadir píxeles a una imagen.
+    - Obtener el negativo de una imagen.
+    - Eliminar colores de una imagen.
+  correct:
+    - 0
+  tema: T8
+  explicacion: 'La conjunción (AND) conserva solo lo presente en ambas imágenes: sirve como máscara para borrar píxeles fuera de la zona común.'
+- id: t8-05
+  asignatura: smpc
+  type: single
+  question: 'La multiplicación de dos imágenes se usa para:'
+  options:
+    - Borrar píxeles de una imagen.
+    - Añadir píxeles a una imagen.
+    - Añadir textura a una imagen.
+    - Eliminar la textura de una imagen.
+  correct:
+    - 2
+  tema: T8
+  explicacion: 'Multiplicar píxel a píxel modula el brillo de una imagen con otra: se usa para añadir textura o enmascarar zonas.'
+- id: t8-06
+  asignatura: smpc
+  type: single
+  question: 'La disyunción de dos imágenes se usa para:'
+  options:
+    - Borrar píxeles de una imagen.
+    - Añadir píxeles a una imagen.
+    - Obtener el negativo de una imagen.
+    - Eliminar colores de una imagen.
+  correct:
+    - 1
+  tema: T8
+  explicacion: 'La disyunción (OR) une los píxeles de ambas imágenes: añade píxeles donde cualquiera de las dos los tenía.'
+- id: t8-07
+  asignatura: smpc
+  type: single
+  question: 'La negación de una imagen se usa para:'
+  options:
+    - Borrar píxeles de una imagen.
+    - Añadir píxeles a una imagen.
+    - Obtener el negativo de una imagen.
+    - Eliminar colores de una imagen.
+  correct:
+    - 2
+  tema: T8
+  explicacion: 'La negación invierte el valor de cada píxel (255 − v): produce el negativo de la imagen.'
+- id: t8-08
+  asignatura: smpc
+  type: single
+  question: 'La ecualización del histograma persigue:'
+  options:
+    - Trasladar la imagen.
+    - Una distribución más uniforme de los niveles de intensidad.
+    - Realzar los bordes.
+    - Aumentar el contraste.
+  correct:
+    - 1
+  tema: T8
+  explicacion: La ecualización redistribuye los niveles de intensidad para lograr una distribución más uniforme en todo el rango.
+- id: t8-09
+  asignatura: smpc
+  type: single
+  question: 'Un filtro de suavizado espacial consiste en:'
+  options:
+    - Sumar los píxeles adyacentes.
+    - Dividir los píxeles adyacentes.
+    - Multiplicar los píxeles adyacentes.
+    - Promediar los píxeles adyacentes.
+  correct:
+    - 3
+  tema: T8
+  explicacion: 'El suavizado sustituye cada píxel por el promedio de sus vecinos (por ejemplo, la máscara de 1/9): borra diferencias bruscas y ruido.'
+- id: t8-10
+  asignatura: smpc
+  type: single
+  question: 'Un filtro espacial que resalte los bordes deberá:'
+  options:
+    - Promediar los píxeles adyacentes.
+    - Calcular la derivada direccional.
+    - Aplicar la disyunción de imágenes.
+    - Añadir textura a la imagen.
+  correct:
+    - 1
+  tema: T8
+  explicacion: 'Los bordes son cambios bruscos de intensidad: se resaltan calculando derivadas direccionales, lo contrario de promediar.'
+- id: t9-01
+  asignatura: smpc
+  type: single
+  question: ¿Cómo se puede pensar la representación de una imagen en el dominio de las frecuencias?
+  options:
+    - Como la frecuencia con que se repite cada color.
+    - Como la frecuencia con que se repite cada patrón.
+    - Como las señales que atraviesan la imagen.
+    - Como la suma de los elementos del histograma.
+  correct:
+    - 1
+  tema: T9
+  explicacion: 'El dominio de la frecuencia describe la periodicidad de los patrones de la imagen: qué estructuras se repiten y con qué intensidad, no los colores en sí.'
+- id: t9-02
+  asignatura: smpc
+  type: single
+  question: 'Las series de Fourier son series de tipo:'
+  options:
+    - Trigonométrico.
+    - Lineal.
+    - No lineal.
+    - Polinómico.
+  correct:
+    - 0
+  tema: T9
+  explicacion: Son sumas ponderadas de senos y cosenos —las funciones de base sinusoidales—, es decir, series trigonométricas.
+- id: t9-03
+  asignatura: smpc
+  type: single
+  question: 'El filtro de paso bajo se utiliza para:'
+  options:
+    - Para dejar los colores de gama baja.
+    - Para eliminar los píxeles de alta frecuencia.
+    - Para comprimir imágenes.
+    - Eliminar el ruido de alta frecuencia.
+  correct:
+    - 3
+  tema: T9
+  explicacion: El paso bajo conserva las frecuencias cercanas a las esquinas y atenúa las altas, que es donde vive el ruido fino. De regalo también suaviza bordes y texturas.
+- id: t9-04
+  asignatura: smpc
+  type: single
+  question: ¿Cuál es la complejidad de la aplicación directa de la transformada discreta de Fourier a una matriz n·n?
+  options:
+    - O(n²).
+    - O(n³).
+    - O(n⁴).
+    - O(n² log n).
+  correct:
+    - 2
+  tema: T9
+  explicacion: Aplicando la definición directamente el coste crece como n⁴ sobre una imagen de n×n. Por eso la FFT, con O(n² log n), es la que se usa en la práctica.
+- id: t9-05
+  asignatura: smpc
+  type: single
+  question: 'El filtro de paso alto se utiliza para:'
+  options:
+    - Para dejar los colores de gama alta.
+    - Para eliminar los píxeles de baja frecuencia.
+    - Para comprimir imágenes.
+    - Eliminar el ruido de alta frecuencia.
+  correct:
+    - 1
+  tema: T9
+  explicacion: 'El paso alto atenúa las componentes de baja frecuencia —el fondo suave— y conserva las altas: bordes y cambios bruscos. Es el espejo del paso bajo.'
+- id: t9-06
+  asignatura: smpc
+  type: single
+  question: ¿Y con qué complejidad calcula esa misma transformada el algoritmo FFT (Fast Fourier Transform)?
+  options:
+    - O(n²).
+    - O(n³).
+    - O(n⁴).
+    - O(n² log n).
+  correct:
+    - 3
+  tema: T9
+  explicacion: 'La FFT explota las simetrías de la transformada y divide el cálculo recursivamente: de O(n⁴) a O(n² log n). Mismo resultado, mucho menos trabajo.'
+- id: t9-07
+  asignatura: smpc
+  type: single
+  question: 'Un filtro de paso alto ideal:'
+  options:
+    - Resalta los bordes.
+    - Suaviza los bordes.
+    - Aumenta la resolución.
+    - Aplana el histograma.
+  correct:
+    - 0
+  tema: T9
+  explicacion: 'Los bordes son cambios bruscos de intensidad, es decir, alta frecuencia: un paso alto los conserva y dibuja los contornos.'
+- id: t9-08
+  asignatura: smpc
+  type: single
+  question: 'El teorema que relaciona las transformaciones espaciales y las de frecuencia es:'
+  options:
+    - El teorema de las frecuencias.
+    - El teorema de la convolución.
+    - El teorema de Pitágoras.
+    - El teorema del seno y el coseno.
+  correct:
+    - 1
+  tema: T9
+  explicacion: 'El teorema de la convolución: convolucionar en el dominio espacial equivale a multiplicar en el dominio de la frecuencia, y viceversa.'
+- id: t9-09
+  asignatura: smpc
+  type: single
+  question: ¿Cuál es la transformación de histograma que actúa como el filtro de paso alto ideal?
+  options:
+    - Una función con pendiente <1.
+    - Una función con pendiente >1.
+    - La conjunción de imágenes.
+    - La disyunción de imágenes.
+  correct:
+    - 1
+  tema: T9
+  explicacion: 'Una pendiente mayor que 1 expande las diferencias de intensidad: exagera los cambios, igual que resaltar las altas frecuencias.'
+- id: t9-10
+  asignatura: smpc
+  type: single
+  question: ¿Cuál es la transformación de histograma que actúa como el filtro de paso bajo ideal?
+  options:
+    - Una función con pendiente <1.
+    - Una función con pendiente >1.
+    - La conjunción de imágenes.
+    - La disyunción de imágenes.
+  correct:
+    - 0
+  tema: T9
+  explicacion: 'Una pendiente menor que 1 comprime las diferencias de intensidad: suaviza los cambios, igual que eliminar las altas frecuencias.'
+- id: t10-01
+  asignatura: smpc
+  type: single
+  question: 'La textura de una región de una imagen tiene que ver con:'
+  options:
+    - El tamaño de la región.
+    - Los patrones que se repiten en la región.
+    - El color predominante en la región.
+    - El histograma de la región.
+  correct:
+    - 1
+  tema: T10
+  explicacion: La textura se define por los patrones locales que se repiten sobre la superficie de la región. Dos regiones con el mismo tamaño, el mismo color medio e incluso el mismo histograma pueden tener texturas distintas (rayas frente a damero).
+- id: t10-02
+  asignatura: smpc
+  type: single
+  question: 'Qué transformación ayuda a encontrar un mínimo entre los lóbulos de un histograma:'
+  options:
+    - Filtro de paso alto.
+    - Filtro de paso medio.
+    - Filtro de paso bajo.
+    - Ecualización.
+  correct:
+    - 2
+  tema: T10
+  explicacion: 'Un filtro de paso bajo (suavizado) reduce el ruido: los lóbulos del histograma se estrechan y el valle entre ellos queda limpio, de modo que el mínimo —el umbral— es fácil de localizar. Compruébalo en el laboratorio activando «Ruido» y después «Filtro paso bajo».'
+- id: t10-03
+  asignatura: smpc
+  type: single
+  question: 'Un texel es:'
+  options:
+    - Un píxel sin color.
+    - Un elemento básico de la textura.
+    - Un píxel.
+    - Una submatriz de píxeles.
+  correct:
+    - 1
+  tema: T10
+  explicacion: 'Texel viene de texture element: es el patrón elemental que, repetido según una regla, forma la textura. Un ladrillo en un muro o una baldosa en un suelo.'
+- id: t10-04
+  asignatura: smpc
+  type: single
+  question: 'La umbralización convierte una imagen en:'
+  options:
+    - Su negativo.
+    - Ecualizada.
+    - Segmentada.
+    - Binaria.
+  correct:
+    - 3
+  tema: T10
+  explicacion: 'En su forma más simple, la salida de la umbralización es una imagen binaria: blanco para los píxeles que superan el umbral y negro para el resto (o viceversa). Esa imagen binaria representa la segmentación, pero lo que se obtiene, literalmente, es una imagen binaria.'
+- id: t10-05
+  asignatura: smpc
+  type: single
+  question: 'Para determinar la textura de forma ascendente, se hace usando:'
+  options:
+    - El histograma.
+    - La división por capas.
+    - La media y la varianza.
+    - La integral de área.
+  correct:
+    - 2
+  tema: T10
+  explicacion: 'El enfoque ascendente parte de los píxeles y sube: mide estadísticos locales —la media y la varianza del nivel de gris en una ventana— y con ellos caracteriza la textura. El enfoque descendente hace lo contrario: parte del texel y de su regla de repetición.'
+- id: t10-06
+  asignatura: smpc
+  type: single
+  question: 'La umbralización de banda se usa para:'
+  options:
+    - Determinar los grupos o bandas de objetos.
+    - Separar los objetos del fondo.
+    - Segmentar la imagen en bandas.
+    - Quitar los objetos que están unidos.
+  correct:
+    - 1
+  tema: T10
+  explicacion: La umbralización de banda marca como objeto los píxeles cuyo gris cae dentro de un intervalo [U₁, U₂] y como fondo todo lo demás. Sirve para separar los objetos del fondo cuando los objetos ocupan una franja de grises y el fondo queda por debajo y por encima de ella. «Banda» se refiere a la franja de grises, no a franjas de la imagen.
+- id: t10-07
+  asignatura: smpc
+  type: single
+  question: 'La umbralización fija funciona cuando la imagen presenta:'
+  options:
+    - Suficiente contraste entre los objetos.
+    - Mucho brillo.
+    - Poco brillo.
+    - Histograma plano.
+  correct:
+    - 0
+  tema: T10
+  explicacion: 'Un único umbral para toda la imagen solo separa bien si hay contraste suficiente entre objetos y fondo: el histograma muestra lóbulos distintos con un valle entre ellos. El brillo absoluto da igual, y un histograma plano es justo el caso en que no hay valle.'
+- id: t10-08
+  asignatura: smpc
+  type: single
+  question: 'La multiumbralización trabaja con:'
+  options:
+    - Varias imágenes a la vez.
+    - Varios fotogramas parecidos.
+    - Diferentes niveles de gris.
+    - Varios pasos sobre la misma imagen.
+  correct:
+    - 2
+  tema: T10
+  explicacion: La multiumbralización usa varios umbrales sobre una sola imagen y produce una salida con varios niveles de gris, uno por cada clase (por ejemplo fondo, citoplasma y núcleo). No es binaria.
+- id: t10-09
+  asignatura: smpc
+  type: single
+  question: 'La semiumbralización trata de:'
+  options:
+    - Segmentar la mitad de la imagen.
+    - Usar semitonos de gris.
+    - Realizar el proceso en la mitad de tiempo o menos.
+    - Eliminar el fondo.
+  correct:
+    - 3
+  tema: T10
+  explicacion: 'La semiumbralización pone a cero el fondo y deja los píxeles del objeto con su nivel de gris original. Es «media» umbralización porque solo binariza una de las dos clases: elimina el fondo sin perder la información del objeto.'
+- id: t10-10
+  asignatura: smpc
+  type: single
+  question: 'La umbralización adaptativa se caracteriza porque es:'
+  options:
+    - Variable.
+    - Doble.
+    - A bandas.
+    - Vertical y horizontal.
+  correct:
+    - 0
+  tema: T10
+  explicacion: 'En la umbralización adaptativa el umbral no es un número único: varía de un punto a otro de la imagen según las características locales (por ejemplo, la media de la vecindad). Por eso también se llama umbralización variable.'
+- id: t11-01
+  asignatura: smpc
+  type: single
+  question: 'Un clasificador es:'
+  options:
+    - Un método para ordenar los objetos de una imagen.
+    - Un método para saber la clase a la que pertenece un objeto.
+    - Un valor que sirve para clasificar un objeto.
+    - Un algoritmo de transformación de imágenes digitales.
+  correct:
+    - 1
+  tema: T11
+  explicacion: 'El clasificador recibe el patrón (el vector de características) de un objeto y devuelve su clase: arandela, tuerca o tornillo. No ordena objetos ni transforma la imagen, y no es un valor sino un método (una regla o algoritmo).'
+- id: t11-02
+  asignatura: smpc
+  type: single
+  question: 'Un patrón es:'
+  options:
+    - Una instancia de un vector de características.
+    - Una sub imagen que se repite en una imagen.
+    - Un objeto que aparece dentro de la imagen.
+    - Una instancia de una parte de una imagen.
+  correct:
+    - 0
+  tema: T11
+  explicacion: 'En reconocimiento de formas, el patrón es el conjunto concreto de valores medidos para un objeto: x = (420; 0,82; 1,1; 1). Es un punto del espacio de características. La opción B describe más bien una textura (Tema 10) o una plantilla.'
+- id: t11-03
+  asignatura: smpc
+  type: single
+  question: 'Se utilizan funciones discriminantes para:'
+  options:
+    - Conocer la semejanza de los patrones.
+    - Determinar la clase a la que pertenecen los objetos.
+    - Eliminar el ruido de las imágenes.
+    - Separar los bordes de cada objeto.
+  correct:
+    - 1
+  tema: T11
+  explicacion: Hay una función discriminante dₖ(x) por clase y el objeto se asigna a la clase cuya función da el valor mayor. En el clasificador euclídeo, dₖ(x) = x·zₖ − ½‖zₖ‖². Medir la semejanza (A) es lo que hacen las distancias, que se usan para construirlas.
+- id: t11-04
+  asignatura: smpc
+  type: single
+  question: 'Un conjunto de entrenamiento lo forman:'
+  options:
+    - Imágenes del conjunto de test.
+    - Imágenes con patrones similares.
+    - Imágenes en blanco y negro.
+    - Imágenes ya tratadas anteriormente.
+  correct:
+    - 1
+  tema: T11
+  explicacion: 'Se entrena con imágenes que contienen patrones similares a los que el sistema tendrá que reconocer, con su clase conocida. Nunca con imágenes del test (A): el test debe ser independiente para medir de forma honesta.'
+- id: t11-05
+  asignatura: smpc
+  type: single
+  question: 'Un conjunto de test se forma con:'
+  options:
+    - Imágenes del conjunto de entrenamiento.
+    - Imágenes con patrones similares.
+    - Imágenes que no están en el conjunto de entrenamiento.
+    - Imágenes ya tratadas anteriormente.
+  correct:
+    - 2
+  tema: T11
+  explicacion: 'Para estimar el acierto real hay que probar con imágenes que el clasificador no ha visto al aprender. Evaluar con el entrenamiento (A) da un resultado optimista: es corregir el examen con los ejercicios resueltos.'
+- id: t11-06
+  asignatura: smpc
+  type: single
+  question: 'Cuando es posible se forma un conjunto de validación con:'
+  options:
+    - Imágenes del conjunto de test.
+    - Imágenes del conjunto de entrenamiento.
+    - Imágenes de ninguno de los otros dos conjuntos.
+    - Imágenes que se han tratado ya varias veces.
+  correct:
+    - 2
+  tema: T11
+  explicacion: 'La validación sirve para tomar decisiones de diseño (qué características, qué k) sin gastar el test. Para eso debe ser independiente de los dos: ni del entrenamiento, con el que se aprende, ni del test, que se reserva para la medida final.'
+- id: t11-07
+  asignatura: smpc
+  type: single
+  question: 'La covarianza mide:'
+  options:
+    - La varianza de una variable matricial.
+    - La distribución normal de una muestra.
+    - El sumatorio de los rasgos de una imagen.
+    - La independencia lineal de dos variables.
+  correct:
+    - 3
+  tema: T11
+  explicacion: cov(x, y) = (1/N) Σ (xᵢ − μₓ)(yᵢ − μᵧ) indica si dos características varían a la vez. Si es cercana a 0, son linealmente independientes (incorreladas); si es grande, como el área y el perímetro de las tuercas (ρ = 0,98), aportan casi la misma información.
+- id: t11-08
+  asignatura: smpc
+  type: single
+  question: 'La fiabilidad de una característica discriminante se mide por medio de:'
+  options:
+    - La dispersión.
+    - La velocidad.
+    - La economía.
+    - La independencia.
+  correct:
+    - 0
+  tema: T11
+  explicacion: Una característica es fiable si da valores parecidos para todos los objetos de la misma clase, es decir, si tiene poca dispersión (varianza) dentro de la clase. La velocidad y la economía tienen que ver con el coste; la independencia, con la redundancia entre características.
+- id: t11-09
+  asignatura: smpc
+  type: single
+  question: 'El cociente de Fisher se usa para medir:'
+  options:
+    - La distancia del centroide.
+    - La covarianza.
+    - La independencia.
+    - La capacidad discriminante.
+  correct:
+    - 3
+  tema: T11
+  explicacion: 'F = (μ₁ − μ₂)² / (σ₁² + σ₂²) es grande cuando las medias de las clases están lejos y cada clase es compacta: mide cuánto discrimina una característica. En el ejemplo, la elongación (F = 336,4) frente al área (F = 0).'
+- id: t11-10
+  asignatura: smpc
+  type: single
+  question: 'Un clasificador euclídeo utiliza:'
+  options:
+    - La ratio de Fisher.
+    - Hiperplanos.
+    - El histograma.
+    - La integral circular.
+  correct:
+    - 1
+  tema: T11
+  explicacion: 'Asigna cada patrón al centroide más cercano. Sus funciones discriminantes son lineales, así que las fronteras entre clases son hiperplanos: rectas con dos características (x₂ = x₁ + 0,2 en el ejemplo), planos con tres. El cociente de Fisher (A) sirve para elegir las características, no para clasificar.'
+- id: t12-01
+  asignatura: smpc
+  type: single
+  question: 'La lingüística computacional es un área que se solapa principalmente con:'
+  options:
+    - La programación orientada a objetos.
+    - La visión artificial.
+    - La inteligencia artificial.
+    - La computación cuántica.
+  correct:
+    - 2
+  tema: T12
+  explicacion: 'El apartado 12.3 del PDF lo indica expresamente: la lingüística computacional pertenece a las ciencias cognitivas y se solapa con la inteligencia artificial.'
+- id: t12-02
+  asignatura: smpc
+  type: single
+  question: 'La primera etapa de un sistema completo para el reconocimiento automático del habla debe ser:'
+  options:
+    - Procesamiento de la señal.
+    - Clasificación de fonemas.
+    - Modelado de Lenguaje.
+    - Análisis computacional.
+  correct:
+    - 0
+  tema: T12
+  explicacion: 'Primero hay que convertir la onda recogida por el micrófono en vectores de características y limpiar el ruido: eso es el procesamiento de la señal.'
+- id: t12-03
+  asignatura: smpc
+  type: single
+  question: 'La segunda etapa de un sistema completo para el reconocimiento automático del habla debe ser:'
+  options:
+    - Modelado de Lenguaje.
+    - Análisis computacional.
+    - Procesamiento de la señal.
+    - Clasificación de fonemas.
+  correct:
+    - 3
+  tema: T12
+  explicacion: Con los vectores extraídos de cada ventana, la segunda etapa asigna probabilidades a los fonemas (mediante redes neuronales y modelos ocultos de Markov).
+- id: t12-04
+  asignatura: smpc
+  type: single
+  question: 'La tercera etapa de un sistema completo para el reconocimiento automático del habla debe ser:'
+  options:
+    - Análisis computacional.
+    - Clasificación de fonemas.
+    - Procesamiento de la señal.
+    - Modelado de Lenguaje.
+  correct:
+    - 3
+  tema: T12
+  explicacion: La tercera etapa combina el léxico, la estadística de palabras (como los bigramas) y la prosodia para elegir la secuencia de palabras más probable en el idioma.
+- id: t12-05
+  asignatura: smpc
+  type: single
+  question: '¿En qué etapa debe aplicarse el uso de la prosódica?:'
+  options:
+    - Modelado de Lenguaje.
+    - Clasificación de fonemas.
+    - Análisis computacional.
+    - Procesamiento de la señal.
+  correct:
+    - 0
+  tema: T12
+  explicacion: La prosodia (entonación, acento y pausas) ayuda a desambiguar frases y puntuarlas («¿Vienes?» frente a «Vienes.») en la etapa de modelado de lenguaje.
+- id: t12-06
+  asignatura: smpc
+  type: single
+  question: 'Los métodos de análisis espectral se utilizan para:'
+  options:
+    - Clasificar los fonemas.
+    - Clasificar los locutores.
+    - Modelar la señal acústica.
+    - Clasificar los elementos gramaticales.
+  correct:
+    - 2
+  tema: T12
+  explicacion: El análisis espectral (transformada de Fourier y banco de filtros) pasa la señal del tiempo a la frecuencia para modelar la señal acústica y obtener sus formantes.
+- id: t12-07
+  asignatura: smpc
+  type: single
+  question: 'Las redes neuronales tienen aplicaciones en la etapa de:'
+  options:
+    - Procesamiento de la señal.
+    - Clasificación de fonemas.
+    - Modelado de Lenguaje.
+    - Análisis computacional.
+  correct:
+    - 1
+  tema: T12
+  explicacion: En la arquitectura clásica de tres etapas, las redes neuronales se aplican sobre todo a clasificar los vectores de cada ventana en fonemas.
+- id: t12-08
+  asignatura: smpc
+  type: single
+  question: 'El filtrado óptimo probabilístico es una herramienta útil para:'
+  options:
+    - Eliminar el ruido.
+    - Clasificar las partes del discurso.
+    - Distinguir entre locutores.
+    - Distinguir entre fonemas.
+  correct:
+    - 0
+  tema: T12
+  explicacion: El filtrado óptimo probabilístico (como el filtro de Wiener) estima la voz frente al ruido de fondo en la primera etapa para limpiar la señal.
+- id: t12-09
+  asignatura: smpc
+  type: single
+  question: 'Los modelos ocultos de Markov se utilizan en la etapa de:'
+  options:
+    - Procesamiento de la señal.
+    - Clasificación de fonemas.
+    - Modelado de Lenguaje.
+    - Análisis computacional.
+  correct:
+    - 1
+  tema: T12
+  explicacion: Los modelos ocultos de Markov (HMM) modelan la duración variable de cada fonema a lo largo de las ventanas sucesivas para encontrar la secuencia más probable.
+- id: t12-10
+  asignatura: smpc
+  type: single
+  question: 'Una bigramática es un algoritmo para:'
+  options:
+    - Eliminar las diferencias entre locutores.
+    - Clasificar los sonidos.
+    - Analizar el lenguaje.
+    - Clasificar las onditas.
+  correct:
+    - 2
+  tema: T12
+  explicacion: Un modelo de bigramas (o bigramática) calcula la probabilidad de una palabra dada la anterior para analizar el lenguaje y elegir entre frases que suenan igual.
+- id: a3-01
+  asignatura: smpc
+  type: single
+  question: ¿Qué hace cv2.imread si la ruta de la imagen es incorrecta?
+  options:
+    - Lanza una excepción FileNotFoundError.
+    - Devuelve una imagen negra.
+    - Devuelve None sin avisar.
+    - Pide la ruta por teclado.
+  correct:
+    - 2
+  explicacion: 'imread no lanza error: devuelve None. Por eso hay que comprobar siempre if img is None; si no, el fallo aparece más tarde con un mensaje confuso sobre ''NoneType''.'
+- id: a3-02
+  asignatura: smpc
+  type: single
+  question: 'Una foto en color de 900 píxeles de ancho y 600 de alto, cargada con OpenCV, tiene img.shape igual a:'
+  options:
+    - (900, 600, 3)
+    - (600, 900, 3)
+    - (3, 600, 900)
+    - (900, 600)
+  correct:
+    - 1
+  explicacion: El array se organiza como (filas, columnas, canales) = (alto, ancho, canales).
+- id: a3-03
+  asignatura: smpc
+  type: single
+  question: 'cv2.resize(img, (640, 480)) produce una imagen de:'
+  options:
+    - 640 de alto y 480 de ancho.
+    - 640 de ancho y 480 de alto.
+    - 640 × 480 conservando siempre la proporción.
+    - Un 64 % del tamaño original.
+  correct:
+    - 1
+  explicacion: 'dsize se indica como (ancho, alto). Además, si la proporción no coincide, la imagen se deforma: resize no conserva la proporción por sí solo.'
+- id: a3-04
+  asignatura: smpc
+  type: single
+  question: ¿Qué interpolación es la más adecuada para reducir una imagen?
+  options:
+    - INTER_NEAREST
+    - INTER_AREA
+    - INTER_LANCZOS4
+    - Da igual, todas son equivalentes.
+  correct:
+    - 1
+  explicacion: INTER_AREA promedia los píxeles que se combinan y evita el aliasing; en nuestras pruebas fue tan rápida como NEAREST y sin sus patrones falsos.
+- id: a3-05
+  asignatura: smpc
+  type: single
+  question: 'En cv2.getRotationMatrix2D(centro, 30, 1.0), un ángulo positivo rota la imagen:'
+  options:
+    - En sentido horario.
+    - En sentido antihorario.
+    - Depende del tamaño de la imagen.
+    - 30 radianes.
+  correct:
+    - 1
+  explicacion: En OpenCV, el ángulo está en grados y un valor positivo gira en sentido antihorario (con el origen en la esquina superior izquierda).
+- id: a3-06
+  asignatura: smpc
+  type: single
+  question: 'Al rotar con warpAffine(img, M, (w, h)) se pierden las esquinas porque:'
+  options:
+    - warpAffine solo funciona con imágenes cuadradas.
+    - El lienzo de salida tiene el mismo tamaño que la original y la imagen girada no cabe.
+    - La interpolación borra las esquinas.
+    - OpenCV recorta siempre un 10 %.
+  correct:
+    - 1
+  explicacion: Hay que ampliar el lienzo a w·|cos θ| + h·|sin θ| por w·|sin θ| + h·|cos θ| y corregir la traslación de M, como en rotar_sin_recorte().
+- id: a3-07
+  asignatura: smpc
+  type: single
+  question: ¿Cuántos pares de puntos necesita cv2.getPerspectiveTransform?
+  options:
+    - '2'
+    - '3'
+    - '4'
+    - '8'
+  correct:
+    - 2
+  explicacion: 'La homografía tiene 8 incógnitas y cada par de puntos aporta 2 ecuaciones: 4 pares. La transformación afín (getAffineTransform) necesita 3.'
+- id: a3-08
+  asignatura: smpc
+  type: single
+  question: Si img es uint8 y un píxel vale 250, ¿cuánto vale tras img + 10 en NumPy?
+  options:
+    - '260'
+    - '255'
+    - '4'
+    - Da un error.
+  correct:
+    - 2
+  explicacion: 'uint8 solo admite 0…255 y ''da la vuelta'': 260 − 256 = 4. Hay que usar float + np.clip, o cv2.add, que satura en 255.'
+- id: a3-09
+  asignatura: smpc
+  type: single
+  question: 'Para eliminar ruido de sal y pimienta, el filtro más eficaz es:'
+  options:
+    - cv2.blur
+    - cv2.GaussianBlur
+    - cv2.medianBlur
+    - cv2.bilateralFilter
+  correct:
+    - 2
+  explicacion: 'La mediana descarta los valores extremos aislados. En nuestras pruebas: 28,1 dB con medianBlur frente a 17,7 dB con bilateral, que no hizo nada.'
+- id: a3-10
+  asignatura: smpc
+  type: single
+  question: Canny detecta demasiados bordes falsos en una imagen con ruido. ¿Qué es lo primero que harías?
+  options:
+    - Bajar los dos umbrales.
+    - Aplicar un suavizado gaussiano antes y/o subir los umbrales.
+    - Pasar la imagen a RGB.
+    - Rotar la imagen 90°.
+  correct:
+    - 1
+  explicacion: El ruido produce gradientes falsos. Suavizar antes y subir los umbrales elimina los falsos bordes (Figura 14).
+- id: sim-01
+  asignatura: smpc
+  type: single
+  question: Un agente de un almacén automatizado actúa solo con reglas del tipo «si percibe esta situación, ejecuta esta acción», sin modelo simbólico del entorno ni planificación. ¿Qué arquitectura describe este diseño y qué ventaja principal ofrece?
+  options:
+    - 'Reactiva: responde de inmediato a lo que percibe sin el coste de un razonamiento simbólico'
+    - 'Basada en lógica: demuestra teoremas sobre el mundo antes de actuar para garantizar decisiones óptimas'
+    - 'BDI: mantiene creencias, deseos e intenciones explícitas y delibera antes de elegir un plan'
+    - 'Deliberativa clásica: construye un plan completo con un modelo simbólico antes de empezar a actuar'
+  correct:
+    - 0
+  tema: T1
+  oficial: true
+  explicacion: Una arquitectura reactiva responde directamente estímulo → acción sin construir un modelo simbólico ni planificar. Sacrifica planificación a largo plazo a cambio de velocidad y bajo coste computacional.
+- id: sim-02
+  asignatura: smpc
+  type: single
+  question: En el protocolo request de FIPA, tras completar con éxito una solicitud, ¿qué diferencia hay entre inform-done e inform-result?
+  options:
+    - inform-done comunica que se completó; inform-result comunica que se completó y aporta resultados
+    - inform-done rechaza la solicitud; inform-result cancela la interacción
+    - inform-done acepta la solicitud; inform-result indica que no se entendió
+    - inform-done se usa antes de ejecutar la acción; inform-result solicita una propuesta
+  correct:
+    - 0
+  tema: T2
+  oficial: true
+  explicacion: En el protocolo FIPA Request, inform-done solo confirma que la acción solicitada se completó, mientras que inform-result confirma la finalización y además incluye el resultado obtenido.
+- id: sim-03
+  asignatura: smpc
+  type: single
+  question: 'Una plataforma JADE se reparte en tres servidores: el primero ejecuta el contenedor principal y los otros dos, contenedores secundarios. ¿Qué servicios de gestión de la plataforma se alojan en el contenedor principal?'
+  options:
+    - Un AMS y un DF distintos en cada contenedor, que se sincronizan entre sí para dar un directorio común
+    - El AMS y el DF, junto con el registro de contenedores y agentes de la plataforma
+    - Solo el RMA; el AMS y el DF se ejecutan en el primer contenedor secundario
+    - Ninguno, porque el AMS y el DF son servicios del sistema operativo y no agentes
+  correct:
+    - 1
+  tema: T3
+  oficial: true
+  explicacion: 'En una plataforma JADE solo existe un Main Container, y en él residen los dos agentes de gestión obligatorios de FIPA: AMS (ciclo de vida y directorio de agentes) y DF (páginas amarillas de servicios), además del registro global.'
+- id: sim-04
+  asignatura: smpc
+  type: single
+  question: Un administrador quiere que un nuevo contenedor, arrancado en otro ordenador, se una a una plataforma JADE que ya está en ejecución sin crear una plataforma distinta. ¿Qué debe indicar en la línea de comandos de jade.Boot?
+  options:
+    - La opción -gui, que conecta automáticamente el nuevo contenedor con la plataforma existente
+    - 'Nada especial: basta repetir el comando del primer servidor, pues JADE localiza el contenedor principal'
+    - La opción -agents con el nombre del AMS, para registrarse en la plataforma remota
+    - La opción -container junto con -host y la dirección del equipo del contenedor principal
+  correct:
+    - 3
+  tema: T4
+  oficial: true
+  explicacion: Para añadir un contenedor secundario a una plataforma existente en otra máquina se usa -container junto con -host <dirección_del_main_container>. Sin -container crearía una plataforma independiente.
+- id: sim-05
+  asignatura: smpc
+  type: single
+  question: Un agente de JADE debe validar un pedido, reservar el stock y emitir la factura, de modo que cada fase empiece cuando termine la anterior, dentro de un único comportamiento. ¿Qué comportamiento compuesto es el más adecuado?
+  options:
+    - ParallelBehaviour, que ejecuta las tres fases de forma concurrente y termina según su condición
+    - SequentialBehaviour, que ejecuta sus subcomportamientos uno tras otro en orden
+    - CyclicBehaviour, que repite las tres fases indefinidamente sin llegar a completarse
+    - WakerBehaviour, que ejecuta las tres fases a la vez tras un retardo programado
+  correct:
+    - 1
+  tema: T5
+  oficial: true
+  explicacion: SequentialBehaviour encadena subcomportamientos uno detrás de otro en orden estricto. ParallelBehaviour los lanza a la vez y CyclicBehaviour repite indefinidamente la misma acción.
+- id: sim-06
+  asignatura: smpc
+  type: single
+  question: En JADE, ¿qué devuelve el método receive() cuando la cola de mensajes del agente contiene mensajes?
+  options:
+    - El último mensaje recibido, sin retirarlo de la cola
+    - Todos los mensajes que coinciden con la performativa
+    - El número de mensajes pendientes
+    - El primer mensaje de la cola, y lo retira
+  correct:
+    - 3
+  tema: T6
+  oficial: true
+  explicacion: 'receive() es no bloqueante: extrae y devuelve el primer mensaje de la cola del agente (FIFO), o devuelve null si el buzón está vacío. Por eso se suele combinar con block().'
+- id: sim-07
+  asignatura: smpc
+  type: single
+  question: Una cámara monocroma de 640 × 480 píxeles codifica cada píxel con 8 bits (256 niveles de gris). Para dimensionar el almacenamiento, ¿qué tamaño aproximado ocupa cada imagen sin comprimir?
+  options:
+    - Unos 38 KB, porque cada píxel ocupa un bit
+    - Unos 900 KB, porque cada píxel necesita tres bytes, uno por canal de color
+    - Unos 300 KB, porque hay 307 200 píxeles de un byte cada uno
+    - Unos 2,4 MB, porque cada píxel ocupa ocho bytes
+  correct:
+    - 2
+  tema: T7
+  oficial: true
+  explicacion: 640 × 480 = 307 200 píxeles. A 8 bits (1 byte) por píxel son 307 200 bytes ≈ 300 KB (307 200 / 1024 = 300 KiB exactos).
+- id: sim-08
+  asignatura: smpc
+  type: single
+  question: En una fotografía en niveles de gris aparecen píxeles aislados muy claros y muy oscuros al azar (ruido «sal y pimienta»). Se quieren eliminar sin difuminar apreciablemente los bordes. ¿Qué filtro espacial es más adecuado?
+  options:
+    - Un filtro de mediana, que sustituye cada píxel por la mediana de su vecindad
+    - Un filtro de media con ventana grande, que conserva los bordes al promediar los vecinos
+    - Una umbralización global, que elimina el ruido sin afectar a los bordes
+    - Una dilatación con un elemento estructurante grande, que no altera el contorno
+  correct:
+    - 0
+  tema: T8
+  oficial: true
+  explicacion: El ruido «sal y pimienta» son valores extremos aislados (0 o 255). La mediana ignora esos extremos y preserva los bordes mucho mejor que un filtro de media, que emborrona toda la vecindad.
+- id: sim-09
+  asignatura: smpc
+  type: single
+  question: Un técnico pasa una fotografía al dominio de frecuencia, anula las componentes de alta frecuencia, conserva las de baja y aplica la transformada inversa. ¿Qué aspecto tiene la imagen resultante?
+  options:
+    - Con los bordes más marcados, porque se conservan las transiciones bruscas
+    - Binaria, porque solo quedan los niveles de gris extremos
+    - Idéntica a la original, porque la transformada inversa recupera lo eliminado
+    - Más suavizada, porque se pierden el ruido granular y los detalles finos
+  correct:
+    - 3
+  tema: T9
+  oficial: true
+  explicacion: Las altas frecuencias codifican cambios bruscos (bordes, detalles finos y ruido granular). Al eliminarlas (filtro paso bajo) y volver al dominio espacial, la imagen queda más suavizada.
+- id: sim-10
+  asignatura: smpc
+  type: single
+  question: ¿Qué dos propiedades básicas pueden utilizar los métodos de segmentación de imágenes para localizar objetos?
+  options:
+    - Resolución y formato de la cámara
+    - Homogeneidad interna o contraste con los objetos de la frontera
+    - Frecuencia de muestreo y tamaño del archivo
+    - Número de cuadros y relación de aspecto
+  correct:
+    - 1
+  tema: T10
+  oficial: true
+  explicacion: 'Toda técnica de segmentación se apoya en una de dos propiedades complementarias: similitud/homogeneidad interna de cada región o discontinuidad/contraste en la frontera entre objetos.'
+- id: sim-11
+  asignatura: smpc
+  type: single
+  question: ¿Para qué se utilizan medidas de distancia o similaridad en la clasificación de patrones?
+  options:
+    - Para seleccionar la resolución de captura
+    - Para transformar la textura en una ontología
+    - Para comparar objetos y sus vectores de características
+    - Para determinar el tiempo de adquisición de la imagen
+  correct:
+    - 2
+  tema: T11
+  oficial: true
+  explicacion: Una vez representado cada objeto como un vector numérico de características, los clasificadores usan medidas de distancia o similaridad (como la euclídea) para compararlo con patrones conocidos o prototipos de cada clase.
+- id: sim-12
+  asignatura: smpc
+  type: single
+  question: ¿Bajo qué condiciones se afirma que el software comercial de reconocimiento del habla alcanza el 98–99 % de precisión?
+  options:
+    - En cualquier entorno, con cualquier acento y sin entrenamiento
+    - Solo con vocabularios pequeños y habla aislada
+    - Cuando el sistema funciona sin adaptación del hablante
+    - En condiciones óptimas, con habla ajustada a entrenamiento y ambiente limpio de ruido
+  correct:
+    - 3
+  tema: T12
+  oficial: true
+  explicacion: 'Los sistemas comerciales de reconocimiento automático del habla solo alcanzan tasas del 98–99 % en condiciones óptimas: entorno limpio de ruido y habla bien ajustada al entrenamiento del modelo.'
