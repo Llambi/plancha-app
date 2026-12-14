@@ -1,0 +1,159 @@
+# Banco de preguntas AAMD (issue #87)
+# REGLA: enunciados y opciones VERBATIM de Enunciado_2026_ModeloC.docx. No editar a mano.
+# Respuestas calculadas sobre el CSV y confirmadas por Hugo. Pregunta 2 (nº de outliers) excluida: ninguna opción coincide.
+- id: aamd-c2026-01
+  asignatura: aamd
+  type: single
+  question: ¿Cuáles de estos valores son outliers en la variable motor_current_amp?
+  options:
+    - 100, 55 y 90
+    - 100, 32 y 41
+    - 100, 32 y 5
+    - 100, 90 y 5
+  correct:
+    - 0
+  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por Hugo; no figura en el enunciado.
+- id: aamd-c2026-03
+  asignatura: aamd
+  type: single
+  question: ¿Cuántos datos faltantes tiene la variable robotic_arm_cycle_time?
+  options:
+    - '0'
+    - '5'
+    - '19'
+    - '53'
+  correct:
+    - 0
+  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por Hugo; no figura en el enunciado.
+- id: aamd-c2026-04
+  asignatura: aamd
+  type: single
+  question: Divide el conjunto de datos en entrenamiento y test usando una separación de 70/30 con la semilla random_state=1. ¿Cuántas observaciones hay en el conjunto de entrenamiento?
+  options:
+    - '196'
+    - '192'
+    - '193'
+    - '100'
+  correct:
+    - 0
+  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por Hugo; no figura en el enunciado.
+- id: aamd-c2026-05
+  asignatura: aamd
+  type: single
+  question: Divide el conjunto de datos en entrenamiento y test usando una separación de 70/30 con la semilla random_state=1. Realiza un árbol de decisión completo sin podar con la semilla random_state=1. ¿Cuál es la precisión para la Clase Negligible?
+  options:
+    - '0.08'
+    - '0.44'
+    - '0.32'
+    - '0.17'
+  correct:
+    - 1
+  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por Hugo; no figura en el enunciado.
+- id: aamd-c2026-06
+  asignatura: aamd
+  type: single
+  question: Divide el conjunto de datos en entrenamiento y test usando una separación de 70/30 con la semilla random_state=1. Realiza un árbol de decisión completo sin podar con la semilla random_state=1. ¿Cuál es el recall para la Clase Negligible?
+  options:
+    - '0.41'
+    - '0.08'
+    - '0.17'
+    - '0.53'
+  correct:
+    - 3
+  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por Hugo; no figura en el enunciado.
+- id: aamd-c2026-07
+  asignatura: aamd
+  type: single
+  question: Divide el conjunto de datos en entrenamiento y test usando una separación de 70/30 con la semilla random_state=1. Realiza un árbol de decisión completo sin podar con la semilla random_state=1. ¿Cuál es el F1-score para la Clase Moderate?
+  options:
+    - '0.17'
+    - '0.11'
+    - '0.53'
+    - '0.42'
+  correct:
+    - 3
+  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por Hugo; no figura en el enunciado.
+- id: aamd-c2026-08
+  asignatura: aamd
+  type: single
+  question: ¿Cuál será la predicción para cualquier observación del clasificador trivial?
+  options:
+    - High.
+    - Moderate.
+    - Low.
+    - No se cumplen las condiciones para realizar un clasificador trivial.
+  correct:
+    - 1
+  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por Hugo; no figura en el enunciado.
+- id: aamd-c2026-09
+  asignatura: aamd
+  type: single
+  question: ¿Qué porcentaje de acierto (Accuracy) tiene el clasificador trivial?
+  options:
+    - 51%
+    - 37%
+    - 75%
+    - 10%
+  correct:
+    - 0
+  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por Hugo; no figura en el enunciado.
+- id: aamd-c2026-10
+  asignatura: aamd
+  type: single
+  question: Divide el conjunto de datos en entrenamiento y test usando una separación de 70/30 con la semilla random_state=1. Realiza un árbol de decisión con el mejor parámetro de poda obtenido mediante validación cruzada con cv=5 con la semilla random_state=1. ¿Cuál es la precisión de la Clase Negligible?
+  options:
+    - '0.08'
+    - '0.17'
+    - '0.56'
+    - '0.73'
+  correct:
+    - 3
+  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por Hugo; no figura en el enunciado.
+- id: aamd-c2026-11
+  asignatura: aamd
+  type: single
+  question: Divide el conjunto de datos en entrenamiento y test usando una separación de 70/30 con la semilla random_state=1. Realiza un árbol de decisión con el mejor parámetro de poda (entre 1 y 20) obtenido mediante validación cruzada con cv=5 con la semilla random_state=1. ¿Cuál es el recall de la clase Critical?
+  options:
+    - '0.08'
+    - '0.5'
+    - '0.75'
+    - '0.9'
+  correct:
+    - 0
+  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por Hugo; no figura en el enunciado.
+- id: aamd-c2026-12
+  asignatura: aamd
+  type: single
+  question: Divide el conjunto de datos en entrenamiento y test usando una separación de 70/30 con la semilla random_state=1. Realiza un árbol de decisión con el mejor parámetro de poda obtenido mediante cross-validation cv=5 en los ejercicios anteriores con la semilla random_state=1. ¿Cuál es el F1-score de la Clase Moderate?
+  options:
+    - '0.59'
+    - '0.73'
+    - '0.65'
+    - '0.11'
+  correct:
+    - 2
+  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por Hugo; no figura en el enunciado.
+- id: aamd-c2026-13
+  asignatura: aamd
+  type: single
+  question: Divide el conjunto de datos en entrenamiento y test usando una separación de 70/30 con la semilla random_state=1. Realiza un árbol de decisión con el mejor parámetro de poda (entre 1 y 20) obtenido mediante validación cruzada con  cv=5 con la semilla random_state=1. ¿Cuál es la importancia de la variable cooling_system_temperature?
+  options:
+    - '0.012'
+    - '0'
+    - '0.06'
+    - '0.13'
+  correct:
+    - 1
+  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por Hugo; no figura en el enunciado.
+- id: aamd-c2026-14
+  asignatura: aamd
+  type: single
+  question: Divide el conjunto de datos en entrenamiento y test usando una separación de 70/30 con la semilla random_state=1. Realiza un árbol de decisión con el mejor parámetro de poda (entre 1 y 20) obtenido mediante validación cruzada con  cv=5 con la semilla random_state=1. ¿Cuál es la importancia de la variable sensor_accuracy_score?
+  options:
+    - '0.129'
+    - '0.061'
+    - '0.087'
+    - '0.000'
+  correct:
+    - 1
+  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por Hugo; no figura en el enunciado.
