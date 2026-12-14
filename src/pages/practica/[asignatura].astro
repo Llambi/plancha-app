@@ -6,6 +6,10 @@ import DesarrolloQuestion from '../../components/DesarrolloQuestion.astro';
 import Minimap from '../../components/Minimap.astro';
 import { meta } from '../../data/asignaturas';
 import { uniqueTemas } from '../../lib/practica-temas';
+import { MATERIAL_PRACTICA, parseCsv } from '../../data/material-practica';
+import { url } from '../../data/site';
+import fs from 'node:fs';
+import path from 'node:path';
 
 export async function getStaticPaths() {
   const test = await getCollection('test');
@@ -35,10 +39,19 @@ export async function getStaticPaths() {
 const { code, tests, devs } = Astro.props;
 const m = meta(code);
 const temas = uniqueTemas(tests.map((t) => t.data.tema));
+// Exam material (issue #87): small CSVs are also shown inline as a table.
+const material = (MATERIAL_PRACTICA[code] ?? []).map((r) => ({
+  ...r,
+  csv: r.tabla ? parseCsv(fs.readFileSync(path.join('public', r.href), 'utf-8')) : undefined,
+}));
 
 // Renderiza el cuerpo (respuesta modelo) de cada desarrollo.
 const devsRendered = await Promise.all(
-  devs.map(async (d) => ({ data: d.data, Content: (await render(d)).Content })),
+  devs.map(async (d) => ({
+    data: d.data,
+    Content: (await render(d)).Content,
+    hasModel: (d.body ?? '').trim().length > 0 || (d.data.figurasRespuesta?.length ?? 0) > 0,
+  })),
 );
 ---
 
@@ -57,6 +70,51 @@ const devsRendered = await Promise.all(
       {devs.length > 0 && <span>{devs.length} de desarrollo</span>}
     </p>
   </header>
+
+  {
+    material.length > 0 && (
+      <section class="block material" aria-labelledby="h-material" data-material>
+        <h2 class="block-h" id="h-material">
+          Material del examen
+        </h2>
+        <p class="block-desc">
+          Las preguntas se resuelven sobre estos ficheros. Descárgalos para trabajar con ellos.
+        </p>
+        <ul class="material-list">
+          {material.map((r) => (
+            <li>
+              <a href={url(r.href)} download>
+                {r.titulo}
+              </a>{' '}
+              — {r.descripcion}
+              {r.csv && (
+                <div class="material-table-wrap">
+                  <table class="material-table">
+                    <thead>
+                      <tr>
+                        {r.csv.header.map((h) => (
+                          <th scope="col">{h}</th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {r.csv.rows.map((row) => (
+                        <tr>
+                          {row.map((c) => (
+                            <td>{c}</td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
 
   {
     tests.length > 0 && (
@@ -200,6 +258,11 @@ const devsRendered = await Promise.all(
             kind={d.data.kind}
             tema={d.data.tema}
             num={i + 1}
+            figura={d.data.figura}
+            figurasRespuesta={d.data.figurasRespuesta}
+            fuente={d.data.fuente}
+            apariciones={d.data.apariciones}
+            hasModel={d.hasModel}
           >
             <d.Content />
           </DesarrolloQuestion>
@@ -681,6 +744,24 @@ const devsRendered = await Promise.all(
 </script>
 
 <style>
+  .material-list {
+    margin: 0 0 0.5rem 1.1rem;
+    line-height: 1.6;
+  }
+  .material-table-wrap {
+    overflow-x: auto;
+    margin: 0.5rem 0 0.8rem;
+  }
+  .material-table {
+    border-collapse: collapse;
+    font-size: 0.85rem;
+  }
+  .material-table th,
+  .material-table td {
+    border: 1px solid var(--site-line);
+    padding: 0.2rem 0.6rem;
+    text-align: left;
+  }
   .ph {
     margin-bottom: 1.8rem;
   }

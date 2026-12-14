@@ -7,6 +7,7 @@
  */
 import PinButton from './PinButton.astro';
 import { stripTags, truncateLabel } from '../lib/minimap';
+import { url } from '../data/site';
 
 interface Props {
   id: string;
@@ -15,8 +16,26 @@ interface Props {
   kind?: 'desarrollo' | 'practico';
   tema?: string;
   num?: number;
+  figura?: string;
+  figurasRespuesta?: string[];
+  fuente?: string;
+  apariciones?: number;
+  /** False when the source has no model answer: the reveal button is replaced by a note. */
+  hasModel?: boolean;
 }
-const { id, enunciado, titulo, kind = 'desarrollo', tema, num } = Astro.props;
+const {
+  id,
+  enunciado,
+  titulo,
+  kind = 'desarrollo',
+  tema,
+  num,
+  figura,
+  figurasRespuesta = [],
+  fuente,
+  apariciones,
+  hasModel = true,
+} = Astro.props;
 const mmLabel = truncateLabel(`${num ?? ''} · ${titulo || stripTags(enunciado)}`.trim());
 ---
 
@@ -56,17 +75,48 @@ const mmLabel = truncateLabel(`${num ?? ''} · ${titulo || stripTags(enunciado)}
     </button>
   </header>
 
-  <p class="dq-enun" set:html={enunciado} />
+  <div class="dq-enun" set:html={enunciado} />
+
+  {
+    figura && (
+      <figure class="dq-fig">
+        <img src={url(figura)} alt="Figura del enunciado" loading="lazy" />
+      </figure>
+    )
+  }
+
+  {
+    (fuente || (apariciones ?? 0) > 1) && (
+      <p class="dq-src">
+        {fuente && <span>Fuente: {fuente}</span>}
+        {fuente && (apariciones ?? 0) > 1 && <span> · </span>}
+        {(apariciones ?? 0) > 1 && <span>Aparece en {apariciones} modelos de examen</span>}
+      </p>
+    )
+  }
 
   <textarea class="dq-text" placeholder="Escribe aquí tu respuesta…" aria-label="Tu respuesta"
   ></textarea>
 
-  <button class="dq-reveal" type="button" aria-expanded="false"> Ver respuesta modelo </button>
-
-  <div class="dq-model" hidden>
-    <h4 class="dq-model-h">Respuesta modelo</h4>
-    <slot />
-  </div>
+  {
+    hasModel ? (
+      <>
+        <button class="dq-reveal" type="button" aria-expanded="false">
+          {' '}
+          Ver respuesta modelo{' '}
+        </button>
+        <div class="dq-model" hidden>
+          <h4 class="dq-model-h">Respuesta modelo</h4>
+          <slot />
+          {figurasRespuesta.map((src) => (
+            <img class="dq-model-img" src={url(src)} alt="Solución" loading="lazy" />
+          ))}
+        </div>
+      </>
+    ) : (
+      <p class="dq-nomodel">El material de origen no incluye respuesta modelo.</p>
+    )
+  }
 
   <div class="dq-self" role="group" aria-label="Autoevaluación">
     <button class="dq-self-btn" type="button" data-dq-self="sabia" aria-pressed="false">
@@ -134,6 +184,40 @@ const mmLabel = truncateLabel(`${num ?? ''} · ${titulo || stripTags(enunciado)}
   .dq-enun {
     line-height: 1.55;
     margin-bottom: 0.8rem;
+  }
+  .dq-enun :global(table) {
+    border-collapse: collapse;
+    margin: 0.5rem 0;
+  }
+  .dq-enun :global(th),
+  .dq-enun :global(td) {
+    border: 1px solid var(--site-line);
+    padding: 0.2rem 0.6rem;
+  }
+  .dq-enun :global(pre) {
+    white-space: pre-wrap;
+    font-family: var(--site-mono, monospace);
+  }
+  .dq-fig {
+    margin: 0 0 0.8rem;
+  }
+  .dq-fig img,
+  .dq-model-img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    background: #fff;
+    margin: 0.5rem 0;
+  }
+  .dq-src,
+  .dq-nomodel {
+    font-size: 0.8rem;
+    color: var(--site-muted, inherit);
+    margin: 0 0 0.6rem;
+  }
+  .dq-nomodel {
+    font-style: italic;
   }
   .dq-text {
     width: 100%;

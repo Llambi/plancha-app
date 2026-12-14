@@ -29,3 +29,15 @@ orden: 9
     - Componentes cercanas a cero (<b>las esquinas</b> de la matriz) → <b>bajas frecuencias</b>
     - Componentes del <b>centro</b> → <b>altas frecuencias</b>
   - Procesos clave: filtrado <b>paso bajo</b>, <b>paso alto</b> y <b>paso banda</b>
+  - <b>Teorema de la convolución</b>: convolución en el espacio ⇔ <b>producto</b> en frecuencia → filtrar = transformar, multiplicar por <span class='mono'>H(u,v)</span> y aplicar la transformada inversa
+  - Filtro <b>notch</b> (elimina banda): borra puntos concretos del espectro (tramas de escaneo, interferencias) sin tocar el resto
+  - Forma del filtro: <b>ideal</b> (corte brusco 0/1 → anillos) frente a <b>gaussiano</b> (atenúa poco a poco, sin anillos); Butterworth regula la transición con su orden
+  - Paso alto = 1 − paso bajo · paso banda = paso bajo × paso alto
+- Frecuencia y DFT (diapositivas)
+  - <b>Frecuencia</b> en una imagen: cuántas veces cambia la intensidad por unidad de distancia (con dirección)
+    - Zonas suaves → bajas frecuencias · bordes, detalle fino y ruido → altas · patrón periódico → picos aislados (por pares, simétricos)
+  - Transformada <b>discreta</b> (DFT): las imágenes son matrices de píxeles; <span class='mono'>X[0]</span> es el término DC; módulo = intensidad, ángulo = fase
+  - Propiedades: linealidad, traslación (solo cambia la fase), rotación (gira el espectro), separabilidad (filas y luego columnas), simetría conjugada
+  - El espectro se muestra en escala <b>logarítmica</b> (el DC es miles de veces mayor); la <b>fase</b> guarda la estructura (posición de bordes y objetos)
+  - <b>FFT</b>: algoritmo rápido para la misma DFT; coste de <span class='mono'>O(n⁴)</span> a <span class='mono'>O(n² log n)</span>
+  - Usos cotidianos: JPEG (DCT en bloques 8×8), resonancia magnética (mide el «espacio k»)

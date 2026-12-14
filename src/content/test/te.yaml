@@ -1,0 +1,2429 @@
+# Banco de preguntas TE (issue #87)
+# REGLA: contenido VERBATIM. No editar a mano.
+# Fuentes: Tecnologias_emergentes_2026.json (ids AAAA_X_NN), Kahoot «Repaso Examen» (kahoot_NN),
+# Examen_30062026.docx (2026_0630_NN; marca «--» = correcta, retirada del texto).
+- id: 2024_D_01
+  asignatura: te
+  type: single
+  question: ¿Qué dos principales plataformas dominan los dispositivos móviles?
+  options:
+    - Android e iOS
+    - Android y Blackberry
+    - Windows Phone e iOS
+    - Android y Windows Phone
+  correct:
+    - 0
+  explicacion: Android (Google) e iOS (Apple) concentran más del 95% del mercado global de sistemas operativos móviles.
+- id: 2024_D_02
+  asignatura: te
+  type: single
+  question: ¿Cuál de los siguientes factores es diferencial hoy en día a la hora de seleccionar un dispositivo móvil?
+  options:
+    - Bluetooth
+    - WiFi
+    - Tipo de tarjeta
+    - Peso
+  correct:
+    - 3
+  explicacion: El peso es un factor clave en la experiencia de usuario, especialmente en dispositivos de uso prolongado.
+- id: 2024_D_03
+  asignatura: te
+  type: single
+  question: ¿Qué nombre recibe el elemento más básico de un procesador o CPU?
+  options:
+    - Transistor
+    - Difusor
+    - Resistencia
+    - Ohmio
+  correct:
+    - 0
+  explicacion: Los transistores son los componentes fundamentales que permiten las operaciones lógicas en CPUs.
+- id: 2024_D_04
+  asignatura: te
+  type: single
+  question: 'Uno de los métodos para la obtención del conocimiento es:'
+  options:
+    - La creencia
+    - La observación
+    - El pensamiento
+    - La idea
+  correct:
+    - 1
+  explicacion: La observación empírica es la base del método científico para generar conocimiento verificable.
+- id: 2024_D_05
+  asignatura: te
+  type: single
+  question: 'En el apartado de orientaciones, dentro del diseño móvil, es conveniente:'
+  options:
+    - Considerar las orientaciones vertical y horizontal como iguales
+    - Considerar las orientaciones vertical y horizontal como diferenciadas
+    - Considerar, únicamente, la orientación vertical al ser la más importante
+    - Considerar, únicamente, la orientación horizontal al ser la más importante
+  correct:
+    - 1
+  explicacion: Ambas orientaciones requieren diseños adaptados para garantizar usabilidad en distintos contextos de uso.
+- id: 2024_D_06
+  asignatura: te
+  type: single
+  question: 'Los servicios que integran la ubicación geográfica y otra información de contexto relevante se denominan:'
+  options:
+    - Servicios basados en localización
+    - Servicios basados en posicionamiento
+    - Servicios en red
+    - Servicios de posicionamiento global
+  correct:
+    - 0
+  explicacion: Estos servicios (LBS) utilizan datos de ubicación para ofrecer funcionalidades contextuales (ej. Google Maps).
+- id: 2024_D_07
+  asignatura: te
+  type: single
+  question: ¿Cuál de los siguientes GNSS no existe?
+  options:
+    - GPS
+    - Galileo
+    - GLONASS
+    - ChimDu
+  correct:
+    - 3
+  explicacion: ChimDu es un nombre ficticio. Los sistemas reales son GPS (EEUU), Galileo (UE) y GLONASS (Rusia).
+- id: 2024_D_08
+  asignatura: te
+  type: single
+  question: 'En la realidad virtual, el escenario en el que nos sumergimos es:'
+  options:
+    - Real
+    - Simulado
+    - En 2 dimensiones
+    - En 1 dimensión
+  correct:
+    - 1
+  explicacion: La VR crea entornos digitales inmersivos mediante simulaciones por ordenador.
+- id: 2024_D_09
+  asignatura: te
+  type: single
+  question: 'Los objetos del Internet de las Cosas interactúan mediante:'
+  options:
+    - Controles
+    - Funciones
+    - Servicios
+    - Accesos directos
+  correct:
+    - 2
+  explicacion: Los dispositivos IoT se comunican a través de servicios web (APIs, microservicios) para intercambiar datos.
+- id: 2024_D_10
+  asignatura: te
+  type: single
+  question: 'Los sistemas de Internet de las Cosas se comunican de manera:'
+  options:
+    - Síncrona
+    - Autónoma
+    - Dependiente
+    - Funcional
+  correct:
+    - 1
+  explicacion: Los dispositivos IoT operan de forma autónoma, tomando decisiones sin intervención humana directa.
+- id: 2024_D_11
+  asignatura: te
+  type: single
+  question: ¿Cuánto duran las iteraciones en la metodología Scrum?
+  options:
+    - Entre 1 y 2 meses
+    - Entre 2 y 4 semanas
+    - Entre 1 y dos años
+    - Entre 1 y 3 días
+  correct:
+    - 1
+  explicacion: Los sprints en Scrum suelen durar 2-4 semanas para mantener agilidad y capacidad de ajuste.
+- id: 2024_D_12
+  asignatura: te
+  type: single
+  question: 'Uno de los ejemplos más conocidos de la tecnología Blockchain es:'
+  options:
+    - Bitcoin
+    - ChainCoin
+    - BlockCoin
+    - CoinB
+  correct:
+    - 0
+  explicacion: Bitcoin fue la primera aplicación práctica de blockchain como libro de contabilidad descentralizado.
+- id: 2024_D_13
+  asignatura: te
+  type: single
+  question: 'Los bloques de la tecnología Blockchain se distribuyen en una red:'
+  options:
+    - 5G
+    - P2P
+    - Bluetooth
+    - 4G
+  correct:
+    - 1
+  explicacion: Blockchain opera sobre redes peer-to-peer (P2P) para garantizar descentralización y seguridad.
+- id: 2024_D_14
+  asignatura: te
+  type: single
+  question: 'El tipo de comunicaciones que engloban la indicación del tiempo restante de paso de peatones en un semáforo se denominan:'
+  options:
+    - Vehículo a Vehículo
+    - Vehículo a Peatón
+    - Vehículo a Infraestructura
+    - Infraestructura a Peatón
+  correct:
+    - 3
+  explicacion: Es un ejemplo de comunicación I2P (Infrastructure-to-Pedestrian) en sistemas de transporte inteligente.
+- id: 2024_D_15
+  asignatura: te
+  type: single
+  question: 'A la realidad simulada y creada por ordenador, totalmente inmersiva y que nos aísla del mundo físico se le denomina:'
+  options:
+    - Realidad virtual
+    - Realidad aumentada
+    - Virtualidad aumentada
+    - Ninguna de las anteriores
+  correct:
+    - 0
+  explicacion: La Realidad Virtual (VR) sustituye por completo el entorno físico con uno digital inmersivo.
+- id: 2024_D_16
+  asignatura: te
+  type: single
+  question: 'Entre los factores clave que intervienen en la decisión del desarrollo de una aplicación móvil no se encuentra:'
+  options:
+    - Número de pantallas de la aplicación
+    - Presupuesto disponible
+    - Plazos o limitaciones temporales
+    - Público al que se destina la aplicación
+  correct:
+    - 0
+  explicacion: El número de pantallas es un detalle técnico, no un factor estratégico de decisión inicial.
+- id: 2024_D_17
+  asignatura: te
+  type: single
+  question: 'En la tecnología Blockchain, cada bloque tiene un puntero hash al:'
+  options:
+    - Dato que almacena
+    - Código cifrado
+    - Bloque anterior
+    - Bloque actual
+  correct:
+    - 2
+  explicacion: Los bloques se encadenan mediante hashes del bloque previo, garantizando inmutabilidad.
+- id: 2024_D_18
+  asignatura: te
+  type: single
+  question: 'Las entrevistas de indagación son herramientas de tipo:'
+  options:
+    - Cuantitativo
+    - Metódico
+    - Cuántico
+    - Cualitativo
+  correct:
+    - 3
+  explicacion: Estas entrevistas buscan profundizar en percepciones y motivaciones (datos cualitativos).
+- id: 2024_D_19
+  asignatura: te
+  type: single
+  question: ¿Cuál de los siguientes componentes no forma parte de la experiencia de usuario?
+  options:
+    - Deseabilidad
+    - Productividad
+    - Usabilidad
+    - Utilidad
+  correct:
+    - 1
+  explicacion: La productividad es un KPI de negocio, no un atributo directo de UX (que incluye usabilidad, utilidad y deseo).
+- id: 2024_D_20
+  asignatura: te
+  type: single
+  question: 'Las metodologías ágiles tienen como objetivo:'
+  options:
+    - Aumentar los costes y reducir la productividad
+    - Reducir los costes y aumentar la productividad
+    - Mejorar la relación cliente-proveedor
+    - Aumentar las sinergias entre clientes
+  correct:
+    - 1
+  explicacion: El enfoque ágil prioriza eficiencia (costes/productividad) mediante iteraciones cortas y adaptativas.
+- id: 2024_C_01
+  asignatura: te
+  type: single
+  question: 'Las pantallas de los dispositivos móviles tienden, cada vez, a ser:'
+  options:
+    - más grandes
+    - más pequeñas
+    - más iluminadas
+    - más rectangulares
+  correct:
+    - 0
+  explicacion: La tendencia actual es maximizar el área de pantalla reduciendo bordes (ej. diseños edge-to-edge).
+- id: 2024_C_02
+  asignatura: te
+  type: single
+  question: 'El elemento que mayor impacto tiene en la velocidad de un dispositivo móvil es:'
+  options:
+    - la pantalla
+    - la CPU
+    - la memoria caché
+    - Ninguna de las anteriores
+  correct:
+    - 1
+  explicacion: La CPU (Unidad Central de Procesamiento) es el componente principal que determina el rendimiento general del dispositivo.
+- id: 2024_C_03
+  asignatura: te
+  type: single
+  question: 'La unidad básica de un ordenador cuántico se denomina:'
+  options:
+    - Qubyte
+    - Bitte
+    - Qubit
+    - Quantum
+  correct:
+    - 2
+  explicacion: El qubit (quantum bit) es la unidad mínima de información en computación cuántica, con superposición de estados 0 y 1.
+- id: 2024_C_04
+  asignatura: te
+  type: single
+  question: ¿Cuál es el tamaño de transistor (en nm) que incumplió, por primera vez, la Ley de Moore?
+  options:
+    - '140'
+    - '180'
+    - '14'
+    - '65'
+  correct:
+    - 2
+  explicacion: A los 14 nm (2014) se ralentizó la miniaturización debido a limitaciones físicas y térmicas.
+- id: 2024_C_05
+  asignatura: te
+  type: single
+  question: ¿Qué nombre reciben aquellas aplicaciones basadas en servicios de localización cuyo propósito es determinar la ubicación de una persona o bien para ofrecerle un servicio de valor añadido?
+  options:
+    - Orientadas a servicios
+    - Orientadas a aplicación
+    - Orientadas a personas
+    - Orientadas a ubicación
+  correct:
+    - 2
+  explicacion: Estas aplicaciones (como Uber o Deliveroo) usan geolocalización para servicios personalizados en tiempo real.
+- id: 2024_C_06
+  asignatura: te
+  type: single
+  question: A la hora de desarrollar un producto, ¿qué elemento tiene mayor relevancia hoy en día?
+  options:
+    - La tecnología usada
+    - La experiencia de usuario
+    - La eficiencia de la aplicación
+    - Los colores de la marca
+  correct:
+    - 1
+  explicacion: El UX (User Experience) es crítico para la adopción y retención de usuarios en mercados competitivos.
+- id: 2024_C_07
+  asignatura: te
+  type: single
+  question: En la pirámide de Maslow, ¿cuáles son las necesidades más prioritarias?
+  options:
+    - Fisiológicas o básicas
+    - Sociales
+    - De seguridad
+    - De autoestima
+  correct:
+    - 0
+  explicacion: Las necesidades fisiológicas (alimentación, sueño) son la base de la pirámide según la jerarquía de Maslow.
+- id: 2024_C_08
+  asignatura: te
+  type: single
+  question: 'El tipo de comunicaciones que engloban la detección de ángulos muertos se denominan:'
+  options:
+    - Vehículo a Infraestructura
+    - Vehículo a Vehículo
+    - Vehículo a Peatón
+    - Infraestructura a Peatón
+  correct:
+    - 1
+  explicacion: Los sistemas V2V (Vehicle-to-Vehicle) permiten a los coches compartir datos para evitar colisiones en puntos ciegos.
+- id: 2024_C_09
+  asignatura: te
+  type: single
+  question: 'La realidad aumentada visualiza:'
+  options:
+    - Un escenario simulado
+    - Un escenario digitalizado
+    - El mundo real
+    - Una recreación del mundo real
+  correct:
+    - 2
+  explicacion: La AR superpone capas digitales sobre la visión del entorno físico en tiempo real (ej. Pokémon GO).
+- id: 2024_C_10
+  asignatura: te
+  type: single
+  question: 'La visualización del mundo real en la realidad aumentada puede ser:'
+  options:
+    - Directa o Inversa
+    - Indirecta únicamente
+    - Directa únicamente
+    - Directa o indirecta
+  correct:
+    - 3
+  explicacion: Directa (a través de pantallas transparentes) o indirecta (vía cámara y pantalla, como en smartphones).
+- id: 2024_C_12
+  asignatura: te
+  type: single
+  question: 'Los objetos más simples del Internet de las Cosas permiten únicamente conocer:'
+  options:
+    - Su identidad
+    - Sus protocolos
+    - Datos del entorno físico
+    - Datos de los sensores
+  correct:
+    - 0
+  explicacion: Dispositivos básicos como etiquetas RFID solo transmiten su identificador único.
+- id: 2024_C_13
+  asignatura: te
+  type: single
+  question: 'La arquitectura recomendada para dispositivos del Internet de las Cosas con conectividad pobre se denomina:'
+  options:
+    - Fog computing
+    - Edge computing
+    - No computing
+    - Mixed computing
+  correct:
+    - 1
+  explicacion: El edge computing procesa datos localmente en el dispositivo para reducir dependencia de la nube.
+- id: 2024_C_14
+  asignatura: te
+  type: single
+  question: 'La réplica actualizada y exacta de un objeto físico, obtenida mediante sensores, se denomina:'
+  options:
+    - Digital copy
+    - Digital copy and paste
+    - Digital twin
+    - Digital clone
+  correct:
+    - 2
+  explicacion: Los gemelos digitales son modelos virtuales que simulan el estado en tiempo real de objetos físicos.
+- id: 2024_C_15
+  asignatura: te
+  type: single
+  question: ¿Cuál es la principal característica del sistema Bitcoin?
+  options:
+    - Que hay que pagar un pequeño canon por usarlo
+    - Que permite realizar operaciones sin intermediarios
+    - Que se comunica con tu cuenta y tarjetas del banco
+    - Que las transacciones se registran en un solo nodo
+  correct:
+    - 1
+  explicacion: Bitcoin opera con blockchain descentralizado, eliminando la necesidad de bancos o terceros.
+- id: 2024_C_16
+  asignatura: te
+  type: single
+  question: 'Tanto Bitcoin como Ethereum disponen de:'
+  options:
+    - Nodos P2P propios
+    - Contratos inteligentes
+    - Precios limitados
+    - Red propia
+  correct:
+    - 0
+  explicacion: Ambas criptomonedas funcionan con redes peer-to-peer (P2P) para mantener la descentralización.
+- id: 2024_C_17
+  asignatura: te
+  type: single
+  question: ¿Qué nombre reciben los desarrollos orientados a incrementar la seguridad de vehículos de conducción autónoma?
+  options:
+    - ADAS
+    - ADOS
+    - ADUS
+    - ADES
+  correct:
+    - 0
+  explicacion: Los Sistemas Avanzados de Asistencia al Conductor (ADAS) incluyen frenado autónomo, detección de peatones, etc.
+- id: 2024_C_19
+  asignatura: te
+  type: single
+  question: ¿Cuál de las siguientes recomendaciones no es cierta respecto al diseño móvil?
+  options:
+    - Se han de ofrecer opciones de asistencia al usuario
+    - Es recomendable usar un asistente en la primera ejecución de la aplicación
+    - Se deben ofrecer múltiples canales de consulta
+    - Se han de poner muchos botones para que el usuario pueda elegir
+  correct:
+    - 3
+  explicacion: La saturación de botones genera confusión. El diseño móvil debe priorizar simplicidad y claridad.
+- id: 2024_C_20
+  asignatura: te
+  type: single
+  question: ¿Cuál de los siguientes ejemplos es una aplicación basada en servicios de localización orientada a dispositivos?
+  options:
+    - Juego Pokemon Go
+    - Google Maps
+    - Servicio de carsharing
+    - Apple Maps
+  correct:
+    - 2
+  explicacion: Plataformas como ShareNow o Blablacar usan geolocalización para conectar vehículos y usuarios.
+- id: 2024_C_EXT_01
+  asignatura: te
+  type: single
+  question: 'El conjunto de chips que controlan el flujo de datos entre los distintos componentes de un dispositivo móvil se denomina:'
+  options:
+    - System-chip
+    - Chipset
+    - Memory
+    - Mem-chipset
+  correct:
+    - 1
+  explicacion: El chipset gestiona la comunicación entre CPU, RAM, GPU y otros componentes críticos en dispositivos móviles.
+- id: 2024_C_EXT_02
+  asignatura: te
+  type: single
+  question: 'El denominado BLE es una tecnología Bluetooth que permite:'
+  options:
+    - Llegar a distancias mayores
+    - Ser compatible con los dispositivos de Apple
+    - Operar a bajos consumos
+    - Conectarse con elementos que no tienen Bluetooth
+  correct:
+    - 2
+  explicacion: Bluetooth Low Energy (BLE) optimiza el consumo energético para dispositivos IoT y wearables.
+- id: 2024_C_EXT_04
+  asignatura: te
+  type: single
+  question: ¿Cuántos cálculos se pueden hacer con tres qubits entrelazados?
+  options:
+    - Dos elevado a cuatro
+    - Dos elevado a tres
+    - Dos elevado a cinco
+    - Dos elevado a seis
+  correct:
+    - 1
+  explicacion: 3 qubits en superposición permiten 2³=8 estados simultáneos (paralelismo cuántico).
+- id: 2024_C_EXT_05
+  asignatura: te
+  type: single
+  question: ¿Cuál de las siguientes plataformas móviles no es correcta?
+  options:
+    - Android
+    - Windows Phone
+    - BerryOS
+    - iOS
+  correct:
+    - 2
+  explicacion: BerryOS no existe; BlackBerry usó BlackBerry OS (descontinuado) y luego Android.
+- id: 2024_C_EXT_06
+  asignatura: te
+  type: single
+  question: 'A la hora de instalar la aplicación, se deben solicitar:'
+  options:
+    - Todos los permisos, tanto los que usamos como los que no
+    - Los permisos realmente necesarios
+    - Los permisos relacionados con la posición
+    - Los permisos relacionados con la conectividad
+  correct:
+    - 1
+  explicacion: Solicitar solo permisos esenciales mejora la privacidad y cumple con normativas como GDPR.
+- id: 2024_C_EXT_07
+  asignatura: te
+  type: single
+  question: ¿Qué es el GNSS?
+  options:
+    - El sistema satelital de posicionamiento de vehículos
+    - El sistema armamentístico nuclear europeo
+    - El sistema de navegación global por satélite
+    - El sistema global de visión por computador
+  correct:
+    - 2
+  explicacion: GNSS (Global Navigation Satellite System) incluye GPS (EEUU), Galileo (UE) y GLONASS (Rusia).
+- id: 2024_C_EXT_08
+  asignatura: te
+  type: single
+  question: En las aplicaciones basadas en servicios de localización orientadas a personas, ¿quién debe controlar el servicio de localización?
+  options:
+    - El usuario
+    - La propia aplicación
+    - Nadie, se controla automáticamente
+    - Un servicio externo
+  correct:
+    - 0
+  explicacion: El control por el usuario garantiza privacidad y cumple con regulaciones como el RGPD.
+- id: 2024_C_EXT_10
+  asignatura: te
+  type: single
+  question: 'Uno de los consejos que se debe seguir en la creación de prototipos es:'
+  options:
+    - Trabajar individualmente
+    - No reutilizar
+    - Rebajar las expectativas en todo momento
+    - Tener las expectativas muy altas
+  correct:
+    - 2
+  explicacion: Evitar expectativas irreales permite iteraciones más ágiles y enfocadas en UX.
+- id: 2024_C_EXT_11
+  asignatura: te
+  type: single
+  question: 'Las gafas Microsoft HoloLens son un tipo de sistema óptico:'
+  options:
+    - Fijos
+    - Móviles
+    - Externo
+    - Interno
+  correct:
+    - 1
+  explicacion: Son dispositivos móviles de realidad mixta con procesamiento autónomo y sin cables.
+- id: 2024_C_EXT_13
+  asignatura: te
+  type: single
+  question: 'Entre las aplicaciones del Internet de las Cosas encontramos:'
+  options:
+    - Monitorización de entornos
+    - Control remoto de sistemas
+    - Automatización de procesos
+    - Todas las anteriores son correctas
+  correct:
+    - 3
+  explicacion: El IoT abarca desde sensores ambientales hasta automatización industrial y domótica.
+- id: 2024_C_EXT_14
+  asignatura: te
+  type: single
+  question: 'El ancho de banda de las tecnologías LPWAN es:'
+  options:
+    - Alto
+    - Medio
+    - Muy reducido
+    - Muy alto
+  correct:
+    - 2
+  explicacion: LPWAN (Low Power Wide Area Network) prioriza bajo consumo y alcance sobre velocidad (ej. LoRaWAN).
+- id: 2024_C_EXT_15
+  asignatura: te
+  type: single
+  question: 'La metodología que trata de solucionar el problema del número excesivo de tareas de la metodología Scrum se denomina:'
+  options:
+    - METRICA 4
+    - Extreme Programming
+    - Kanban
+    - Rational Unified Process
+  correct:
+    - 2
+  explicacion: Kanban limita trabajos en progreso (WIP) mediante columnas visuales para evitar sobrecarga.
+- id: 2024_C_EXT_18
+  asignatura: te
+  type: single
+  question: ¿Cuál de las siguientes es una iniciativa basada en cadenas de bloques?
+  options:
+    - CoinBase
+    - BlockCoin
+    - Coinum
+    - Hyperledger
+  correct:
+    - 3
+  explicacion: Hyperledger es un proyecto open-source de la Linux Foundation para blockchains empresariales.
+- id: 2024_C_EXT_19
+  asignatura: te
+  type: single
+  question: 'Uno de los estándares que se utilizaban para las comunicaciones V2X era:'
+  options:
+    - IEEE 802.11Z
+    - IEEE 802.11p
+    - IEEE 802.11CV
+    - IEEE 802.11A
+  correct:
+    - 1
+  explicacion: El estándar 802.11p (WAVE) permite comunicaciones vehiculares de baja latencia en entornos móviles.
+- id: 2024_C_EXT_20
+  asignatura: te
+  type: single
+  question: 'El nivel más bajo de asistencia activa se denomina:'
+  options:
+    - Sistema de información al conductor
+    - Sistema parcialmente autónomo
+    - Sistema altamente autónomo
+    - Sistema ultra autónomo
+  correct:
+    - 0
+  explicacion: Corresponde al Nivel 1 de autonomía vehicular (SAE), donde el sistema solo alerta al conductor sin actuar.
+- id: 2024_B_04
+  asignatura: te
+  type: single
+  question: 'Android Go, una de las variantes de Android:'
+  options:
+    - Está diseñada para equipos muy modestos
+    - Permite fluidez en dispositivos de gama media
+    - Limitan la cuota de mercado
+    - Necesita un gran número de requisitos
+  correct:
+    - 0
+  explicacion: Android Go está optimizado para dispositivos con ≤2GB de RAM y almacenamiento limitado, usando apps ligeras (Google Go, YouTube Go).
+- id: 2024_B_09
+  asignatura: te
+  type: single
+  question: 'La cara visible del producto o sistema se denomina:'
+  options:
+    - Experiencia de usuario
+    - Diseño de experiencia de usuario
+    - Diseño de funcionalidades del usuario
+    - Interfaz de usuario
+  correct:
+    - 3
+  explicacion: La UI (User Interface) incluye elementos visuales como botones e iconos, mientras que la UX abarca percepciones globales.
+- id: 2024_B_18
+  asignatura: te
+  type: single
+  question: 'En la técnica de creación de personas y escenarios:'
+  options:
+    - Se crean escenarios de cuentos
+    - Se crean personajes con identidades ficticias
+    - Se crean identidades reales, con permiso de las personas
+    - No es necesario crear ni escenarios ni personajes
+  correct:
+    - 1
+  explicacion: Las 'personas' en UX son arquetipos ficticios basados en investigación de usuarios para guiar el diseño.
+- id: 2024_B_20
+  asignatura: te
+  type: single
+  question: 'Una de las instituciones que más ha aportado a la estandarización de la práctica de dirección de proyectos es:'
+  options:
+    - Project Management Institute
+    - Management Organization
+    - Project Management
+    - Association of Management
+  correct:
+    - 0
+  explicacion: El PMI® publica el PMBOK® Guide y certificaciones como PMP®, siendo referente global en gestión de proyectos.
+- id: 2024_A_05
+  asignatura: te
+  type: single
+  question: 'Una de las ideas clave de los sistemas del Internet de las Cosas es que:'
+  options:
+    - Los objetos han de configurarse previamente de manera local
+    - Los objetos se pueden comunicar de forma automática
+    - Los datos que circulan están sin cifrar siempre
+    - Los datos están disponibles en una base de datos
+  correct:
+    - 1
+  explicacion: El IoT permite que los objetos se comuniquen de forma automática mediante redes y servicios.
+- id: 2024_A_08
+  asignatura: te
+  type: single
+  question: 'Stock Android, una de las variantes de Android:'
+  options:
+    - No permite personalizaciones del fabricante
+    - Admite personalizaciones del fabricante
+    - Facilita las actualizaciones
+    - Está diseñada para equipos muy modestos
+  correct:
+    - 1
+  explicacion: Stock Android Admite personalizaciones del fabricante
+- id: 2024_A_09
+  asignatura: te
+  type: single
+  question: ¿Cuál de los dos tipos de tecnologías físicas de localización de dispositivos móviles es la infraestructura del propio operador móvil la que realiza la localización?
+  options:
+    - Basada en red
+    - Basada en terminal
+    - Basada en localización
+    - Basada en móviles
+  correct:
+    - 0
+  explicacion: La localización basada en red usa la infraestructura del operador para determinar la ubicación del dispositivo.
+- id: 2024_A_11
+  asignatura: te
+  type: single
+  question: ¿En qué año surge el concepto Internet de las Cosas o Internet of things?
+  options:
+    - '1999'
+    - '2005'
+    - '1890'
+    - '2020'
+  correct:
+    - 0
+  explicacion: El término 'Internet of Things' fue acuñado en 1999 por Kevin Ashton.
+- id: 2024_A_12
+  asignatura: te
+  type: single
+  question: ¿En qué país nace la metodología Kanban?
+  options:
+    - Alemania
+    - Francia
+    - Italia
+    - Japón
+  correct:
+    - 3
+  explicacion: La metodología Kanban se originó en Japón, inicialmente en el sistema de producción de Toyota.
+- id: 2024_A_14
+  asignatura: te
+  type: single
+  question: 'Entre los sistemas que ayudan en la conducción autónoma no encontramos:'
+  options:
+    - Ultrasonidos
+    - Radar
+    - Láser
+    - Cámaras frontales
+  correct:
+    - 2
+  explicacion: Los Láser
+- id: 2024_A_15
+  asignatura: te
+  type: single
+  question: 'La Ley de Moore indicaba que los procesadores:'
+  options:
+    - Duplicaban su precio cada año
+    - Duplicaban su capacidad cada dos años
+    - Triplicaban su precio cada dos años
+    - Multiplicaban por diez su lentitud
+  correct:
+    - 1
+  explicacion: La Ley de Moore establece que el número de transistores en los procesadores se duplica cada dos años.
+- id: 2024_A_17
+  asignatura: te
+  type: single
+  question: 'La reducción del tamaño de los transistores conlleva beneficios tales como:'
+  options:
+    - Aumento del calentamiento
+    - Creación de procesadores más grandes
+    - Limitación del número de tareas
+    - Reducción del consumo
+  correct:
+    - 3
+  explicacion: Reducir el tamaño de los transistores mejora la eficiencia y reduce el consumo energético.
+- id: 2023_D_04
+  asignatura: te
+  type: single
+  question: 'El gran problema de los modelos centralizados de cloud computing es:'
+  options:
+    - La tardanza en procesar los datos
+    - Las distancias que han de recorrer los datos
+    - La velocidad, la cual es demasiado alta
+    - La falta de flexibilidad
+  correct:
+    - 1
+  explicacion: La latencia en cloud centralizado se debe a la distancia física entre usuarios y data centers (ej. >100ms en conexiones transcontinentales), afectando aplicaciones en tiempo real.
+- id: 2023_D_07
+  asignatura: te
+  type: single
+  question: 'Los individuos que hacen uso o disfrutan de un producto o servicio son:'
+  options:
+    - Clientes
+    - Consumidores
+    - Usuarios
+    - Productores
+  correct:
+    - 2
+  explicacion: En diseño UX, 'usuarios' es el término técnico para quienes interactúan directamente con un producto/servicio, independientemente de su rol económico.
+- id: 2023_D_08
+  asignatura: te
+  type: single
+  question: ¿Cuál es el objetivo principal de las aplicaciones basadas en servicios de localización orientadas a dispositivos?
+  options:
+    - Conocer el tiempo de un día determinado
+    - Conocer la ubicación de dispositivos
+    - Conocer la ubicación del propio usuario
+    - Conocer si en la ubicación del usuario va a llover
+  correct:
+    - 1
+  explicacion: Estas aplicaciones (como Tile o Find My Device) rastrean la posición de dispositivos perdidos mediante GPS/WiFi/Bluetooth para su recuperación.
+- id: 2023_C_04
+  asignatura: te
+  type: single
+  question: ¿Qué nombre recibe la lista que almacena los elementos en la tecnología Blockchain?
+  options:
+    - Chain part
+    - Cadena de bloques
+    - Block piece
+    - Bloques
+  correct:
+    - 1
+  explicacion: La tecnología Blockchain se basa fundamentalmente en una cadena de bloques donde cada bloque contiene información y está vinculado al anterior.
+- id: 2023_C_05
+  asignatura: te
+  type: single
+  question: ¿Qué tecnología se pretende usar en las arquitecturas de computación en el extremo para obtener el máximo partido?
+  options:
+    - 3G
+    - 4G
+    - 5G
+    - 2.5G
+  correct:
+    - 2
+  explicacion: La tecnología 5G, con su baja latencia y alta velocidad, es ideal para aplicaciones de edge computing que requieren procesamiento en tiempo real.
+- id: 2023_B_05
+  asignatura: te
+  type: single
+  question: 'Android One, una de las variantes de Android:'
+  options:
+    - Admite personalizaciones fuertes del fabricante
+    - Dificulta las actualizaciones
+    - Está diseñada para equipos muy modestos
+    - Permite fluidez en dispositivos de gama media
+  correct:
+    - 3
+  explicacion: Android One Está pensado para que funcione de forma fluida en dispositivos de gama media.
+- id: 2023_A_09
+  asignatura: te
+  type: single
+  question: 'Una tecnología que permite salvar las limitaciones de la Ley de Moore es:'
+  options:
+    - La computación en el extremo
+    - La computación cuántica
+    - El paralelismo
+    - La división de procesamiento
+  correct:
+    - 1
+  explicacion: La computación cuántica ofrece un paradigma diferente con capacidad para superar las limitaciones actuales del escalado de transistores.
+- id: 2025_A_04
+  asignatura: te
+  type: single
+  question: 'En ella se integran la realidad virtual, la realidad aumentada y la realidad virtualizada:'
+  options:
+    - Realidad extendida
+    - Virtualidad aumentada
+    - Realidad mezclada
+    - Virtualidad real
+  correct:
+    - 0
+  explicacion: Engloba a tres de las anteriores
+- id: 2025_A_07
+  asignatura: te
+  type: single
+  question: 'Hyperledger es un DLT:'
+  options:
+    - Sin permisos
+    - Opened
+    - Closed
+    - Con permisos
+  correct:
+    - 3
+  explicacion: Fundamentos de la cadena de bloques Hyperledger, proyectos de linux foundations, creado en 2015, apoyo de grandes tecnológicas, con permisos
+- id: 2025_A_09
+  asignatura: te
+  type: single
+  question: 'La inclusión de diferentes elementos (CPU, tarjeta gráfica, placa base) en un solo chip en los dispositivos móviles se denomina:'
+  options:
+    - System-in-a-Chip (SiC)
+    - System-Chip (SC)
+    - System-on-a-Chip (SoC)
+    - System-with-a-Chip (SwaC)
+  correct:
+    - 2
+  explicacion: Tema 1, página8-9. En el caso de los dispositivos móviles, el chipset incluye la CPU y muchísimas otras cosas. Si pensamos en un ordenador, la idea sería meter toda la placa base, la CPU, la tarjeta gráfica y más elementos dentro de un solo chip. Esto es lo que se denomina System-on-a-Chip (SoC)
+- id: 2025_A_18
+  asignatura: te
+  type: single
+  question: 'Los sistemas del Internet de las Cosas utilizan diferentes:'
+  options:
+    - Funciones de cálculo
+    - Sistemas cerrados
+    - Objetos físicos
+    - Usuarios
+  correct:
+    - 2
+  explicacion: Es la definición de IoT
+- id: 2025_A_20
+  asignatura: te
+  type: single
+  question: 'El nivel más alto de asistencia activa se denomina:'
+  options:
+    - Sistema de información al conductor
+    - Sistema altamente autónomo
+    - Sistema parcialmente autónomo
+    - Sistema ultra autónomo
+  correct:
+    - 1
+  explicacion: Tema 9, página 7
+- id: 2026_A_01
+  asignatura: te
+  type: single
+  question: En la fase de investigación de un proyecto de UX, ¿qué técnica consiste en pedir a los usuarios que agrupen conceptos escritos en tarjetas según su propio criterio para entender sus modelos mentales?
+  options:
+    - User Test
+    - Card Ordering
+    - Focus Group
+    - Card Sorting
+  correct:
+    - 3
+  explicacion: 'Tema 4 - Diseño de experiencia de usuario: la técnica se denomina Card Sorting.'
+- id: 2026_A_02
+  asignatura: te
+  type: single
+  question: ¿Por qué la seguridad informática se ha convertido en una preocupación de primer orden en los vehículos modernos?
+  options:
+    - Porque los sistemas de entretenimiento pueden ser pirateados para mostrar publicidad.
+    - Porque un ataque podría comprometer sistemas críticos del vehículo a través de sus comunicaciones.
+    - Porque el robo de datos personales del navegador es muy frecuente.
+    - Porque los fabricantes deben pagar altas licencias por el software antivirus.
+  correct:
+    - 1
+  explicacion: 'Tema 9 - Conducción autónoma: un ataque puede comprometer funciones críticas a través de los sistemas conectados del vehículo.'
+- id: 2026_A_03
+  asignatura: te
+  type: single
+  question: 'Las dos tecnologías de comunicación principales, e incompatibles entre sí, para las comunicaciones V2X son:'
+  options:
+    - Bluetooth y WiFi Direct.
+    - 4G LTE y 5G NR.
+    - 802.11p (DSRC) y C-V2X.
+    - NFC y RFID.
+  correct:
+    - 2
+  explicacion: 'Tema 9 - Conducción autónoma: las dos familias principales son IEEE 802.11p/DSRC y C-V2X.'
+- id: 2026_A_04
+  asignatura: te
+  type: single
+  question: 'Los objetos que forman parte de un sistema IoT se componen de dos partes claramente diferenciadas:'
+  options:
+    - La parte física y los servicios o acciones asociadas.
+    - La parte física y la interfaz de usuario.
+    - El firmware y el software de aplicación.
+    - El chip de comunicación y la fuente de alimentación.
+  correct:
+    - 0
+  explicacion: 'Tema 6 - Internet de las cosas: un objeto IoT combina una parte física con los servicios o acciones asociados.'
+- id: 2026_A_05
+  asignatura: te
+  type: single
+  question: ¿Cuál es una característica fundamental de los servicios basados en localización (LBS) de tipo proactivo?
+  options:
+    - Se activan automáticamente ante un evento predefinido.
+    - Requieren siempre que el usuario inicie manualmente la solicitud de información.
+    - Suelen tener un bajo consumo de datos al no necesitar monitorización continua.
+    - Solo funcionan en interiores utilizando tecnologías como las balizas o beacons.
+  correct:
+    - 0
+  explicacion: 'Tema 3 - Servicios basados en localización: los servicios proactivos se ejecutan automáticamente cuando ocurre un evento o se cumple una condición.'
+- id: 2026_A_06
+  asignatura: te
+  type: single
+  question: En el contexto de la calidad de la geolocalización, ¿a qué se refiere el término “precisión”?
+  options:
+    - A la proximidad existente entre un valor medido y el valor verdadero de la ubicación.
+    - A la cantidad de satélites GNSS que son visibles en un momento dado.
+    - Al tiempo que tarda el dispositivo en obtener la primera coordenada de localización.
+    - A la proximidad entre las indicaciones o valores medidos obtenidos en mediciones repetidas del mismo objeto.
+  correct:
+    - 3
+  explicacion: 'Tema 3 - Geolocalización: la precisión expresa la cercanía entre resultados obtenidos en mediciones repetidas; la cercanía al valor verdadero corresponde a la exactitud.'
+- id: 2026_A_07
+  asignatura: te
+  type: single
+  question: En el ámbito de la investigación, ¿qué se entiende por “plagio”?
+  options:
+    - Citar una fuente de información de manera incorrecta.
+    - Copiar obras ajenas, en lo sustancial, y presentarlas como propias.
+    - Realizar un experimento que ya ha sido hecho por otro investigador.
+    - Publicar los mismos resultados en dos revistas diferentes.
+  correct:
+    - 1
+  explicacion: 'Tema 10 - Investigación: el plagio consiste en apropiarse de una obra ajena y presentarla como propia.'
+- id: 2026_A_08
+  asignatura: te
+  type: single
+  question: Según el material proporcionado, la Experiencia de Usuario (UX) engloba tres componentes principales. ¿Cuáles son en su orden de importancia?
+  options:
+    - Deseabilidad, Utilidad y Usabilidad.
+    - Utilidad, Usabilidad y Deseabilidad.
+    - Coste, Funcionalidad y Utilidad.
+    - Usabilidad, Estética y Rendimiento.
+  correct:
+    - 1
+  explicacion: 'Tema 4 - UX: los componentes principales se presentan como utilidad, usabilidad y deseabilidad.'
+- id: 2026_A_09
+  asignatura: te
+  type: single
+  question: Desde un punto de vista de costes y tiempo de desarrollo para un proyecto multiplataforma, ¿qué tipo de aplicación suele ser la opción más eficiente?
+  options:
+    - Aplicación nativa, porque los desarrolladores son más fáciles de encontrar.
+    - Aplicación de realidad aumentada, por su sencillez de implementación.
+    - Aplicación web móvil, porque se basa en un único desarrollo y tecnologías web estándar.
+    - Aplicación de escritorio adaptada con un emulador.
+  correct:
+    - 2
+  explicacion: 'Tema 2 - Aplicaciones móviles: una aplicación web móvil permite reutilizar un único desarrollo basado en tecnologías web estándar.'
+- id: 2026_A_10
+  asignatura: te
+  type: single
+  question: De acuerdo con el estándar SAE J3016, ¿qué característica define a un vehículo con nivel 5 de autonomía?
+  options:
+    - El vehículo puede conducir de forma autónoma en ciertas condiciones, como en autopistas, pero requiere supervisión humana.
+    - El conductor debe estar siempre preparado para tomar el control del vehículo en caso de que el sistema lo solicite, aunque no suele necesitarse.
+    - Corresponde a la automatización de funciones básicas como el control de crucero adaptativo.
+    - El sistema de conducción automatizada puede manejar todas las situaciones de conducción en cualquier condición, sin necesidad de un conductor humano.
+  correct:
+    - 3
+  explicacion: 'Tema 9 - Conducción autónoma: el nivel 5 implica automatización completa en todas las condiciones sin conductor humano.'
+- id: 2026_A_11
+  asignatura: te
+  type: single
+  question: 'Hyperledger es un ejemplo de una DLT “con permisos”, lo que implica que:'
+  options:
+    - Cualquiera puede unirse a la red sin restricciones.
+    - El acceso y uso de la red están controlados por una organización o propietario.
+    - Es obligatorio pagar una tarifa para poder realizar transacciones.
+    - Todas las transacciones son anónimas por defecto.
+  correct:
+    - 1
+  explicacion: 'Tema 8 - Blockchain: en una DLT con permisos, la participación y el acceso están restringidos a entidades autorizadas.'
+- id: 2026_A_12
+  asignatura: te
+  type: single
+  question: ¿Cuál es la función principal de los “mineros” en la red Bitcoin?
+  options:
+    - Ayudar a verificar y confirmar transacciones, añadiéndolas a la cadena de bloques.
+    - Crear nuevos Bitcoins sin límite para aumentar la oferta monetaria.
+    - Vender hardware especializado para el almacenamiento de criptomonedas.
+    - Intercambiar Bitcoins por moneda de curso legal en las casas de cambio.
+  correct:
+    - 0
+  explicacion: 'Tema 8 - Blockchain: los mineros validan transacciones y participan en la incorporación de nuevos bloques a la cadena.'
+- id: 2026_A_13
+  asignatura: te
+  type: single
+  question: En el diseño de la interacción móvil, ¿por qué el “contexto de uso” es considerado una de las mayores dificultades?
+  options:
+    - Porque los usuarios siempre utilizan las aplicaciones en el mismo lugar y de la misma forma.
+    - Porque los desarrolladores no tienen acceso a información sobre el contexto.
+    - Porque el diseño de la interfaz no puede adaptarse al contexto.
+    - Porque el entorno del usuario es cambiante y difícil de predecir.
+  correct:
+    - 3
+  explicacion: 'Tema 4 - Interacción móvil: el usuario puede utilizar el dispositivo en situaciones, lugares y condiciones muy variables.'
+- id: 2026_A_14
+  asignatura: te
+  type: single
+  question: 'Un “gemelo digital” (digital twin) se define como:'
+  options:
+    - Un modelo de simulación 3D estático de un objeto físico con datos virtuales.
+    - Un actor generado por ordenador para cine y videojuegos.
+    - Una réplica digital de un objeto o sistema físico que se actualiza con datos de sensores.
+    - Un perfil de usuario en una red social que imita a una persona real.
+  correct:
+    - 2
+  explicacion: 'Tema 7 - IoT y sistemas inteligentes: un gemelo digital se mantiene actualizado mediante datos procedentes del elemento físico.'
+- id: 2026_A_15
+  asignatura: te
+  type: single
+  question: ¿Por qué las metodologías ágiles como Scrum o Kanban son particularmente útiles en la gestión de proyectos de IoT?
+  options:
+    - Porque garantizan que el proyecto terminará antes de la fecha prevista.
+    - Porque eliminan la necesidad de tener un jefe de proyecto.
+    - Porque permiten adaptarse a requisitos cambiantes o poco definidos.
+    - Porque se centran exclusivamente en la fase de documentación.
+  correct:
+    - 2
+  explicacion: 'Temas 6 y 7 - IoT: las metodologías ágiles permiten iterar y adaptarse a requisitos que evolucionan durante el proyecto.'
+- id: 2026_A_16
+  asignatura: te
+  type: single
+  question: ¿Qué característica define a un Servicio Basado en Localización (LBS) orientado a personas?
+  options:
+    - La persona objeto de la localización debe controlar explícitamente cuándo se comparte su ubicación.
+    - El servicio se enfoca en la monitorización de activos de una empresa, como vehículos de flota.
+    - La localización se realiza sin la intervención ni el conocimiento del usuario.
+    - El servicio únicamente utiliza la información de la red del operador.
+  correct:
+    - 0
+  explicacion: 'Tema 3 - LBS: en los servicios orientados a personas, el usuario localizado debe conservar el control sobre la difusión de su posición.'
+- id: 2026_A_17
+  asignatura: te
+  type: single
+  question: Dentro de las tecnologías LPWAN, ¿cuál de las siguientes se clasifica como propietaria?
+  options:
+    - LTE-M.
+    - LoRa.
+    - NB-IoT.
+    - 4G.
+  correct:
+    - 1
+  explicacion: 'Tema 6 - Comunicaciones IoT: LoRa utiliza una modulación propietaria; LoRaWAN define el protocolo de red.'
+- id: 2026_A_18
+  asignatura: te
+  type: single
+  question: 'La principal diferencia técnica entre Fog Computing y Edge Computing radica en que:'
+  options:
+    - Fog Computing procesa en la nube y Edge en la red local.
+    - Edge utiliza 5G mientras que Fog utiliza exclusivamente redes WiFi.
+    - Edge Computing es una tecnología centralizada y Fog Computing es descentralizada.
+    - Fog Computing desplaza la inteligencia a la red local, mientras que Edge lo hace a los propios dispositivos.
+  correct:
+    - 3
+  explicacion: 'Tema 7 - Computación distribuida: Edge procesa en el dispositivo final, mientras que Fog utiliza nodos o gateways de la red local.'
+- id: 2026_A_19
+  asignatura: te
+  type: single
+  question: ¿Cuál de los siguientes es un Sistema Global de Navegación por Satélite (GNSS) desarrollado por la Unión Europea?
+  options:
+    - GPS.
+    - GLONASS.
+    - Galileo.
+    - BeiDou.
+  correct:
+    - 2
+  explicacion: 'Tema 3 - Geolocalización: Galileo es el sistema GNSS desarrollado por la Unión Europea.'
+- id: 2026_A_20
+  asignatura: te
+  type: single
+  question: 'Un sistema ADAS como la “asistencia para mantenerse en el carril” se considera un sistema:'
+  options:
+    - De información al conductor.
+    - Parcialmente autónomo.
+    - Altamente autónomo.
+    - Totalmente autónomo.
+  correct:
+    - 1
+  explicacion: 'Tema 9 - ADAS: la asistencia de mantenimiento de carril interviene en la conducción, pero sigue requiriendo supervisión humana.'
+- id: 2026_REP_001
+  asignatura: te
+  type: single
+  question: 'Los componentes que más impacto tienen en el rendimiento percibido de un móvil son:'
+  options:
+    - SoC y memoria RAM.
+    - La duración de la batería.
+    - La tecnología de la pantalla.
+    - Ninguna de las anteriores.
+  correct:
+    - 0
+  explicacion: Tema 1 - El SoC aporta la capacidad de procesamiento y la memoria RAM condiciona la fluidez y la multitarea.
+- id: 2026_REP_002
+  asignatura: te
+  type: single
+  question: 'Son sensores que pueden estar presentes en un móvil:'
+  options:
+    - Pluviómetro, para el caudal de agua de lluvia.
+    - Detector de radares de ondas milimétricas para evitar sanciones por exceso de velocidad.
+    - Sensores de tipo biométrico, que permiten, por ejemplo, el reconocimiento facial.
+    - En iPhone, el sensor iWealth para cobrar las apps a sus usuarios según su apariencia física.
+  correct:
+    - 2
+  explicacion: Tema 1 - Los móviles pueden incorporar sensores biométricos para reconocimiento facial, huella u otras funciones de identificación.
+- id: 2026_REP_003
+  asignatura: te
+  type: single
+  question: 'La pantalla de un dispositivo móvil:'
+  options:
+    - Su resolución llega a superar la capacidad perceptiva del ojo humano.
+    - Siempre es de tipo Súper AMOLED.
+    - Todas tienen la misma densidad de puntos por pulgada (ppi).
+    - Ninguna de las anteriores es cierta.
+  correct:
+    - 0
+  explicacion: Tema 1 - Algunas pantallas alcanzan densidades de píxeles superiores a la capacidad de discriminación visual en condiciones normales.
+- id: 2026_REP_004
+  asignatura: te
+  type: single
+  question: 'Una aplicación móvil nativa:'
+  options:
+    - Puede funcionar offline, sin necesidad de establecer una conexión móvil de datos.
+    - Puede acceder a distintos elementos hardware como las cámaras, los receptores de geolocalización GPS y otros sensores.
+    - Su rendimiento es el más alto de entre los distintos tipos de aplicaciones móviles.
+    - Todas las anteriores son correctas.
+  correct:
+    - 3
+  explicacion: Tema 2 - Las aplicaciones nativas ofrecen acceso al hardware, alto rendimiento y pueden implementar funcionamiento sin conexión.
+- id: 2026_REP_005
+  asignatura: te
+  type: single
+  question: 'Una de las grandes dificultades a la hora de crear una app satisfactoria para el usuario es:'
+  options:
+    - La enorme diversidad y variedad de dispositivos móviles.
+    - La necesidad de simular un iPhone cuando se tiene un Android.
+    - Que el usuario ya solo entiende la interfaz de WhatsApp y las apps deben ser lo más similares a dicha app.
+    - Todas las anteriores son correctas.
+  correct:
+    - 0
+  explicacion: Tema 2 - La fragmentación de tamaños, capacidades, sistemas y versiones complica el diseño y las pruebas.
+- id: 2026_REP_006
+  asignatura: te
+  type: single
+  question: 'Sobre las aplicaciones LBS orientadas a personas:'
+  options:
+    - El usuario no controla el servicio.
+    - El usuario objeto de la localización debe controlar siempre el servicio.
+    - La localización se utiliza únicamente para redes sociales.
+    - El servicio solo puede funcionar en interiores.
+  correct:
+    - 1
+  explicacion: Tema 3 - En los LBS orientados a personas, la persona localizada debe controlar cuándo se comparte su posición.
+- id: 2026_REP_007
+  asignatura: te
+  type: single
+  question: ¿Cuál de los siguientes métodos pertenece a la localización basada en red?
+  options:
+    - GPoA.
+    - ToA.
+    - PaoA.
+    - Ninguna de las anteriores.
+  correct:
+    - 1
+  explicacion: Tema 3 - Time of Arrival (ToA) es un método de posicionamiento que puede utilizar mediciones realizadas por la infraestructura de red.
+- id: 2026_REP_008
+  asignatura: te
+  type: single
+  question: 'Los servicios de carsharing o vehículos compartidos:'
+  options:
+    - Utilizan apps LBS orientadas a dispositivos.
+    - Utilizan apps LBS que no tienen en cuenta la ubicación del usuario que los solicita.
+    - Utilizan servicios de localización en interiores como tecnología predominante.
+    - No utilizan geolocalización.
+  correct:
+    - 0
+  explicacion: Tema 3 - El servicio localiza vehículos u otros activos, por lo que se clasifica como LBS orientado a dispositivos.
+- id: 2026_REP_009
+  asignatura: te
+  type: single
+  question: 'Una aplicación LBS reactiva:'
+  options:
+    - Es aquella que reacciona negativamente cuando obtiene datos de ubicación poco convincentes.
+    - Es aquella que está programada con la librería de código abierto React.
+    - Se caracteriza por la interacción necesaria entre usuario y servicio.
+    - Se activa siempre sin intervención del usuario.
+  correct:
+    - 2
+  explicacion: Tema 3 - En un servicio reactivo o pull, el usuario realiza una petición y el servicio responde.
+- id: 2026_REP_010
+  asignatura: te
+  type: single
+  question: 'En una aplicación LBS de tipo Push:'
+  options:
+    - La interacción entre el usuario y el servicio es asíncrona.
+    - No es posible la inicialización automática por determinados eventos.
+    - La interacción entre el usuario y el servicio es síncrona.
+    - No se utilizan datos de localización.
+  correct:
+    - 0
+  explicacion: Tema 3 - Los servicios push pueden iniciarse automáticamente ante eventos y enviar información de forma asíncrona.
+- id: 2026_REP_011
+  asignatura: te
+  type: single
+  question: 'Las tecnologías de localización basadas en red:'
+  options:
+    - Únicamente permiten localizar smartphones.
+    - Permiten localizar cualquier tipo de dispositivo móvil conectado a la red.
+    - Son aquellas que utilizan una red neuronal para mejorar la localización.
+    - Solo funcionan con receptores GNSS.
+  correct:
+    - 1
+  explicacion: Tema 3 - La infraestructura del operador puede estimar la posición de terminales conectados, no solo de smartphones.
+- id: 2026_REP_012
+  asignatura: te
+  type: single
+  question: 'El sistema Galileo es de gestión:'
+  options:
+    - Militar.
+    - Civil.
+    - Civil y militar.
+    - Privada.
+  correct:
+    - 1
+  explicacion: Tema 3 - Galileo es el sistema GNSS europeo diseñado bajo control civil.
+- id: 2026_REP_013
+  asignatura: te
+  type: single
+  question: 'La exactitud en GNSS:'
+  options:
+    - Es lo mismo que la precisión.
+    - Expresa una proximidad entre una ubicación real y una ubicación obtenida.
+    - No es cuantificable en el caso de dispositivos de tipo smartphone.
+    - Depende únicamente del tamaño de la pantalla.
+  correct:
+    - 1
+  explicacion: Tema 3 - La exactitud indica la cercanía del valor medido al valor verdadero; la precisión compara mediciones repetidas.
+- id: 2026_REP_014
+  asignatura: te
+  type: single
+  question: 'La tecnología de beacons:'
+  options:
+    - Únicamente puede funcionar con smartphones de Apple.
+    - Se puede utilizar para ofrecer información del entorno o contexto próximo.
+    - Es una tecnología aún no comercializada.
+    - Requiere siempre una conexión GNSS.
+  correct:
+    - 1
+  explicacion: Tema 3 - Los beacons BLE permiten detectar proximidad y ofrecer servicios contextuales en zonas cercanas.
+- id: 2026_REP_015
+  asignatura: te
+  type: single
+  question: 'La venta de un seguro de decesos mediante una llamada telefónica sigue una estrategia:'
+  options:
+    - Push.
+    - Pull.
+    - Ambas.
+    - Ninguna.
+  correct:
+    - 0
+  explicacion: Tema 3 - Push envía o impulsa la información hacia el usuario; pull parte de una búsqueda o demanda del usuario.
+- id: 2026_REP_016
+  asignatura: te
+  type: single
+  question: 'El anuncio del último smartphone de Apple sigue una estrategia:'
+  options:
+    - Push.
+    - Pull.
+    - Ambas.
+    - Ninguna.
+  correct:
+    - 1
+  explicacion: Tema 3 - Push envía o impulsa la información hacia el usuario; pull parte de una búsqueda o demanda del usuario.
+- id: 2026_REP_017
+  asignatura: te
+  type: single
+  question: 'El buscador Google sigue una estrategia:'
+  options:
+    - Push.
+    - Pull.
+    - Ambas.
+    - Ninguna.
+  correct:
+    - 1
+  explicacion: Tema 3 - Push envía o impulsa la información hacia el usuario; pull parte de una búsqueda o demanda del usuario.
+- id: 2026_REP_018
+  asignatura: te
+  type: single
+  question: 'Un supermercado que anuncia por megafonía una bajada de precio sigue una estrategia:'
+  options:
+    - Push.
+    - Pull.
+    - Ambas.
+    - Ninguna.
+  correct:
+    - 0
+  explicacion: Tema 3 - Push envía o impulsa la información hacia el usuario; pull parte de una búsqueda o demanda del usuario.
+- id: 2026_REP_019
+  asignatura: te
+  type: single
+  question: ¿Cuál es el factor más relevante del que depende el éxito de un servicio o producto?
+  options:
+    - El precio.
+    - Si es caro, la posibilidad de financiarlo a plazos.
+    - La satisfacción percibida por el usuario.
+    - Ninguna de las anteriores es correcta.
+  correct:
+    - 2
+  explicacion: Tema 4 - La aceptación de un producto depende en gran medida de la experiencia y satisfacción percibidas por sus usuarios.
+- id: 2026_REP_020
+  asignatura: te
+  type: single
+  question: ¿Cuál es la segunda etapa en el proceso de diseño centrado en el usuario (DCU)?
+  options:
+    - Definición del contexto de uso.
+    - Producción de soluciones de diseño.
+    - Evaluación.
+    - Ninguna de las anteriores.
+  correct:
+    - 0
+  explicacion: Tema 4 - Cuando se incluye la planificación como etapa inicial, la segunda actividad es comprender y definir el contexto de uso.
+- id: 2026_REP_021
+  asignatura: te
+  type: single
+  question: ¿Qué es la experiencia de usuario (UX)?
+  options:
+    - El diseño de los usuarios de tipo robot que integrarán una fábrica.
+    - Una filosofía que trata de posibilitar la creación de productos o servicios útiles, usables y deseables.
+    - Una filosofía de ordenación de interfaces basada en el Feng-shui.
+    - Una experiencia de marketing hipnótico basada en un logotipo.
+  correct:
+    - 1
+  explicacion: Tema 4 - La UX busca que los productos sean útiles, usables y deseables para las personas.
+- id: 2026_REP_022
+  asignatura: te
+  type: single
+  question: ¿De qué forma se abrevian como acrónimos “experiencia de usuario” y “diseño centrado en el usuario”?
+  options:
+    - UCI y MUX.
+    - UX y DCU.
+    - UX y DCEU.
+    - Ninguna de las anteriores es correcta.
+  correct:
+    - 1
+  explicacion: Tema 4 - Experiencia de Usuario se abrevia UX y Diseño Centrado en el Usuario, DCU.
+- id: 2026_REP_023
+  asignatura: te
+  type: single
+  question: 'Son herramientas válidas para obtener información acerca de los usuarios:'
+  options:
+    - Card sorting.
+    - Entrevistas a los usuarios.
+    - Encuestas a los usuarios.
+    - Todas las anteriores son correctas.
+  correct:
+    - 3
+  explicacion: Tema 4 - Card sorting, entrevistas y encuestas son técnicas válidas de investigación de usuarios.
+- id: 2026_REP_024
+  asignatura: te
+  type: single
+  question: ¿Qué se hace en la etapa de investigación del diseño de la experiencia de usuario?
+  options:
+    - Se obtiene y recopila información sobre los usuarios potenciales para comprender sus necesidades y expectativas.
+    - Se publica la información personal de los usuarios en foros de Internet.
+    - Se investigan antecedentes penales para excluir usuarios.
+    - Todas las anteriores son correctas.
+  correct:
+    - 0
+  explicacion: Tema 4 - La investigación busca conocer a los usuarios, su contexto, necesidades, expectativas y comportamientos.
+- id: 2026_REP_025
+  asignatura: te
+  type: single
+  question: ¿Qué métodos se usan en la etapa de análisis en el diseño de la UX?
+  options:
+    - Blueprints y card sorting.
+    - Blueprints y Customer Journey Mapping.
+    - Prototipado.
+    - Ninguna de las respuestas es correcta.
+  correct:
+    - 1
+  explicacion: Tema 4 - Los blueprints y los mapas de experiencia ayudan a analizar procesos, puntos de contacto y recorrido del usuario.
+- id: 2026_REP_026
+  asignatura: te
+  type: single
+  question: 'La realidad virtual:'
+  options:
+    - No requiere gafas.
+    - Es parcialmente inmersiva.
+    - Es totalmente inmersiva.
+    - Ninguna de las anteriores es cierta.
+  correct:
+    - 2
+  explicacion: Tema 5 - La realidad virtual sustituye el entorno físico por uno simulado e inmersivo.
+- id: 2026_REP_027
+  asignatura: te
+  type: single
+  question: 'La virtualidad aumentada:'
+  options:
+    - Ofrece mundos virtuales en los que se integran objetos de la realidad.
+    - Es sinónimo de realidad aumentada.
+    - Es realidad virtual usada para ver objetos lejanos como próximos.
+    - Todas las anteriores son ciertas.
+  correct:
+    - 0
+  explicacion: Tema 5 - En la virtualidad aumentada predomina el entorno virtual, al que se incorporan elementos procedentes del mundo real.
+- id: 2026_REP_028
+  asignatura: te
+  type: single
+  question: 'La realidad extendida:'
+  options:
+    - Engloba la realidad virtual, la realidad aumentada y la virtualidad aumentada.
+    - Es la versión 2.0 de la realidad virtual.
+    - Es una partida extra de pago en un juego de realidad virtual.
+    - Todas las anteriores son ciertas.
+  correct:
+    - 0
+  explicacion: Tema 5 - La realidad extendida es el concepto paraguas que agrupa distintas tecnologías del continuo realidad-virtualidad.
+- id: 2026_REP_029
+  asignatura: te
+  type: single
+  question: 'En IoT los objetos interactúan mediante:'
+  options:
+    - Brazos robóticos.
+    - Contenedores.
+    - Servicios.
+    - Ninguna de las anteriores es cierta.
+  correct:
+    - 2
+  explicacion: Tema 6 - Los objetos IoT exponen o consumen servicios y acciones para intercambiar información e interactuar.
+- id: 2026_REP_030
+  asignatura: te
+  type: single
+  question: 'La inteligencia de un objeto IoT puede ser de tipo:'
+  options:
+    - Manejo de información.
+    - Notificación.
+    - Toma de decisiones.
+    - Todas las anteriores son ciertas.
+  correct:
+    - 3
+  explicacion: Tema 6 - Los objetos pueden manejar información, notificar eventos y alcanzar niveles de toma autónoma de decisiones.
+- id: 2026_REP_031
+  asignatura: te
+  type: single
+  question: 'Para crear dispositivos IoT propios se pueden usar placas:'
+  options:
+    - Arduino.
+    - Raspberry Pi.
+    - BeagleBone.
+    - Todas las anteriores son ciertas.
+  correct:
+    - 3
+  explicacion: Tema 6 - Arduino, Raspberry Pi y BeagleBone son plataformas habituales para prototipar soluciones IoT.
+- id: 2026_REP_032
+  asignatura: te
+  type: single
+  question: 'Una de las principales plataformas para la recogida de datos y analítica es:'
+  options:
+    - GoodThings.
+    - DumbObjects.
+    - TalkingObject.
+    - Ninguna de las anteriores es cierta.
+  correct:
+    - 3
+  explicacion: Tema 6 - La plataforma estudiada es ThingSpeak, que no aparece entre las opciones.
+- id: 2026_REP_033
+  asignatura: te
+  type: single
+  question: 'La computación en la niebla (fog computing):'
+  options:
+    - Contempla los problemas de usar computadores en entornos con niebla.
+    - Es idéntica a la computación en el extremo y son sinónimos.
+    - Desplaza el procesamiento de los datos a servidores o nodos de la red local.
+    - Ninguna de las anteriores es cierta.
+  correct:
+    - 2
+  explicacion: Tema 7 - Fog computing sitúa capacidad de procesamiento en gateways y nodos intermedios cercanos a los dispositivos.
+- id: 2026_REP_034
+  asignatura: te
+  type: single
+  question: 'En una ciudad inteligente o smart city:'
+  options:
+    - Se utilizan tecnologías diversas para mejorar la calidad de vida.
+    - Los sistemas de sensorización pueden comprometer la privacidad.
+    - Se mejora la eficiencia en aspectos como energía o residuos.
+    - Todas las anteriores son ciertas.
+  correct:
+    - 3
+  explicacion: Tema 7 - Las smart cities buscan eficiencia y calidad de vida, pero plantean riesgos de privacidad y seguridad.
+- id: 2026_REP_035
+  asignatura: te
+  type: single
+  question: ¿Qué afirmaciones son correctas en relación con un proyecto?
+  options:
+    - 'A y C: es un esfuerzo temporal y pretende crear un producto o servicio único.'
+    - 'A y B: es temporal e incluye el mantenimiento ordinario del producto.'
+    - 'B y D: incluye mantenimiento y no considera interesados.'
+    - 'C y D: crea un resultado único y no considera interesados.'
+  correct:
+    - 0
+  explicacion: Tema 7 - Un proyecto es un esfuerzo temporal destinado a crear un producto, servicio o resultado único; el mantenimiento continuo pertenece a operaciones.
+- id: 2026_REP_036
+  asignatura: te
+  type: single
+  question: 'Los bloques de una cadena en blockchain:'
+  options:
+    - Se almacenan en una única base de datos centralizada.
+    - Se almacenan en las bases de datos de los bancos centrales europeos.
+    - Se distribuyen en una red de nodos P2P.
+    - Ninguna de las anteriores es cierta.
+  correct:
+    - 2
+  explicacion: Tema 8 - Las cadenas públicas distribuyen copias del registro entre nodos de una red entre iguales.
+- id: 2026_REP_037
+  asignatura: te
+  type: single
+  question: 'Son DLT sin permisos:'
+  options:
+    - Ethereum y Bitcoin.
+    - Ethereum e Hyperledger.
+    - Ethereum y MegaBitCoin 2.0.
+    - Ninguna de las anteriores es cierta.
+  correct:
+    - 0
+  explicacion: Tema 8 - Bitcoin y Ethereum son redes públicas sin permisos; Hyperledger se orienta a redes con permisos.
+- id: 2026_REP_038
+  asignatura: te
+  type: single
+  question: 'En el contexto de Bitcoin, un minero es:'
+  options:
+    - Una persona que ejecuta un programa en todos los servidores de Internet.
+    - Una persona que ejecuta un programa en su equipo y ayuda a verificar transacciones e incluirlas en un registro inalterable.
+    - Una persona que hackea servidores para obtener beneficios.
+    - Ninguna de las anteriores es cierta.
+  correct:
+    - 1
+  explicacion: Tema 8 - Los mineros validan transacciones y compiten para incorporar bloques mediante el mecanismo de consenso.
+- id: 2026_REP_039
+  asignatura: te
+  type: single
+  question: 'ADAS es:'
+  options:
+    - Un lenguaje de programación exclusivo para vehículos autónomos.
+    - Un conjunto de Sistemas Avanzados de Asistencia al Conductor.
+    - Un lenguaje para modelar ruedas.
+    - Ninguna de las anteriores es cierta.
+  correct:
+    - 1
+  explicacion: Tema 9 - ADAS significa Advanced Driver Assistance Systems.
+- id: 2026_REP_040
+  asignatura: te
+  type: single
+  question: 'Las tecnologías ADAS se pueden clasificar en:'
+  options:
+    - Sistemas de información al conductor.
+    - Sistemas parcialmente autónomos.
+    - Sistemas altamente autónomos.
+    - Todas las anteriores son ciertas.
+  correct:
+    - 3
+  explicacion: Tema 9 - La clasificación del temario incluye sistemas informativos, parcialmente autónomos y altamente autónomos.
+- id: 2026_REP_041
+  asignatura: te
+  type: single
+  question: 'Entre los principales inconvenientes de los sistemas electrónicos embarcados en vehículos autónomos se encuentran:'
+  options:
+    - El espacio que ocupan y su coste actual.
+    - El consumo eléctrico obliga siempre a usar al menos tres baterías adicionales.
+    - No son interoperables con dispositivos de Apple.
+    - Todas las anteriores son ciertas.
+  correct:
+    - 0
+  explicacion: Tema 9 - El volumen, integración y coste de sensores y unidades de procesamiento siguen siendo inconvenientes relevantes.
+- id: 2026_REP_042
+  asignatura: te
+  type: single
+  question: 'Son sistemas ADAS de información y aviso:'
+  options:
+    - Cámaras laterales y traseras con pantalla para el conductor.
+    - Detección y reconocimiento de señales de tráfico.
+    - Imagen de 360 grados del entorno del vehículo.
+    - Todas las anteriores son ciertas.
+  correct:
+    - 3
+  explicacion: Tema 9 - Estas funciones informan o avisan al conductor sin asumir por completo la conducción.
+- id: 2026_REP_043
+  asignatura: te
+  type: single
+  question: 'La Ley de Moore:'
+  options:
+    - Solo sigue vigente en ordenadores de Apple.
+    - Hasta 2015 era bastante fiable.
+    - Indica que siempre es preferible esperar dos años para comprar un ordenador.
+    - Ninguna de las anteriores es cierta.
+  correct:
+    - 1
+  explicacion: Tema 10 - La evolución de la integración siguió durante décadas una tendencia cercana a la Ley de Moore, que comenzó a ralentizarse alrededor de 2015.
+- id: 2026_REP_044
+  asignatura: te
+  type: single
+  question: 'Al reducir el tamaño de los transistores:'
+  options:
+    - La densidad de transistores en un procesador es más alta.
+    - Baja el consumo del chip.
+    - Se pueden incrementar las frecuencias de trabajo.
+    - Todas las anteriores son ciertas.
+  correct:
+    - 3
+  explicacion: Tema 10 - La miniaturización permite mayor densidad, menor consumo y potencialmente mayores frecuencias, aunque aparecen límites físicos.
+- id: 2026_REP_045
+  asignatura: te
+  type: single
+  question: 'Un qubit es:'
+  options:
+    - La unidad de información que maneja un ordenador cuántico.
+    - Un bit cúbico que maneja el triple de información.
+    - Un bloque de hielo para refrigerar un ordenador cuántico.
+    - Un dispositivo con exactamente 17 estados.
+  correct:
+    - 0
+  explicacion: Tema 10 - El qubit es la unidad básica de información cuántica.
+- id: 2026_REP_046
+  asignatura: te
+  type: single
+  question: 'Los dos principios más importantes usados en un computador cuántico son:'
+  options:
+    - Superposición y entrelazamiento.
+    - Suposición y adivinación.
+    - Suposición y entrelazamiento.
+    - Superposición y entretenimiento.
+  correct:
+    - 0
+  explicacion: Tema 10 - La computación cuántica se apoya especialmente en superposición y entrelazamiento.
+- id: 2026_REP_047
+  asignatura: te
+  type: single
+  question: ¿Qué fase del método científico integra el análisis de datos y la obtención de resultados?
+  options:
+    - Observación.
+    - Formulación de hipótesis.
+    - Experimentación.
+    - Conclusiones.
+  correct:
+    - 2
+  explicacion: Tema 10 - En la experimentación se recogen y analizan datos para obtener resultados que después se interpretan en las conclusiones.
+- id: 2026_REP_048
+  asignatura: te
+  type: single
+  question: ¿Cómo sería la referencia en APA para el libro “Redes de computadoras”, de Andrew S. Tanenbaum, Pearson Educación, 2003?
+  options:
+    - TANENBAUM, Andrew S. Redes de computadoras. Pearson educación, 2003.
+    - Tanenbaum, Andrew S. Redes de computadoras. Pearson educación, 2003.
+    - Tanenbaum, A. S. (2003). Redes de computadoras. Pearson Educación.
+    - Ninguna de las anteriores es cierta.
+  correct:
+    - 2
+  explicacion: Tema 10 - En APA se utiliza apellido, iniciales, año entre paréntesis, título y editorial.
+- id: 2026_REP_049
+  asignatura: te
+  type: single
+  question: 'A la hora de realizar un trabajo científico, siempre debemos comenzar buscando documentación previa sobre el tema:'
+  options:
+    - Falso, porque algunos temas son absolutamente inéditos.
+    - Falso, porque la búsqueda documental es opcional.
+    - Cierto, únicamente porque lo exigen las revistas.
+    - Cierto, porque hay que presentar el conocimiento aceptado, relacionarlo con el problema y justificar la aportación.
+  correct:
+    - 3
+  explicacion: Tema 10 - La revisión del estado del arte permite situar la investigación y explicar su aportación respecto al conocimiento existente.
+- id: 2026_REP_050
+  asignatura: te
+  type: single
+  question: 'Solemos emplear gestores bibliográficos para:'
+  options:
+    - Organizar referencias bibliográficas.
+    - Buscar publicaciones científicas.
+    - Obtener formatos adecuados para citas y bibliografías.
+    - Todas las anteriores.
+  correct:
+    - 3
+  explicacion: Tema 10 - Los gestores ayudan a localizar, organizar, citar y formatear referencias.
+- id: 2026_REP_051
+  asignatura: te
+  type: single
+  question: 'La primera parte de un artículo científico —introducción, motivación y estado del arte— va de:'
+  options:
+    - General a particular.
+    - Particular a general.
+    - Fin a inicio.
+    - Ninguna de las anteriores.
+  correct:
+    - 0
+  explicacion: Tema 10 - La introducción contextualiza el área general y va acotando hasta el problema y la aportación concreta.
+- id: 2026_REP_052
+  asignatura: te
+  type: single
+  question: ¿Cuál de las siguientes palabras clave no está formulada correctamente?
+  options:
+    - Metodología.
+    - Inteligencia artificial.
+    - Las redes de ordenadores.
+    - Ninguna de las anteriores.
+  correct:
+    - 2
+  explicacion: Tema 10 - Las palabras clave deben ser términos concisos; normalmente se evitan artículos como “las”.
+- id: 2026_REP_053
+  asignatura: te
+  type: single
+  question: 'El capítulo inicial de un artículo científico:'
+  options:
+    - Suele incluir una introducción al tema.
+    - Suele explicar el enfoque del trabajo.
+    - Suele indicar al final la estructura del artículo.
+    - Todas las anteriores.
+  correct:
+    - 3
+  explicacion: Tema 10 - La introducción contextualiza, presenta el enfoque y suele anticipar la organización del artículo.
+- id: 2026_REP_054
+  asignatura: te
+  type: single
+  question: 'Los índices de impacto de una revista:'
+  options:
+    - Son indicadores sin control ni estandarización.
+    - Indican la popularidad de un científico.
+    - Son creados únicamente por universidades para promocionar a sus científicos.
+    - Ninguna de las anteriores.
+  correct:
+    - 3
+  explicacion: Tema 10 - Los índices de impacto son métricas normalizadas de influencia de revistas basadas principalmente en citas.
+- id: 2026_REP_055
+  asignatura: te
+  type: single
+  question: 'Para un científico, publicar es:'
+  options:
+    - Algo opcional realizado solo por ego.
+    - Una forma de compartir conocimiento con la comunidad científica y con la sociedad.
+    - Solo un paso previo para patentar resultados.
+    - Algo simple y trivial que no requiere tiempo.
+  correct:
+    - 1
+  explicacion: Tema 10 - La publicación permite comunicar, contrastar y hacer reutilizable el conocimiento científico.
+- id: 2026_REP_056
+  asignatura: te
+  type: single
+  question: 'Blockchain es un tipo de:'
+  options:
+    - ADT.
+    - DLT.
+    - DFT.
+    - AFT.
+  correct:
+    - 1
+  explicacion: Tema 8 - Blockchain es una tecnología de registro distribuido o Distributed Ledger Technology.
+- id: 2026_REP_057
+  asignatura: te
+  type: single
+  question: 'El ejemplo más conocido de una cadena de bloques es:'
+  options:
+    - Bitcoin.
+    - Bluetooth.
+    - Galileo.
+    - Scrum.
+  correct:
+    - 0
+  explicacion: Tema 8 - Bitcoin es la aplicación más conocida y la primera de gran difusión basada en blockchain.
+- id: 2026_REP_058
+  asignatura: te
+  type: single
+  question: 'Hyperledger:'
+  options:
+    - Es un tipo de Bitcoin.
+    - Es un proyecto de la Linux Foundation.
+    - Es una DLT sin permisos.
+    - Es una iniciativa de Oracle Foundation.
+  correct:
+    - 1
+  explicacion: Tema 8 - Hyperledger agrupa proyectos de blockchain empresarial impulsados por la Linux Foundation.
+- id: 2026_REP_059
+  asignatura: te
+  type: single
+  question: ¿Qué afirmaciones son correctas sobre los smart contracts o contratos inteligentes?
+  options:
+    - 'Solo A: encapsulan exclusivamente datos monetarios.'
+    - 'Solo B: son utilizados de forma nativa por Bitcoin para cualquier lógica.'
+    - 'C y D: se ejecutan sobre una cadena de bloques y Ethereum utiliza Solidity para programarlos.'
+    - Ninguna de las anteriores.
+  correct:
+    - 2
+  explicacion: Tema 8 - Los contratos inteligentes son programas ejecutables en blockchain; Solidity es el lenguaje más conocido de Ethereum.
+- id: 2026_REP_060
+  asignatura: te
+  type: single
+  question: 'La persona que ejecuta un programa para verificar transacciones de Bitcoin se denomina:'
+  options:
+    - Minero.
+    - Validador bancario.
+    - Broker.
+    - Notario digital.
+  correct:
+    - 0
+  explicacion: Tema 8 - En Bitcoin, los mineros validan transacciones y proponen nuevos bloques mediante prueba de trabajo.
+- id: 2026_REP_061
+  asignatura: te
+  type: single
+  question: 'La estructura de datos patentada en 1979 y utilizada por Bitcoin se denomina:'
+  options:
+    - Árbol de Wang.
+    - Árbol de Merkle.
+    - Árbol de blockchain.
+    - Árbol de integridad.
+  correct:
+    - 1
+  explicacion: Tema 8 - Los árboles de Merkle permiten resumir y verificar eficientemente el conjunto de transacciones de un bloque.
+- id: 2026_REP_062
+  asignatura: te
+  type: single
+  question: 'Los monederos más usados por su sencillez y funcionalidad son los:'
+  options:
+    - Ligeros.
+    - Templados.
+    - Calientes.
+    - Fríos.
+  correct:
+    - 0
+  explicacion: Tema 8 - Los monederos calientes están conectados y son cómodos para el uso cotidiano, aunque ofrecen menor aislamiento que los fríos.
+- id: 2026_REP_063
+  asignatura: te
+  type: single
+  question: 'Los monederos que permiten firmar de forma segura sin conexión en el momento de la firma se denominan:'
+  options:
+    - Calientes.
+    - Fríos.
+    - Ligeros.
+    - Multifirma.
+  correct:
+    - 1
+  explicacion: Tema 8 - Los monederos fríos mantienen las claves privadas fuera de línea y permiten firmar sin exponerlas a un equipo conectado.
+- id: 2026_REP_064
+  asignatura: te
+  type: single
+  question: 'Las casas de cambio o exchanges permiten:'
+  options:
+    - Solo comprar criptomonedas.
+    - Lavar dinero de actividades ilícitas.
+    - Pedir comida a domicilio.
+    - Comprar y vender criptomonedas.
+  correct:
+    - 3
+  explicacion: Tema 8 - Los exchanges permiten intercambiar dinero fiduciario y diferentes criptoactivos.
+- id: 2026_REP_065
+  asignatura: te
+  type: single
+  question: 'Las casas de cambio implementan para aumentar la seguridad las llamadas direcciones:'
+  options:
+    - Temporales.
+    - Multifirma.
+    - Anónimas.
+    - Locales.
+  correct:
+    - 1
+  explicacion: Tema 8 - Una dirección multifirma exige varias firmas autorizadas para validar una operación.
+- id: 2026_REP_066
+  asignatura: te
+  type: single
+  question: ¿Cuál de los siguientes GNSS no existe?
+  options:
+    - ASP.
+    - GPS.
+    - Galileo.
+    - BeiDou.
+  correct:
+    - 0
+  explicacion: Tema 3 - GPS, Galileo y BeiDou son sistemas GNSS reales; ASP no lo es.
+- id: 2026_REP_067
+  asignatura: te
+  type: single
+  question: Dentro de las comunicaciones V2X, ¿qué tipo de interacción describe el término “V2P”?
+  options:
+    - La comunicación entre dos vehículos.
+    - La comunicación entre el vehículo y la infraestructura vial.
+    - La comunicación interna entre los sensores del propio vehículo.
+    - La comunicación del vehículo con peatones.
+  correct:
+    - 3
+  explicacion: Repaso Test Examen 2 - V2P significa Vehicle-to-Pedestrian.
+- id: 2026_REP_068
+  asignatura: te
+  type: single
+  question: 'El fenómeno cuántico que permite vincular las propiedades de dos o más cúbits se denomina:'
+  options:
+    - Entrelazamiento.
+    - Condensación.
+    - Tunelización.
+    - Superposición.
+  correct:
+    - 0
+  explicacion: Repaso Test Examen 2 - El entrelazamiento correlaciona propiedades de varios cúbits.
+- id: 2026_REP_069
+  asignatura: te
+  type: single
+  question: ¿Qué caracteriza fundamentalmente a una aplicación móvil híbrida?
+  options:
+    - Es una aplicación web que se ejecuta exclusivamente en el navegador.
+    - Combina tecnologías web dentro de un contenedor nativo.
+    - Es desarrollada con el lenguaje nativo de cada plataforma.
+    - Requiere que el usuario tenga dos dispositivos.
+  correct:
+    - 1
+  explicacion: Repaso Test Examen 2 - Una app híbrida reutiliza HTML, CSS y JavaScript dentro de una envoltura nativa.
+- id: 2026_REP_070
+  asignatura: te
+  type: single
+  question: ¿Qué técnicas se pueden utilizar para conocer las necesidades del usuario?
+  options:
+    - Encuestas y entrevistas.
+    - Card sorting.
+    - Aproximación etnográfica.
+    - Todas las anteriores.
+  correct:
+    - 3
+  explicacion: Repaso Test Examen 2 - Todas son técnicas válidas para investigar necesidades y modelos mentales.
+- id: 2026_REP_071
+  asignatura: te
+  type: single
+  question: ¿Qué significa LPWAN en el contexto de IoT?
+  options:
+    - Large Protocol Wide Area Network.
+    - Local Private Wireless Access Network.
+    - Low Power Wide Area Network.
+    - Long Performance Wireless Area Network.
+  correct:
+    - 2
+  explicacion: Repaso Test Examen 2 - LPWAN designa redes de gran cobertura, bajo consumo y bajo caudal de datos.
+- id: 2026_REP_072
+  asignatura: te
+  type: single
+  question: ¿Qué tipo de ciudades utilizan tecnologías IoT y de sensorización para gestionar servicios de forma centralizada?
+  options:
+    - Ciudades tradicionales.
+    - Ciudades digitales.
+    - Ciudades inteligentes.
+    - Ciudades tecnológicas.
+  correct:
+    - 2
+  explicacion: Repaso Test Examen 2 - Las smart cities emplean sensores y plataformas para gestionar servicios urbanos.
+- id: 2026_REP_073
+  asignatura: te
+  type: single
+  question: ¿Cuál de los siguientes es un paso del método científico?
+  options:
+    - Creación.
+    - Inducción.
+    - Hipótesis.
+    - Fin.
+  correct:
+    - 2
+  explicacion: Repaso Test Examen 2 - La formulación de hipótesis es una etapa esencial del método científico.
+- id: kahoot_01
+  asignatura: te
+  type: single
+  question: Según el método científico, ¿cuál es uno de los pasos iniciales y fundamentales antes de proponer una nueva hipótesis?
+  options:
+    - Construir el prototipo final del producto o solución
+    - Realizar una revisión exhaustiva de la literatura existente
+    - Publicar los resultados esperados en un blog personal
+    - d. Patentar la idea para asegurar su explotación comercial
+  correct:
+    - 1
+- id: kahoot_03
+  asignatura: te
+  type: single
+  question: 'El diseño centrado en el usuario pretende:'
+  options:
+    - Aumentar la velocidad de las aplicaciones
+    - Modelar las aplicaciones de manera compleja
+    - Satisfacer las necesidades concretas de los usuarios
+    - Reducir los tiempos de espera
+  correct:
+    - 2
+- id: kahoot_04
+  asignatura: te
+  type: single
+  question: La realidad aumentada visualiza:​
+  options:
+    - El mundo real
+    - Un escenario digitalizado​
+    - Un escenario simulado
+    - Una recreación del mundo real​
+  correct:
+    - 0
+- id: kahoot_05
+  asignatura: te
+  type: single
+  question: ¿Cuál es una debilidad significativa del modelo de desarrollo de aplicaciones nativas?
+  options:
+    - La imposibilidad de acceder a los sensores del dispositivo
+    - La baja calidad gráfica y el rendimiento deficiente
+    - El mayor coste de desarrollo y mantenimiento para múltiples plataformas
+    - La dificultad para ser descubiertas y descargadas por los usuarios
+  correct:
+    - 2
+- id: kahoot_06
+  asignatura: te
+  type: single
+  question: ¿Qué característica de la cámara permite obtener fotos de alta calidad en paisajes y espacios abiertos?​
+  options:
+    - Zoom óptico
+    - Modo HDR​
+    - Geotagging
+    - Reconocimiento de caras​
+  correct:
+    - 1
+- id: kahoot_07
+  asignatura: te
+  type: single
+  question: ¿Cómo se denominan comunicaciones móviles de área extensa inalámbricas?​
+  options:
+    - NFC
+    - WPAN
+    - WLAN
+    - WWAN
+  correct:
+    - 3
+- id: kahoot_08
+  asignatura: te
+  type: single
+  question: ¿Qué es Android One?
+  options:
+    - Una variante de Android diseñada para dispositivos de gama media.
+    - Una variante de Android que admite personalizaciones de fabricantes.​
+    - Una variante de Android específicamente diseñada para equipos modestos.​
+    - La versión clásica de Android que admite personalizaciones fuertes
+  correct:
+    - 0
+- id: kahoot_09
+  asignatura: te
+  type: single
+  question: ¿Qué elementos se suelen utilizar en las aplicaciones web para móviles?​
+  options:
+    - Java, JavaScript y XML​
+    - HTML, Java y PHP​
+    - HTML, CSS y JavaScript​
+    - CSS, JavaScript y Python​
+  correct:
+    - 2
+- id: kahoot_10
+  asignatura: te
+  type: single
+  question: En el contexto de las comunicaciones V2X (Vehicle-to-Everything), ¿a qué tipo de interacción se refiere la sigla “V2I”?
+  options:
+    - Comunicación entre dos vehículos para evitar colisiones.
+    - Comunicación entre un vehículo y el smartphone de un peatón.
+    - Comunicación entre un vehículo y la infraestructura vial.
+    - Comunicación entre los sistemas internos del propio vehículo.
+  correct:
+    - 2
+- id: kahoot_11
+  asignatura: te
+  type: single
+  question: ¿Qué es el Time To First Fix (TTFF) en los sistemas GNSS?​
+  options:
+    - Tiempo máximo permitido para utilizar un dispositivo GNSS
+    - Tiempo necesario para obtener la primera posición en un dispositivo GNSS​
+    - Tiempo necesario para actualizar la información de posicionamiento
+    - Tiempo requerido para establecer una conexión con la red GNSS
+  correct:
+    - 1
+- id: kahoot_12
+  asignatura: te
+  type: single
+  question: ¿Cuál de los siguientes es uno de los componentes de la experiencia de usuario (UX)?​
+  options:
+    - Compatibilidad
+    - Accesibilidad
+    - Usabilidad
+    - Todas las anteriores.
+  correct:
+    - 2
+- id: kahoot_13
+  asignatura: te
+  type: single
+  question: ¿En qué tecnología se superponen gráficos o elementos virtuales al mundo real?​
+  options:
+    - Realidad virtual
+    - Realidad mixta
+    - Realidad aumentada
+    - Realidad extendida
+  correct:
+    - 2
+- id: kahoot_14
+  asignatura: te
+  type: single
+  question: ¿Qué es un requisito esencial para poder crear y mantener un Gemelo Digital (Digital Twin)?
+  options:
+    - Debe basarse exclusivamente en modelos teóricos y simulaciones.
+    - Debe recibir datos en tiempo real provenientes de su homólogo físico.
+    - Solo puede representar objetos estáticos, pero no procesos dinámicos.
+    - Opera de forma independiente y no requiere que exista un objeto físico.
+  correct:
+    - 1
+- id: kahoot_15
+  asignatura: te
+  type: single
+  question: ¿Qué nivel de inteligencia de un objeto IoT se caracteriza por su capacidad de autoadministración?
+  options:
+    - Manejo de información
+    - Procesamiento de datos simple
+    - Notificación de eventos
+    - Toma de decisiones
+  correct:
+    - 3
+- id: kahoot_16
+  asignatura: te
+  type: single
+  question: ¿Cuál de las siguientes NO es una tecnología de comunicación LPWAN?
+  options:
+    - NB-IoT
+    - LoRa
+    - 4G (LTE estándar)
+    - Sigfox
+  correct:
+    - 2
+- id: kahoot_17
+  asignatura: te
+  type: single
+  question: ¿Qué diferencia a una red Blockchain “sin permisos” como Bitcoin de una “con permisos” como Hyperledger?
+  options:
+    - Las redes sin permisos son más rápidas que las redes con permisos
+    - En una red sin permisos, cualquier nodo puede unirse
+    - Solo las redes con permisos utilizan criptografía
+    - Las redes sin permisos no tienen una criptomoneda nativa
+  correct:
+    - 1
+- id: kahoot_18
+  asignatura: te
+  type: single
+  question: 'El proyecto ORCID tiene como objetivo:'
+  options:
+    - Financiar proyectos de investigación en el área de la biotecnología
+    - Proporcionar un identificador único y persistente a los investigadores
+    - Publicar una revista científica de acceso abierto
+    - Organizar congresos internacionales sobre ética en la ciencia
+  correct:
+    - 1
+- id: kahoot_19
+  asignatura: te
+  type: single
+  question: ¿En qué consiste el principio de entrelazamiento cuántico?
+  options:
+    - En que los qubits se enredan físicamente unos con otros, formando una malla
+    - En un método para enfriar los ordenadores cuánticos
+    - En vincular las propiedades de dos o más pares de cúbits
+    - En una técnica para programar algoritmos cuánticos de forma secuencial
+  correct:
+    - 2
+- id: kahoot_20
+  asignatura: te
+  type: single
+  question: La criptografía de curva elíptica es útil en Bitcoin porque
+  options:
+    - Generación de claves más cortas con una seguridad equivalente a claves RSA
+    - Es el único tipo de criptografía resistente a ordenadores cuánticos
+    - En un método para enfriar los ordenadores cuánticos
+    - Es un sistema que no requiere de clave pública, solo de clave privada
+  correct:
+    - 0
+- id: 2026_0630_01
+  asignatura: te
+  type: single
+  question: Dentro de los tipos de aplicaciones móviles, ¿cuál se caracteriza por ser desarrollada con tecnologías web (HTML, CSS, JavaScript) y encapsulada en un contenedor nativo para ser distribuida en tiendas de aplicaciones?
+  options:
+    - Aplicación nativa.
+    - Aplicación web móvil.
+    - Aplicación híbrida.
+    - Aplicación Web Embedded
+  correct:
+    - 2
+- id: 2026_0630_03
+  asignatura: te
+  type: single
+  question: ¿Cuál es uno de los principales inconvenientes de la localización basada en sistemas GNSS/GPS en un smartphone sin asistencia?
+  options:
+    - Su bajo nivel de exactitud, con errores de varios kilómetros.
+    - El alto tiempo para obtener la primera posición (TTFF).
+    - La necesidad de pagar una suscripción mensual para su uso.
+    - Su funcionamiento exclusivo en interiores.
+  correct:
+    - 1
+- id: 2026_0630_05
+  asignatura: te
+  type: single
+  question: 'Para poder generar y mantener actualizado un gemelo digital, es una condición indispensable:'
+  options:
+    - Disponer de un modelo de simulación ideal sin datos del mundo real.
+    - Contar con un equipo de diseñadores gráficos altamente cualificados.
+    - Utilizar exclusivamente software de código abierto para su creación.
+    - Disponer de un modelo real a partir del cual obtener los datos
+  correct:
+    - 3
+- id: 2026_0630_06
+  asignatura: te
+  type: single
+  question: 'Hyperledger es un ejemplo de una DLT “con permisos”, lo que implica que:'
+  options:
+    - cualquiera puede unirse a la red sin restricciones.
+    - el acceso y uso de la red están controlados por una organización o propietario.
+    - es obligatorio pagar una tarifa para poder realizar transacciones.
+    - todas las transacciones son anónimas por defecto.
+  correct:
+    - 1
+- id: 2026_0630_07
+  asignatura: te
+  type: single
+  question: ¿Qué representan los Sistemas Avanzados de Asistencia al Conductor (ADAS)?
+  options:
+    - Tecnologías diseñadas para incrementar la seguridad y asistir al conductor, siendo la base para la conducción autónoma.
+    - Sistemas de entretenimiento a bordo del vehículo.
+    - Aplicaciones móviles para controlar remotamente el vehículo.
+    - El sistema de navegación GPS integrado de fábrica.
+  correct:
+    - 0
+- id: 2026_0630_08
+  asignatura: te
+  type: single
+  question: Dentro del “Continuum de la realidad-virtualidad” de Paul Milgram, ¿qué describe el concepto de “Virtualidad Aumentada” (AV)?
+  options:
+    - Un sinónimo de Realidad Aumentada, donde se superponen gráficos al mundo real.
+    - Una experiencia totalmente generada por ordenador sin elementos del mundo real.
+    - Un mundo virtual en el que se integran objetos del mundo real.
+    - El uso de un smartphone para visualizar objetos 3D.
+  correct:
+    - 2
+- id: 2026_0630_09
+  asignatura: te
+  type: single
+  question: 'Los monederos HD (Hierarchical Deterministic) mejoran la privacidad del usuario al:'
+  options:
+    - utilizar la misma dirección pública para todas las transacciones.
+    - requerir la aprobación de un tercero para cada pago saliente.
+    - generar automáticamente una nueva dirección para cada transacción.
+    - dividir los fondos en múltiples criptomonedas de forma automática.
+  correct:
+    - 2
+- id: 2026_0630_10
+  asignatura: te
+  type: single
+  question: ¿Cuál es el papel fundamental de los Sistemas Globales de Navegación por Satélite (GNSS) en el contexto de las comunicaciones para la conducción autónoma?
+  options:
+    - Proporcionar entretenimiento y mapas al conductor.
+    - Ofrecer una conexión a internet de alta velocidad.
+    - Suministrar datos de localización, velocidad y tiempo de alta precisión.
+    - Gestionar el pago de peajes de forma automática.
+  correct:
+    - 2
+- id: 2026_0630_11
+  asignatura: te
+  type: single
+  question: Al diseñar dispositivos móviles, ¿a qué se refiere el concepto de System-on-a-Chip (SoC)?
+  options:
+    - A un software que controla el sistema operativo y las aplicaciones de forma unificada.
+    - A la integración de la placa base, la CPU y la tarjeta gráfica, entre otros, en un único chip.
+    - Al conjunto de celdas de cobertura que un operador móvil utiliza para dar servicio.
+    - A un protocolo de comunicación inalámbrica de bajo consumo para conectar accesorios.
+  correct:
+    - 1
+- id: 2026_0630_13
+  asignatura: te
+  type: single
+  question: ¿Cuál es una de las principales desventajas del desarrollo de aplicaciones nativas para múltiples plataformas como Android e iOS?
+  options:
+    - Requieren equipos de desarrollo separados, lo que incrementa los costes.
+    - Tienen un rendimiento inferior al de las aplicaciones web.
+    - No pueden acceder a los sensores del dispositivo, como el GPS o la cámara.
+    - No pueden ser distribuidas a través de tiendas de aplicaciones como Google Play o Apple Store.
+  correct:
+    - 0
+- id: 2026_0630_14
+  asignatura: te
+  type: single
+  question: ¿Cuál es el propósito principal de un gestor bibliográfico como Mendeley o RefWorks?
+  options:
+    - Proporcionar un editor de texto para redactar artículos científicos.
+    - Ofrecer una plataforma de videoconferencia y de compartición de libros y revistas para congresos científicos.
+    - Funcionar como una red social para compartir experimentos científicos.
+    - Ayudar a los investigadores a organizar, almacenar y citar de forma eficiente la bibliografía utilizada en sus trabajos.
+  correct:
+    - 3
+- id: 2026_0630_15
+  asignatura: te
+  type: single
+  question: ¿Cómo funciona una baliza o “beacon” para la localización en interiores?
+  options:
+    - Emite una señal de radio Bluetooth de bajo consumo (BLE) que un móvil puede detectar.
+    - Se conecta a la red Wi-Fi y calcula la posición mediante triangulación.
+    - Utiliza los sensores magnéticos del móvil para crear un mapa del edificio.
+    - Recibe señales de satélites GNSS y las retransmite con mayor potencia en interiores.
+  correct:
+    - 0
+- id: 2026_0630_17
+  asignatura: te
+  type: single
+  question: ¿Qué permite la función de Geotagging en la cámara de un móvil?
+  options:
+    - Aplicar filtros de colores enriquecidos (HDR) automáticamente.
+    - Almacenar en los metadatos de la fotografía la ubicación GPS donde fue tomada.
+    - Grabar vídeos a cámara súper-lenta.
+    - Reconocer y enfocar automáticamente las caras en un retrato.
+  correct:
+    - 1
+- id: 2026_0630_18
+  asignatura: te
+  type: single
+  question: ¿Cuál es la diferencia fundamental entre la Interfaz de Usuario (UI) y la Experiencia de Usuario (UX)?
+  options:
+    - UI se refiere a la funcionalidad del producto, mientras que UX se refiere a su apariencia visual.
+    - No hay diferencia, son dos términos para describir el mismo concepto de diseño.
+    - "UI es el medio con el que el usuario interactúa (lo visual), mientras que UX es la percepción \_global del usuario."
+    - UI es el proceso de prototipado y UX es el producto final.
+  correct:
+    - 2
+- id: 2026_0630_19
+  asignatura: te
+  type: single
+  question: ¿Qué concepto dentro de la Realidad Extendida (XR) se refiere a un entorno completamente sintético y generado por ordenador que aísla al usuario del mundo físico?
+  options:
+    - Realidad Aumentada.
+    - Realidad virtual.
+    - Realidad mixta.
+    - Virtualidad aumentada.
+  correct:
+    - 1
+- id: 2026_0630_20
+  asignatura: te
+  type: single
+  question: ¿Para qué se utiliza el identificador ORCID (Open Research & Contributor ID) en la comunidad investigadora?
+  options:
+    - Para medir el factor de impacto de una revista científica.
+    - Para solicitar financiación para proyectos de investigación.
+    - Para obtener acceso gratuito a bases de datos de artículos científicos.
+    - Para crear un registro único para cada autor/a.
+  correct:
+    - 3

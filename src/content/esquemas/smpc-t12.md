@@ -42,3 +42,10 @@ orden: 12
       - El lenguaje hablado debe combinarse con otros medios (señalar con ratón o dedo): comunicación <b>multimodal</b>
     - <b>Traducción automática</b>: objetivo original; aún lejos de traducir cualquier texto, pero ayuda a traductores humanos y a buscar información
     - Internet y web: estructurar, indexar y navegar la información multimedia mediante el lenguaje; gestión de contenidos; herramientas <b>multilingües</b>
+- Ampliación (diapositivas)
+  - <b>Tasa de error por palabra</b>: <span class='mono'>WER = (S + D + I) / N</span> (sustituciones, borrados, inserciones; N = palabras de la referencia); precisión ≈ 1 − WER
+  - Las cuatro independencias: del <b>hablante</b> (acento), del <b>tamaño del vocabulario</b>, de la <b>fluidez</b> (habla continua) y del <b>dispositivo de sonido</b>
+  - Etapas: procesamiento de la señal (análisis espectral, filtrado del ruido) → clasificación de fonemas (formantes; redes neuronales, HMM) → modelado de lenguaje (léxico, bigramas, prosodia)
+  - <b>Bigramas</b>: probabilidad de la siguiente palabra según la anterior; deciden entre homófonos («vaca»/«baca»); suavizado de Laplace para recuentos nulos
+  - Reconocer el habla (qué se dice) ≠ reconocer al locutor (quién lo dice)
+  - Niveles del análisis lingüístico: fonología, morfología, sintaxis, semántica y <b>pragmática</b> (intención en contexto)

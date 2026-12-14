@@ -33,3 +33,15 @@ orden: 8
 - Filtrado espacial
   - Actúa sobre la imagen en conjunto → efectos globales, pero es más difícil elegir un buen filtro
   - Operación más usada: la <b>convolución</b>, definida sobre la matriz como función discreta de dos variables
+  - Mecánica: una <b>máscara</b> (kernel) se desliza por la imagen; el nuevo valor del píxel central = Σ vecinos × pesos
+  - Cambiar los pesos cambia el efecto: <b>identidad</b> (1 en el centro) · <b>suavizado</b> (promedia vecinos: quita ruido y difumina bordes) · <b>realce</b> (centro fuerte, vecinos negativos) · <b>bordes</b> (derivada direccional)
+  - Suavizar y realzar son opuestos: el suavizado borra diferencias entre vecinos; realce y bordes las calculan
+  - Elegir filtro es un compromiso: el suavizado también difumina bordes, esquinas y detalles finos
+- Operaciones básicas sobre píxeles (diapositivas)
+  - <b>Operación puntual</b>: cambia cada píxel usando solo su propio valor (negativo, binarización); el <b>filtro espacial</b> usa el vecindario
+  - <b>Negación (NOT)</b>: <span class='mono'>255 − I(r,c)</span> → negativo (útil en algunas imágenes médicas)
+  - <b>Conjunción (AND)</b>: conserva solo los píxeles presentes en las dos imágenes (borrar píxeles, máscara)
+  - <b>Disyunción (OR)</b>: une los píxeles de cualquiera de las dos imágenes (añadir píxeles)
+  - <b>Multiplicación</b>: píxel a píxel; añade textura o enmascara ponderando el brillo
+  - <b>Ecualización del histograma</b>: redistribuye los niveles de intensidad por toda la escala → mejor contraste global (no crea información)
+  - Imagen como señal de dos variables <span class='mono'>I(r, c)</span>; el sonido, de una variable

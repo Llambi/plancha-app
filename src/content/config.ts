@@ -95,6 +95,10 @@ const desarrollo = defineCollection({
     kind: z.enum(['desarrollo', 'practico']).default('desarrollo'),
     enunciado: z.string(), // verbatim (puede contener HTML inline)
     orden: z.number(),
+    figura: z.string().optional(), // statement figure, path under public/ (served via url())
+    figurasRespuesta: z.array(z.string()).optional(), // model-answer images (e.g. solution slides)
+    fuente: z.string().optional(), // exam label, verbatim from the source
+    apariciones: z.number().int().optional(), // models where the identical statement appeared
   }),
 });
 
