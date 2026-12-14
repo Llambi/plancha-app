@@ -2,8 +2,8 @@ import { describe, it, expect } from 'vitest';
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-// Issue #85: one esquema per topic of the 2nd-semester 2026 temario, and no
-// test/desarrollo content until the official solutions are available.
+// Issue #85: one esquema per topic of the 2nd-semester 2026 temario.
+// (Practice content arrived with #87; see second-semester-banks.test.ts.)
 // Reads the files directly: `getCollection` returns nothing under Vitest.
 const TEMAS: Record<string, number> = { aamd: 11, ig: 10, iaic: 10, smpc: 12, te: 10 };
 const CONTENT = join(process.cwd(), 'src/content');
@@ -36,15 +36,4 @@ describe('esquemas del 2º semestre 2026', () => {
       }
     });
   }
-
-  it('no hay test ni desarrollo para las asignaturas nuevas', () => {
-    const codes = Object.keys(TEMAS);
-    const files = [
-      ...readdirSync(join(CONTENT, 'test')),
-      ...readdirSync(join(CONTENT, 'desarrollo')),
-    ];
-    expect(
-      files.filter((f) => codes.some((c) => f.startsWith(`${c}-`) || f.startsWith(`${c}.`))),
-    ).toEqual([]);
-  });
 });
