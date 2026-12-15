@@ -27,6 +27,7 @@ orden: 3
   - <b>Numéricos</b>: enteros o reales que indican una <b>medida o cantidad</b> (edad)
   - <b>Binarios</b>: dos valores; particularización de los nominales (1/0, TRUE/FALSE, <i>booleanos</i>)
   - <b>Ordinales</b>: valores con un cierto orden (escala «muy en desacuerdo» … «muy de acuerdo»)
+  - Truco para clasificar: ¿tiene sentido <b>ordenar</b> los valores? ¿y <b>restarlos</b>? <i>(guía del profesor)</i>
   - <b>Texto</b> e <b>imágenes</b>
   - El preprocesamiento ocupa una parte significativa del tiempo de análisis
 - Transformaciones de datos
@@ -44,6 +45,7 @@ orden: 3
   - Dispersión
     - <b>Varianza</b> y <b>desviación estándar</b> (varianza = desviación²); solo si se usa la media como tendencia central; un dato no debería sobrepasar varias veces la desviación estándar
     - <b>Rango</b>: máximo − mínimo (ej.: 18 − 2 = 16)
+    - Ojo: la desviación típica mide <b>dispersión</b>, no tendencia central <i>(guía del profesor)</i>
   - <b>Cuantiles</b>: dividen las instancias ordenadas en grupos de igual tamaño; cuantil de orden <span class='mono'>r</span> deja una proporción <span class='mono'>r</span> por debajo y <span class='mono'>1−r</span> por encima
     - <b>Cuartiles</b> (4-cuantiles): órdenes 0,25 – 0,50 – 0,75
     - <b>Percentiles</b> (100-cuantiles)
@@ -52,6 +54,12 @@ orden: 3
     - <b>IQR</b> (rango intercuartil) = Q3 − Q1: contiene la mitad central de las instancias
   - Distribución <b>simétrica</b> (media = mediana, p. ej. normal) → la desviación estándar es buen indicador
   - Distribución <b>asimétrica</b> → usar la <b>mediana</b>; conocer mediana, Q1, Q3, mínimo y máximo
+  - Asimetría y transformaciones <i>(guía del profesor)</i>
+    - En una distribución asimétrica la media y la mediana se separan
+    - Cola larga a la derecha (p. ej. ingresos) → el <b>logaritmo</b> la vuelve casi simétrica
+    - Transformaciones <b>lineales</b> (z-score, min-max): no cambian la forma de la distribución ni la <span class='mono'>r</span> de Pearson
+    - Transformaciones <b>no lineales</b> (logaritmo): cambian la asimetría y pueden cambiar <span class='mono'>r</span>
+    - <b>Coeficiente de asimetría</b> <i>(contado en clase)</i>: ≈ 0 simétrica · &gt; 0 cola a la derecha · &lt; 0 cola a la izquierda
   - Mediana y cuartiles aplicables también a atributos <b>ordinales</b>
 - Variables categóricas (análisis univariable)
   - Frecuencia <b>absoluta</b> <span class='mono'>Fi</span>: nº de veces que aparece el valor; suma = <span class='mono'>N</span>
@@ -62,11 +70,13 @@ orden: 3
   - <b>Pearson</b> (correlación lineal, <span class='mono'>r</span>): cerca de 1 → positiva; cerca de −1 → negativa
     - Población: <span class='mono'>ρ = σ_XY / (σ_X σ_Y)</span> (producto de desviaciones típicas en el denominador)
     - Interpretación geométrica: <span class='mono'>r = cos(α)</span>
+    - Cerca de 0 → sin relación <b>lineal</b>; ojo: no prueba que no haya ninguna relación (puede ser no lineal) ni que la variable sea inútil para cualquier modelo <i>(guía del profesor)</i>
   - Variables categóricas
     - <b>Chi-cuadrado</b>: mide la intensidad de la relación de las variables observadas; <b>0 = independencia total</b>; se contrasta con las tablas de Chi-cuadrado
     - <b>V de Cramer</b>: basada en Chi-cuadrado, <b>independiente del tamaño de la muestra</b>; <span class='mono'>V = √(χ² / (n(min[r,c] − 1)))</span>; 0 = sin relación, cercano a 1 = relación
 - Representaciones gráficas habituales
   - Continuas: <b><i>boxplot</i></b> (mediana y rango de dispersión) · <b>histograma</b> (distribución, dispersión, rangos frecuentes)
+    - El <i>boxplot</i> muestra también los <b>atípicos</b> <i>(guía del profesor)</i>
   - Categóricas: <b>diagrama de sectores</b> (<i>pie chart</i>) · <b>diagrama de barras</b>
   - Texto: frecuencia de aparición de conceptos y su interrelación
   - Imágenes: composición a nivel de píxeles; <i>deep learning</i>
@@ -79,3 +89,5 @@ orden: 3
     - Sus varianzas son los <b>valores propios</b> de <span class='mono'>S</span>; las componentes están <b>incorrelacionadas</b>
     - Cada componente contribuye con su valor propio <span class='mono'>λ</span> a la variación total <span class='mono'>tr(S)</span> = suma de todos los <span class='mono'>λ</span>
     - La suma de los <span class='mono'>n</span> primeros <span class='mono'>λ</span> = porcentaje de variabilidad explicada
+    - Porcentaje de cada componente = <span class='mono'>λ / Σλ</span>; para saber cuántas hacen falta, sumar los porcentajes en orden hasta alcanzar el umbral (p. ej. 80 %) <i>(guía del profesor)</i>
+    - Ojo: leer la varianza <b>acumulada</b>, no la de cada componente por separado <i>(guía del profesor)</i>
