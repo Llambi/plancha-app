@@ -7,6 +7,7 @@ import {
   stripTags,
   truncateLabel,
   temaLabel,
+  isNumberedTema,
   subBranchId,
   subBranchLabel,
   jumpPinTarget,
@@ -175,5 +176,12 @@ describe('temaLabel()', () => {
     expect(temaLabel('Guía', 'Las 40 ideas que hay que saber')).toBe(
       'Guía · Las 40 ideas que hay que saber',
     );
+  });
+});
+
+describe('isNumberedTema()', () => {
+  it('counts numbered esquemas as temas but not study guides', () => {
+    expect(isNumberedTema('11')).toBe(true);
+    expect(isNumberedTema('Guía')).toBe(false);
   });
 });

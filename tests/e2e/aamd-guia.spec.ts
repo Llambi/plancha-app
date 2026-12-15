@@ -9,6 +9,8 @@ test('el esquema de AAMD abre con la guía del profesor', async ({ page }) => {
   await expect(first).toHaveAttribute('id', 'Guia');
   await expect(first.locator('.esq-num')).toHaveText('Guía');
   await expect(first.locator('.esq-titulo')).toHaveText('Las 40 ideas que hay que saber');
+  // The guide is not a tema: the header still counts the 11 temas.
+  await expect(page.locator('.ph-sub')).toContainText('11 temas');
 });
 
 test('el «Dónde» de una idea lleva al tema citado', async ({ page }) => {

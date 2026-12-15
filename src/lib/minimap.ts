@@ -34,9 +34,14 @@ export function togglePinned(ids: readonly string[], id: string): string[] {
   return ids.includes(id) ? ids.filter((x) => x !== id) : [...ids, id];
 }
 
+/** A numbered esquema is a tema; a non-numbered one (a study guide, issue #89) is not. */
+export function isNumberedTema(num: string): boolean {
+  return /^\d+$/.test(num);
+}
+
 /** Esquema label: «Tema N · título»; a non-numbered esquema (a study guide) keeps its own label. */
 export function temaLabel(num: string, titulo: string): string {
-  return /^\d+$/.test(num) ? `Tema ${num} · ${titulo}` : `${num} · ${titulo}`;
+  return isNumberedTema(num) ? `Tema ${num} · ${titulo}` : `${num} · ${titulo}`;
 }
 
 /** Strips HTML tags, for using verbatim question/title text as a plain label. */
