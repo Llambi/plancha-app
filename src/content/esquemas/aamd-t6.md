@@ -16,9 +16,13 @@ orden: 6
     - Puede incluir <span class='mono'>Sino</span> para otro consecuente
   - <b>Ventaja</b> frente a los árboles: se puede <b>añadir una regla sin afectar al resto</b> (en un árbol habría que rehacerlo)
     - Si el orden de ejecución importa, incorporar nuevas reglas con cuidado (Witten y Frank, 2005)
+  - De un árbol a reglas <i>(guía del profesor)</i>
+    - Cada camino de la raíz a una hoja es una regla: condiciones del camino = antecedente · clase de la hoja = consecuente
+    - Ojo: respeta el sentido de cada rama (≤ o &gt;) en todo el camino; cambiar una sola desigualdad lleva a otra hoja
 - Medidas de evaluación de reglas
   - <b>Confianza</b>: probabilidad de que, dado un conjunto de eventos (A), suceda un elemento (B) → probabilidad condicional
   - <b>Soporte</b>: nº de ejemplos que cumplen antecedente y consecuente / nº total de ejemplos
+  - Confianza = ejemplos que cumplen antecedente y consecuente / ejemplos que cumplen el antecedente → como divide por un número ≤ total, <b>nunca es menor que el soporte</b> <i>(guía del profesor)</i>
   - Ejemplo «jugar»: Regla 4 <span class='mono'>temperatura=alta ∧ viento=falso → jugar=sí</span>: confianza <b>0,66</b> · soporte <b>0,14</b>
   - Habitualmente se fijan <b>valores mínimos de confianza y soporte</b> para considerar relevantes las reglas aprendidas
 - Representación gráfica
@@ -30,6 +34,7 @@ orden: 6
     - Aprenden una regla que cubre algunos ejemplos de una clase C
     - <b>Eliminan los ejemplos cubiertos</b>
     - Repiten hasta cubrir todos los ejemplos de la clase
+    - No construyen un árbol ni generan todas las reglas a la vez <i>(guía del profesor)</i>
   - Seleccionan iterativamente una única regla de <b>buena precisión</b>, sin necesidad de que cubra todos los positivos
   - AprenderUnaRegla(Clase, Ejemplos, Atributos)
     - Empieza con antecedente vacío y consecuente = Clase

@@ -21,12 +21,15 @@ orden: 10
   - <b><i>Single linkage</i></b> (enlace sencillo): distancia entre los puntos <b>más cercanos</b>
   - <b><i>Complete linkage</i></b> (enlace completo): distancia <b>mayor</b> entre cualquier punto de uno y otro clúster
   - <b><i>Average linkage</i></b> (enlace promedio): <b>promedio</b> de las distancias entre los puntos de ambos clústeres
+  - <b>Enlace de Ward</b> <i>(contado en clase)</i>: une en cada paso los dos grupos que menos aumentan la varianza interna (en el temario solo aparece en el código <code>linkage(X, method='ward')</code>)
 - Clustering jerárquico
   - Cuando el problema requiere <b>jerarquías</b> entre clústeres
   - <b>Aglomerativos</b>: cada individuo empieza como un clúster y se agrupa en cada paso con el más cercano
   - <b>Divisivos</b>: todos en un mismo clúster que se va dividiendo, cada vez con el individuo más alejado
   - Ambos finalizan al cumplirse una condición (p. ej. alcanzar un número de clústeres)
   - <b>Dendograma</b>: representación más conocida; en vertical la medida de similitud; se corta según los <span class='mono'>k</span> clústeres pedidos
+    - La altura de cada unión es la distancia a la que se fusionan los grupos <i>(guía del profesor)</i>
+    - Para <span class='mono'>k</span> grupos: línea horizontal que corte exactamente <span class='mono'>k</span> ramas verticales, por encima de la última unión que se mantiene y por debajo de la siguiente <i>(guía del profesor)</i>
 - Métodos probabilistas
   - Agrupan según el comportamiento de los individuos al interaccionar con un sistema
   - Resultados <b>más flexibles</b> que los basados en distancias: dan la <b>probabilidad</b> de pertenecer a cada clúster

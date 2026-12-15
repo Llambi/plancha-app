@@ -38,6 +38,7 @@ orden: 7
     - <b><i>Backward</i></b>: se compara la salida con el valor real y el error se propaga hacia atrás modificando los pesos
   - Basado en el <b>descenso del gradiente</b> (<i>gradient descend</i>): pesos en la dirección de mayor reducción del error, usando la derivada de la activación; proceso <b>local</b>
   - <b><i>Learning rate</i></b>: cuanto mayor, más rápido desciende por los gradientes
+  - Ojo: el algoritmo ajusta <b>pesos</b>; no cambia el número de capas ni poda neuronas <i>(guía del profesor)</i>
   - Esquema general
     - Calcular la salida de la red para una entrada de prueba <span class='mono'>x</span> y compararla con la salida correcta <span class='mono'>t</span> (error)
     - Derivadas parciales del error respecto a los pesos <span class='mono'>W(2)</span> (última oculta → salida) y luego <span class='mono'>W(1)</span> (entrada → oculta)
@@ -54,5 +55,6 @@ orden: 7
   - <b>Red de Hopfield</b>: red <b>autoasociativa</b> que almacena informaciones durante el aprendizaje como una memoria
   - Mantienen un estado interno o <b><i>hidden state</i></b> (memoria); cada paso depende del nuevo <i>input</i> <span class='mono'>x</span> y del estado anterior <span class='mono'>h</span>; cada avance = un <b><i>time step</i></b>
   - No todos los problemas son temporales, pero las series temporales (p. ej. vídeo) son grandes candidatas
+  - No se limitan a series temporales numéricas: se usan mucho en lenguaje natural <i>(guía del profesor)</i>
   - Formulación: <span class='mono'>h_t = f_w(h_t−1, x_t)</span>
     - <span class='mono'>h_t</span>: <i>hidden state</i> en <span class='mono'>t</span> · <span class='mono'>f_w</span>: transformación no lineal con matriz de pesos <span class='mono'>w</span> · <span class='mono'>x_t</span>: <i>input</i> en <span class='mono'>t</span>
