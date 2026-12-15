@@ -3,6 +3,7 @@ import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import EsquemaTree from '../../components/EsquemaTree.astro';
 import Minimap from '../../components/Minimap.astro';
+import { isNumberedTema } from '../../lib/minimap';
 import { meta } from '../../data/asignaturas';
 
 export async function getStaticPaths() {
@@ -34,7 +35,8 @@ const temasRendered = await Promise.all(
     <span class="ph-sigla">{m.sigla}</span>
     <h1>{m.nombre} · Esquemas</h1>
     <p class="ph-sub">
-      {temas.length} temas · esquemas jerárquicos con la idea fuerza de cada uno.
+      {temas.filter((t) => isNumberedTema(t.data.num)).length} temas · esquemas jerárquicos con la idea
+      fuerza de cada uno.
     </p>
   </header>
 

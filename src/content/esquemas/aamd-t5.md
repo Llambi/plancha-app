@@ -16,6 +16,7 @@ orden: 5
   - <b>TN</b> (verdaderos negativos): etiquetados negativos y realmente negativos
   - <b>FP</b> (falsos positivos): etiquetados positivos pero realmente negativos
   - <b>FN</b> (falsos negativos): etiquetados negativos pero realmente positivos
+  - Ojo: comprueba si las filas son la clase <b>real</b> o la <b>predicha</b>; el FN entra en el cálculo del <i>recall</i> <i>(guía del profesor)</i>
   - En Python: <code>ConfusionMatrix(y_true, y_pred)</code> (pandas-ml), <code>plot(normalized=True)</code>
 - Métricas derivadas
   - <b><i>Accuracy</i></b>: ratio de éxito; <span class='mono'>(TP + TN) / (TP + TN + FP + FN)</span>
@@ -30,15 +31,21 @@ orden: 5
 - Métricas de evaluación numérica (predicción con datos numéricos; predichos <span class='mono'>p_i</span>, reales <span class='mono'>x_i</span>)
   - <b>MAE</b> (error absoluto medio): <span class='mono'>(|p1 − x1| + … + |pn − xn|) / n</span>
   - <b>RMSE</b> (raíz del error cuadrático medio): <span class='mono'>√(((p1 − x1)² + … + (pn − xn)²) / n)</span>
+    - Penaliza más los <b>errores grandes</b> <i>(guía del profesor)</i>
   - <b>RRSE</b> (raíz del error cuadrático relativo): <span class='mono'>√(Σ(p_i − x_i)² / Σ(x_i − x̄)²)</span>, con <span class='mono'>x̄</span> la media de los valores reales
 - Estadístico de Kappa
   - Evalúa la capacidad predictiva en una clasificación con un conjunto de <b>datos de prueba</b>
   - <span class='mono'>Kappa = (P_observada − P_estimada) / (1 − P_estimada)</span>
+  - Cálculo <i>(guía del profesor)</i>
+    - <span class='mono'>Po</span> = proporción de aciertos (diagonal / total)
+    - <span class='mono'>Pe</span> = concordancia por azar: para cada clase, (total de la fila / n) · (total de la columna / n), y se suman
   - Cerca de <b>1</b> → buen clasificador · cerca de <b>0</b> → mal clasificador
   - Rango posible de −1 (desacuerdo completo) a 1 (acuerdo completo); 0 si todo el acuerdo se debe al azar
 - Curva ROC (<i>receiver operating characteristic</i>)
   - Representación gráfica de la <b>sensibilidad contra la especificidad</b> para un clasificador <b>binario</b>
+    - En la guía: sensibilidad frente a <b>1 − especificidad</b> (eje horizontal) <i>(guía del profesor)</i>
   - Objetivo: determinar qué modelo es mejor dentro de un conjunto de modelos
   - Se compara contra la <b>diagonal</b> (asignar clases al azar); cuanto más arriba, mejor capacidad predictiva
   - <b>AUC</b> (área bajo la curva): seleccionar los algoritmos con mayor AUC
+    - Se compara el AUC en <b>test</b>, no en entrenamiento; un AUC casi perfecto en entrenamiento que cae mucho en test es señal de <b>sobreajuste</b> <i>(guía del profesor)</i>
   - Ventaja: permite comparar métodos basados en algoritmos diferentes, pues solo usa sus resultados

@@ -18,8 +18,9 @@ function frontmatter(file: string): Record<string, string> {
   return fields;
 }
 
+// Study guides sit outside the T1–Tn sequence (e.g. aamd-guia.md, issue #89).
 const esquemas = readdirSync(join(CONTENT, 'esquemas'))
-  .filter((f) => f.endsWith('.md'))
+  .filter((f) => f.endsWith('.md') && !f.endsWith('-guia.md'))
   .map((f): Record<string, string> => ({ file: f, ...frontmatter(join(CONTENT, 'esquemas', f)) }));
 
 describe('esquemas del 2º semestre 2026', () => {

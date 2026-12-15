@@ -6,7 +6,7 @@
  * Markdown anidadas con HTML inline preservado).
  */
 import PinButton from './PinButton.astro';
-import { truncateLabel } from '../lib/minimap';
+import { temaLabel, truncateLabel } from '../lib/minimap';
 
 interface Props {
   num: string;
@@ -16,7 +16,7 @@ interface Props {
   tema?: string;
 }
 const { num, titulo, clave, bloque, tema } = Astro.props;
-const mmLabel = truncateLabel(`Tema ${num} · ${titulo}`);
+const mmLabel = truncateLabel(temaLabel(num, titulo));
 ---
 
 <section
@@ -63,7 +63,8 @@ const mmLabel = truncateLabel(`Tema ${num} · ${titulo}`);
   }
   .esq-num {
     flex: none;
-    width: 2.4rem;
+    min-width: 2.4rem;
+    padding: 0 0.5rem;
     height: 2.4rem;
     border-radius: 12px;
     display: grid;

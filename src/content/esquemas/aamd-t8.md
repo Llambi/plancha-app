@@ -26,6 +26,9 @@ orden: 8
     - <span class='mono'>P(B|A_i)</span>: probabilidad de B en la hipótesis <span class='mono'>A_i</span>
     - <span class='mono'>P(A_i|B)</span>: probabilidades <b><i>a posteriori</i></b>
     - <span class='mono'>P(B) = Σ P(B|A_i) · P(A_i)</span>: probabilidad del suceso B (denominador)
+  - Test diagnóstico <i>(guía del profesor)</i>
+    - <span class='mono'>P(positivo) = P(positivo|enfermo) · P(enfermo) + P(positivo|sano) · P(sano)</span>
+    - Ojo: no confundas <span class='mono'>P(positivo|enfermo)</span> con <span class='mono'>P(enfermo|positivo)</span>; si la enfermedad es poco frecuente, muchos positivos son falsos positivos y la probabilidad final puede ser baja aunque el test sea bueno
   - Ejemplo galletas (cadenas A1–A4: 35 %, 20 %, 24 %, 21 %; defectuosas 1 %, 3 %, 2,5 %, 2 %) → <span class='mono'>P(D) = 0,01987</span>
 - Clasificador <b>Naive Bayes</b>
   - Clasificadores bayesianos: <b>clasificadores estadísticos</b> que predicen la probabilidad de pertenencia de una instancia a una clase
@@ -43,6 +46,7 @@ orden: 8
   - Por consenso: probabilidad estimada <b>&gt; 0,5</b> → se asigna a la clase estudiada
   - <b>Independencia</b>: A y B independientes ⇒ <span class='mono'>P(A ∩ B) = P(A) · P(B)</span>; si no, son dependientes
   - Asume <b>independencia condicional</b> entre eventos condicionados al mismo valor de la clase → de ahí el adjetivo <i>naïve</i>
+  - No supone que las clases sean equiprobables ni que los atributos sigan una normal <i>(guía del profesor)</i>
   - Las probabilidades de clases mutuamente excluyentes se normalizan para que <b>sumen 1</b> (verosimilitud de una clase / suma de verosimilitudes)
 - Redes bayesianas
   - Modelos probabilísticos representados mediante <b>grafos dirigidos</b> que muestran las dependencias condicionales
