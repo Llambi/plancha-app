@@ -1,7 +1,7 @@
 # Spec — AAMD: añadir la guía «Las 40 ideas» del profesor y completar los esquemas
 
 - **Issue**: #89 · https://github.com/Llambi/plancha-app/issues/89
-- **Estado**: borrador
+- **Estado**: aprobada
 - **Autor**: Hugo (con Claude)
 - **Fecha**: 2026-12-15
 
