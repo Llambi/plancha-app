@@ -34,6 +34,11 @@ export function togglePinned(ids: readonly string[], id: string): string[] {
   return ids.includes(id) ? ids.filter((x) => x !== id) : [...ids, id];
 }
 
+/** Esquema label: «Tema N · título»; a non-numbered esquema (a study guide) keeps its own label. */
+export function temaLabel(num: string, titulo: string): string {
+  return /^\d+$/.test(num) ? `Tema ${num} · ${titulo}` : `${num} · ${titulo}`;
+}
+
 /** Strips HTML tags, for using verbatim question/title text as a plain label. */
 export function stripTags(s: string): string {
   return s.replace(/<[^>]*>/g, '');

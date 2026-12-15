@@ -6,6 +6,7 @@ import {
   togglePinned,
   stripTags,
   truncateLabel,
+  temaLabel,
   subBranchId,
   subBranchLabel,
   jumpPinTarget,
@@ -163,5 +164,16 @@ describe('computeFabBottom()', () => {
   it('nudges the bottom up exactly enough to clear an obstacle invading the FAB zone', () => {
     // clearance = 800 - 770 = 30, needed = 50 → short by 20 → bottom = 16 + 20 = 36.
     expect(computeFabBottom({ ...base, obstacleTop: 740, obstacleBottom: 770 })).toBe(36);
+  });
+});
+
+describe('temaLabel()', () => {
+  it('prefixes numbered esquemas with «Tema»', () => {
+    expect(temaLabel('3', 'Exploración')).toBe('Tema 3 · Exploración');
+  });
+  it('uses a non-numbered label as is (study guides, issue #89)', () => {
+    expect(temaLabel('Guía', 'Las 40 ideas que hay que saber')).toBe(
+      'Guía · Las 40 ideas que hay que saber',
+    );
   });
 });
