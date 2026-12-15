@@ -14,6 +14,10 @@ orden: 4
     - <b>Nodos internos</b>: ni comienzo ni final; muchos ⇒ estructura muy compleja
     - <b>Nodo terminal</b> (hoja): valor de la clasificación final
     - <b>Ramas</b>: las decisiones que llevan de un nodo a otro («sí»/«no»)
+  - Cómo se lee para predecir <i>(guía del profesor)</i>
+    - De la raíz a una hoja, comprobando en cada nodo la condición con los datos del caso
+    - La hoja asigna la <b>clase mayoritaria</b> de sus ejemplos de entrenamiento; la proporción de cada clase en la hoja es la probabilidad estimada (así lo hace scikit-learn)
+    - Ojo: mira qué rama corresponde a «condición cierta»; un atributo que no está en el camino del caso no decide su predicción
   - Variables de entrada categóricas o también continuas
   - Esquema genérico de construcción
     - Si todos los elementos del nodo son de la misma clase → devolver la clase
@@ -64,6 +68,7 @@ orden: 4
   - Podar un nodo: eliminar sus ramas y convertirlo en hoja con la clase mayoritaria; se decide con medidas estadísticas (ramas menos fiables)
   - <b>Validación cruzada</b> (<i>cross-validation</i>): datos de entrenamiento (generar el árbol) + datos de validación (precisión sobre datos futuros)
     - Habitual para determinar el <b>tamaño del árbol</b>; al crecer descontroladamente baja la capacidad de generalización
+    - Al aumentar la profundidad, la precisión en entrenamiento <b>sigue subiendo</b>; en validación cruzada sube, llega a un <b>máximo</b> y baja → profundidad adecuada = la del <b>máximo en validación</b> (no la del máximo en entrenamiento ni la del árbol más simple) <i>(guía del profesor)</i>
 - Criterios de selección de atributos
   - <b>Ganancia de información</b> (entropía) → ID3
   - <b>Índice de Gini</b>: impureza de los datos; <span class='mono'>Gini(E) = 1 − Σ p_i²</span>
