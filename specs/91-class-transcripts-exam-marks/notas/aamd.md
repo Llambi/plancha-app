@@ -181,7 +181,7 @@ Leyenda: **[DICHO]** el profesor dice que cae / es examen · **[INSINUADO]** én
 - **PLN / minería de textos** (T11): «eso no va a caer en el examen» (c13). La guía tampoco tiene ideas del T11.
 - **Lo que no se cuenta en clase no se evalúa** (c11): p. ej. **máquinas de soporte vectorial (SVM)**.
 - Nomenclatura del árbol por sí misma: «no te voy a preguntar qué es una rama» (c05). [CONTRA] la idea 14 de la guía sí lista las partes del árbol → mantener, pero sin darle peso.
-- Proceso KDD: «nadie te va a preguntar por el proceso de descubrimiento del conocimiento» (c03). [CONTRA] la idea 1 de la guía es «El proceso KDD es más amplio que la minería de datos» y el examen está contenido en la guía → dejarlo marcado como contradicción para Hugo (probablemente cae solo la idea general KDD ⊃ minería, no las etapas en detalle).
+- Proceso KDD: «nadie te va a preguntar por el proceso de descubrimiento del conocimiento» (c03). [CONTRA] la idea 1 de la guía es «El proceso KDD es más amplio que la minería de datos» y el examen está contenido en la guía → dejarlo marcado como contradicción para revisar (probablemente cae solo la idea general KDD ⊃ minería, no las etapas en detalle).
 
 **Contradicciones / matices con el temario:** etapas KDD «nada estándar» (c01); el profesor prefiere «árbol de clasificación/regresión» a «árbol de decisión» (c05); hipótesis clásicas de la regresión «no especialmente importantes» (c11), mientras el esquema T9 las presenta como requisitos; redes bayesianas «casi una curiosidad» (c10) pero tienen idea 36 en la guía.
 
