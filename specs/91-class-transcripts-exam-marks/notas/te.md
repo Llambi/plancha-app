@@ -119,3 +119,31 @@ Leyenda: **[DICHO]** el profesor dice que cae / es examen · **[INSINUADO]** én
 - [FALTA] Otros dispositivos: proyección espacial, pantallas transparentes; **Google Glass** (2012, ~1500 $, retiradas 2015 por **rechazo social**; hoy Ray-Ban Meta con problemas de privacidad); lentillas Mojo Vision (microLED, abandonadas), XPANCEO. [0:39–0:43]
 - [FALTA] Aplicaciones: educación (biología, química), Audi VR Experience, diseño/fabricación y gemelos digitales (manuales para operarios nuevos). [0:43]
 - Crucigrama de repaso T1–T5 («conceptos bastante importantes»): Galileo, LBS, cliente/usuario, BeiDou, NFC, Retina, Mobile Web, precisión, beacon, Eddystone, utilidad/usabilidad/deseabilidad, pull, slicing, confiabilidad (permisos), RSSI, IRNSS. [0:47–0:55]
+
+## c09 (644441) — T6 IoT (I): fundamentos, niveles de inteligencia, dispositivos, LPWAN + Actividad 2
+
+- Pregunta de la clase: ¿qué dispositivo IoT requiere una funcionalidad? → concepto + componentes + nivel de inteligencia → comercial o DIY → plataforma de datos detrás (ThingSpeak o backend propio). [0:00, 0:56]
+- [FALTA] Seguridad/privacidad: todo lo conectado es hackeable (ataque a frigoríficos de supermercados en Francia; TV Samsung escuchando); cambiar el firmware para uso local; «cuando el producto es gratis, el producto eres tú». [0:02–0:06]
+- [FALTA] Historia: máquina de Coca-Cola conectada en Carnegie Mellon (primer IoT) · 1990 tostadora conectada por TCP/IP · **1999 Kevin Ashton (MIT) acuña «Internet of Things»**. [0:04]
+- [FALTA] Coincidencia de definiciones: objetos físicos + conexión/intercambio de datos + a través de una red (normalmente Internet). Interacción mediante servicios/funciones/interfaces = APIs REST. [0:08–0:12]
+- [INSINUADO] Ejercicio parte física vs lógica: física = hardware (cámara, bombilla, sensor, cableado); lógica = **servicios/funciones (los verbos)** y las llamadas. Las **personas no** son parte del IoT (objetos digitales). [0:16–0:20]
+- [INSINUADO] Niveles de inteligencia explicados con ejemplos: **manejo de información** (responde cuando se le pregunta: «¿qué taza eres?» → «taza 123, 40 °C»); **notificación** (avisa según sus datos o límites: despertador, «temperatura alta»); **toma de decisiones** (se autoadministra y actúa sobre otros objetos: termómetro que ajusta ventiladores; Alexa con rutinas). Pregunta del test resuelta en clase. [0:20–0:28]
+- [FALTA] Sensores recomendados en casa: humo, CO (monóxido «importantísimo» en invierno), inundación; confort: termostatos, bombillas, enchufes inteligentes. [0:28]
+- [INSINUADO] Placas: Arduino (orientación **eléctrica**) vs Raspberry Pi / BeagleBone (son **ordenadores**); «que nadie se piense que Arduino es un ordenador». [0:40]
+- [PEND] TE 30/06 «SmartThings/DIY»: en clase, **ThingSpeak** (MathWorks) = plataforma abierta/gratuita para DIY y **SmartThings (Samsung) = propietaria** [0:32]; coincide con el esquema → apoya que la opción correcta sea ThingSpeak, no SmartThings. En el test de clase hay una pregunta con plataformas inventadas cuya respuesta es «ninguna» (las reales eran SmartThings y ThingSpeak). [0:40]
+- [FALTA] LPWAN: estándar **LTE-M y NB-IoT**, propietarias **Sigfox y LoRa**; transmiten muy pocos bits; bajo consumo; LTE-M para cobertura interior/firmware, NB-IoT para parkings y sensores; elegir según velocidad necesaria. [0:36–0:40]
+- Actividad 2 (grupal): ThingSpeak, reactor de Tony Stark; canal público, 15 s entre inserciones; rúbrica 20 % canal; hoja de control obligatoria (descuenta por valoraciones negativas). [0:40–0:56]
+
+## c10 (652550) — T7 Computación en la nube, edge/fog, smart cities, gemelos digitales, proyectos IoT
+
+- [DICHO] La parte de **proyectos IoT** (metodologías) se va a quitar del temario; se ve en otra asignatura, «de pasada». → candidata a NO CAE.
+- [FALTA] Evolución: mainframe → cliente-servidor (años 80) → cloud (~2005) → fog (~2014, Cisco) → edge (~2020).
+- [INSINUADO] **Edge** = procesamiento en el propio dispositivo o en un gateway muy cercano (la bibliografía varía sobre si en el dispositivo). **Fog** = capa intermedia (routers, switches, mini-CPD) con memoria, procesamiento y decisión; resume datos hacia la nube («caché de segundo nivel»). Ejemplo vehículo: ordenador del coche = edge, carretera inteligente = fog, nube = agrega.
+- [FALTA] Capa **mist** (NIST): procesamiento en sensores/microcontroladores. Orden: Cloud → Fog → Edge → Mist.
+- [DICHO] Pregunta del test sobre fog resuelta en clase: respuesta C, pero también acepta D («ninguna») porque los servidores no tienen por qué estar en red local.
+- [FALTA] Latencia: 5G ~1 ms, 6G ~0,1 ms → habilitan edge.
+- [PEND] TE 30/06 pregunta con opción «Edge Computing» (sin marca): la definición de clase (procesar en/junto al dispositivo para reducir latencia) apoya que la respuesta sea **Edge Computing** si el enunciado habla de procesar cerca del origen de los datos. Requiere ver enunciado completo.
+- [FALTA] Smart city = tecnología + eficiencia/sostenibilidad (ODS) + comunicación/feedback ciudadano; crowdsourcing. España entre los países con más smart cities. Ejemplos: smart parking, parques, pilotos Smartwaste 2018 (La Rioja/Cantabria), mapa colaborativo de inundaciones (India, 2015). Debate de privacidad (Black Mirror «Nosedive»).
+- [INSINUADO] **Gemelo digital vs simulación**: el gemelo integra varios procesos, es dinámico y se alimenta con **datos reales** del modelo físico («simulación de simulaciones»). Usos: aeronáutica, central nuclear, robots, pacientes cardíacos. (Coincide con la pregunta TE 30/06 marcada «Disponer de un modelo real…».)
+- [FALTA] Metodologías: cascada, espiral, incremental; Métrica 3 obsoleta; RUP, XP. **Scrum** (sprints 2–4 semanas) vs **Kanban** (límites WIP, flujo continuo, evita burnout). Ágil fija tiempo y coste; el alcance es variable.
+- Práctica Tinkercad: sensor de aparcamiento con Arduino + HC-SR04 (trig 7 / echo 6, `pulseIn`, distancia = tiempo/58, <50 cm = ocupada) y módulo WiFi a ThingSpeak.
