@@ -168,3 +168,65 @@ Material pendiente en la app: examen de junio 2026 (10 test + desarrollo «detec
   - T11: **umbralización** como concepto (a partir de un nivel se resaltan o eliminan objetos); segmentación por **homogeneidad** (umbralización, crecimiento de regiones) o **contraste** (bordes); la segmentación es el paso previo al análisis por encima del píxel. **No** hace falta saber todos los tipos de umbral ni de detectores de bordes (Canny, Roberts…) ni de clasificadores: «el concepto, ya está». [0:21–0:25, 0:28]
   - T11–T12: una vez segmentado, **extraer rasgos numéricos** para clasificar: **geometría, histograma, espectro, textura, color**; **clasificación de patrones** con esas características; **medidas de distancia/similaridad** para comparar vectores de características; visión 3D con **dos vistas**; reconocimiento del habla > 98 % **en condiciones óptimas**, que baja con hablantes desconocidos, acentos, habla espontánea y ruido; lingüística computacional **teórica** (modelos formales del conocimiento lingüístico y la cognición) y **aplicada** (web multilingüe, consultas a bases de datos, PLN). [0:25–0:27, 0:32–0:33]
 - Coherente con c10 [0:13] y con el esquema `smpc-t9` (esquinas = bajas, centro = altas en la matriz sin centrar). Refuerza la propuesta **B** para Junio test 9. Ojo: en la convención habitual del espectro _centrado_ es al revés; si cae, responder con la convención del curso.
+
+## Resumen SMPC — qué cae en el examen
+
+**Formato** [DICHO, c09 0:24, c14 0:31, c15 0:10–0:30]: 10 preguntas tipo test (4 pts; bloque 1 = T1–T6 y bloque 2 = T7–T12; las erróneas **no restan**) + **un caso práctico** con **3 apartados de 2 pts** (6 pts) sobre un escenario. El caso es de **un solo bloque** («no hay mezcla», tras revisar los 7 modelos de la ordinaria). No memorístico, **sin programación** (sí conceptos de JADE: métodos y behaviours), **sin fórmulas**, sin herramientas de dibujo. El escenario es «un cuento»: puntúa lo que se responde; «en el examen no os conozco»: escribirlo todo, con síntesis.
+
+**Seguro / dicho por el profesor** (marcar «Cae en examen»):
+
+| Tema    | Punto                                                                                                                                                                           | Clase                                       |
+| ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------- |
+| T1      | Arquitectura **BDI**: creencias, deseos, intenciones                                                                                                                            | c02 0:03, c16 0:05                          |
+| T1      | Reactivo vs proactivo vs deliberativo; autonomía; **peer-to-peer** vs maestro-esclavo                                                                                           | c14 0:04, c16 0:04–0:05, 0:28               |
+| T2      | Capas FIPA: entender, no memorizar («¿dónde va la ontología?»)                                                                                                                  | c03                                         |
+| T2      | Protocolo request: iniciador/participante, agree/refuse, **inform-done vs inform-result**, `conversation-id`                                                                    | c14 0:13, c16 0:05–0:07, 0:29               |
+| T2      | **Contract Net**: cfp, propose/refuse, accept/reject, plazo (_reply-by_), oferta vinculante                                                                                     | c15 0:17–0:18                               |
+| T3      | Decisiones de diseño de JADE: autonomía, asincronía, direccionamiento por identidad                                                                                             | c04 0:14                                    |
+| T3–T4   | **AMS** (páginas blancas), **DF** (páginas amarillas), **RMA** (consola; restringir en producción); Main Container                                                              | c05 0:32, c14 0:21, c16 0:07–0:09           |
+| T3–T4   | Comunicación **asíncrona y débilmente acoplada** y su consecuencia práctica                                                                                                     | c15 0:31, c16 0:29                          |
+| T5      | `onStart`/`onEnd` (`removeBehaviour` no llama a `onEnd`); **`action()` vs `done()`**                                                                                            | c05 1:01, c15 0:32, c16 0:09                |
+| T5      | Behaviours: OneShot, Ticker, Cyclic, Sequential, Parallel                                                                                                                       | c14 0:21, c16 0:09–0:10                     |
+| T6      | **`receive()` no bloquea** (null) + **`block()`** + **MessageTemplate**; `blockingReceive` vs `block` («trampa de examen»)                                                      | c06, c14 0:21, c16 0:10, 0:30               |
+| T7      | Cámara analógica (continua) → **digitalizador/capturador**; I(r, c); tamaño de imagen (640 × 480 × 8 bits ≈ 300 KB)                                                             | c16 0:11, 0:30–0:31                         |
+| T7      | Pipeline: adquisición → preprocesamiento → transformación → segmentación → características → clasificación                                                                      | c14 0:22, c16 0:12                          |
+| T8      | Señal y filtro (definición); filtros espaciales por convolución; **mediana para sal y pimienta**, la media emborrona                                                            | c09 0:07, c16 0:13–0:15                     |
+| T9–T10  | Fourier: DC (valor medio), fundamental, armónicos; por qué pasar a frecuencia (tramas periódicas); **paso bajo suaviza / paso alto realza bordes**                              | c15 0:34, c16 0:16–0:21, 0:31               |
+| T10–T11 | Segmentación = objeto vs fondo; **umbralización** («pregunta de examen seguro»); homogeneidad/contraste y las 3 familias; requisitos (completa, sin solapes, homogénea, máxima) | c01, c08 0:12, c11 0:12–0:16, c16 0:21–0:25 |
+| T11     | Características (geometría, histograma, espectro, textura, color); clasificación de patrones; **distancias/similaridad**                                                        | c15 0:34, c16 0:25, 0:32                    |
+| T12     | Reconocimiento del habla: 98–99 % solo en condiciones óptimas; **transcribir ≠ comprender**; etapas señal → fonemas → modelo de lenguaje                                        | c14 0:08, c15 0:20, c16 0:26                |
+
+**No cae / no hace falta** [DICHO]: escribir código; fórmulas; la transformada inversa (entenderla, no hacerla, c01); memorizar fechas o paquetes de JADE (c15 0:37); todos los tipos de umbralización, detectores de bordes (Canny, Roberts…) o clasificadores en detalle: «el concepto, ya está» (c16 0:24–0:28).
+
+**Propuestas de solución para los 20 test sin resolver** (pendientes del OK; no insertadas):
+
+| Examen | P   | Propuesta | Por qué (clase)                                                                                     |
+| ------ | --- | --------- | --------------------------------------------------------------------------------------------------- |
+| Junio  | 1   | D         | intenciones = deseos con los que el agente se compromete (c02 0:03, c05 0:12)                       |
+| Junio  | 2   | D         | único parámetro obligatorio = performativa (c03 0:49; ver [CONTRA] de c04)                          |
+| Junio  | 3   | B         | un único hilo que alterna behaviours (c05 0:58–1:00)                                                |
+| Junio  | 4   | B         | `block()` suspende hasta que llega un mensaje (c06 0:15–0:19)                                       |
+| Junio  | 5   | C         | OneShot (c05)                                                                                       |
+| Junio  | 6   | C         | MessageTemplate (c06 0:19)                                                                          |
+| Junio  | 7   | C         | señal continua → muestreada (c07; c16 0:11)                                                         |
+| Junio  | 8   | B         | los filtros espaciales actúan sobre la imagen en conjunto (c09 0:12)                                |
+| Junio  | 9   | B         | altas frecuencias en el centro: bordes, detalles (c10 0:13, c16 0:22; esquema `smpc-t9`)            |
+| Junio  | 10  | B         | umbral simple: requiere contraste; falla con iluminación no uniforme (c11)                          |
+| B      | 1   | C         | reactiva: estímulo-acción sin modelo simbólico (c14 0:12–0:13)                                      |
+| B      | 2   | C         | not-understood (c03; banco `r3-23`)                                                                 |
+| B      | 3   | B         | caché local del GADT (c12 1:09; esquema `smpc-t3`)                                                  |
+| B      | 4   | C         | Sniffer (c05)                                                                                       |
+| B      | 5   | B         | Ticker (c05; c16 0:10)                                                                              |
+| B      | 6   | D         | c06                                                                                                 |
+| B      | 7   | C         | redundancia + fisiología/psicología visual: no se encontró cita explícita; propuesta por el temario |
+| B      | 8   | B         | realimentación (c09 0:21)                                                                           |
+| B      | 9   | B         | suma de fundamental + armónicos ponderados (c10; c16 0:31)                                          |
+| B      | 10  | B         | escala de grises, color y textura (c11 0:12)                                                        |
+
+**Pistas para los desarrollos**:
+
+- **Junio** (detección de tumores): P1 → visión por computador (el destinatario es el ordenador) y primeras etapas: adquisición/digitalización y preprocesamiento (c07, c14 0:22). P2 → umbralización: imagen binaria; requiere contraste, iluminación uniforme y fondo homogéneo; alternativa, umbral adaptativo (c11). P3 → agente BDI porque planifica y se adapta (c02, c05, c14).
+- **B** (paquetes en cinta): P1 → preprocesamiento: filtros de ruido (mediana para impulsivo, media/gaussiano), corrección de iluminación (c09, c16). P2 → umbralización y la misma condición de contraste/iluminación (c11). P3 → operador de bordes/paso alto aplicado por convolución; principio: **teorema de la convolución** (convolución en el espacio ⇔ producto en frecuencia) (c09–c10).
+- Modelos de caso enseñados en c15 (reparto con `receive()` mal usado, comprador de energía con Contract Net, fábrica de cerámica, bandeja de instrumental + dictado médico): candidatos a nuevas preguntas de desarrollo «(contado en clase)».
+
+**Contradicciones**: parámetro obligatorio de FIPA-ACL (c03 performativa vs c04 acepta receiver); el profesor dijo al principio de c15 que el caso podía mezclar bloques y lo corrigió («no hay mezcla»).
