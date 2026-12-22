@@ -11,7 +11,7 @@ orden: 6
   - Disciplina que construye algoritmos que <b>aprenden automáticamente a partir de un conjunto de datos</b>; parte de la IA y de la estadística
   - Se basa en <b>modelos generales</b> (no algoritmos específicos): crear un modelo de los datos que vincule salida y objeto del aprendizaje
   - Tres ramas (división no estricta)
-    - <b>Supervisado</b>: ejemplos con entrada y su salida; encontrar una función que mapee nuevas entradas a su salida esperada
+    - <b>Supervisado</b>: ejemplos con entrada y su salida; encontrar una función que mapee nuevas entradas a su salida esperada <span class='examen' title='Dicho en clase (c10, c20): distinguir supervisado y no supervisado'>Cae en examen</span>
     - <b>No supervisado</b>: solo entradas; encontrar la estructura o relación de los datos (p. ej. niños vs adultos por altura y peso)
     - <b>Por refuerzo</b>: realizar tareas experimentando/observando el entorno (<i>feedback</i>); acciones y recompensas, buscar en cada estado la acción que maximiza la recompensa
 - Aprendizaje supervisado
@@ -38,7 +38,7 @@ orden: 6
   - <b>ID3</b> (primer algoritmo)
     - Seleccionar el atributo que maximice la separación → crear nodo con una rama por valor → propagar los ejemplos → si todos son de la misma clase, hoja; si no, continuar sin ese atributo
     - Maximizar separación = <b>minimizar la entropía</b> tras discriminar
-  - <b>Entropía</b>: <code>H = −Σ_{x∈X} p(x)·log2(p(x))</code> (X clases, p(x) proporción de la clase x)
+  - <b>Entropía</b>: <code>H = −Σ_{x∈X} p(x)·log2(p(x))</code> (X clases, p(x) proporción de la clase x) <span class='nocae' title='Dicho en clase (c10): no hay cálculos de entropía; solo el concepto'>No cae</span>
     - Todos de la misma clase → <b>0 (mínima)</b> · equitativamente distribuidos → <b>1 (máxima)</b>
   - <b>Ganancia de información</b>: <code>IG(a) = H − Σ_{t∈T} p(t)·H(t)</code> (T subconjuntos al discriminar por a)
     - Se elige el atributo de <b>mayor IG</b> = mínimo sumatorio de entropías ponderadas
@@ -62,5 +62,8 @@ orden: 6
     - Con una <b>ratio de aprendizaje <code>η</code></b>, acumular en Δβi el error de cada ejemplo por <code>xi</code>
     - Actualizar <code>βi = βi + Δβi</code>
     - Converge cuando los pesos varían menos que una cantidad; se puede parar antes para evitar sobreajuste
-- Validación de resultados
+- Validación de resultados <span class='examen' title='Dicho en clase (c11, c20): matriz de confusión de 2 y 3 clases con TPR, FPR y precisión'>Cae en examen</span>
   - Métodos para asegurar que los modelos sirven para clasificar/predecir instancias futuras (lectura complementaria: Gironés et al., 2017)
+  - Interpretar la salida de un <b>árbol de Weka</b> (J48 = C4.5, que admite atributos numéricos y poda) <i>(contado en clase)</i>
+  - Validación: <b>hold-out</b> (entrenamiento/test) y <b>validación cruzada k-fold</b>; el coste de cada tipo de error depende del problema <i>(contado en clase)</i>
+  - <b>Matriz de confusión</b>: fila = clase real, columna = clase predicha; <b>TPR</b> = VP / (VP + FN), <b>FPR</b> = FP / (FP + VN), <b>precisión</b> = VP / (VP + FP); con 3 clases se calculan por clase <i>(contado en clase)</i>

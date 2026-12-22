@@ -27,14 +27,14 @@ orden: 5
     - <b>Forma extensiva</b>: árbol con niveles alternos por jugador y recompensas al final; análoga al árbol de búsqueda
   - Si el árbol no se puede expandir: <b>función de evaluación</b> en las hojas (p. ej. damas: 1 punto por ficha, 10 por dama; positivo favorece a A, negativo a B, 0 neutro)
 - Minimax
-  - Búsqueda de <b>profundidad acotada</b> para juegos secuenciales, deterministas, información completa, discretos, suma cero, 2 jugadores
+  - Búsqueda de <b>profundidad acotada</b> para juegos secuenciales, deterministas, información completa, discretos, suma cero, 2 jugadores <span class='examen' title='Dicho en clase (c09, c15): en una corta, solo minimax: valores por nodo y jugada de MAX'>Cae en examen</span>
   - Dos asunciones
     - No se explora el árbol completo: <b>nº de jugadas limitado</b>
     - El <b>rival juega siempre la jugada óptima</b>; con árbol completo la estrategia es un <b>equilibrio de Nash</b>
   - Recompensas de <code>+∞</code> (gana el 1.º) a <code>-∞</code> (gana el 2.º); hojas terminales (+∞, 0, -∞) o función de evaluación
   - Nodos <b>MAX</b> (jugador 1 maximiza) y <b>MIN</b> (jugador 2 minimiza); exploración en profundidad propagando valores hacia arriba
   - El número de nodos crece exponencialmente → profundidad pequeña
-- Poda Alfa-Beta
+- Poda Alfa-Beta <span class='examen' title='Dicho en clase (c09, c15): en el problema largo se pide poda alfa-beta'>Cae en examen</span>
   - Relacionada con <b>ramificación y acotación</b>: deja de buscar un subárbol si se prueba que no mejorará uno ya explorado
   - <code>α</code> = máximo de las cotas mínimas de los ancestros · <code>β</code> = mínimo de las cotas máximas
     - Valor relevante entre α y β; si <b><code>α ≥ β</code> se poda</b> el subárbol
@@ -42,7 +42,7 @@ orden: 5
   - Ganancia potencialmente <b>exponencial</b>; mejor poda si se <b>ordenan los nodos</b> (más prometedores primero)
     - Con conocimiento de dominio (p. ej. capturas en damas)
     - Con <b>iteraciones previas</b> de Minimax (profundidad creciente dentro del tiempo) y reutilizando el árbol de jugadas anteriores
-- Simulación: Monte Carlo
+- Simulación: Monte Carlo <span class='nocae' title='Dicho en clase (c12): «no vais a tener un ejercicio de Monte Carlo»'>No cae</span>
   - Explora el árbol <b>probabilísticamente</b>: simular partidas total o parcialmente desde el punto de decisión y elegir la rama más prometedora (ej. tute)
   - Identifica distribuciones <b>sin conocer el modelo</b>: optimización numérica, procesos físicos, mercados
   - 4 pasos: definir entradas → simular entradas según una distribución de probabilidad → obtener salidas → <b>agregar</b> sobre nº estadísticamente significativo de iteraciones

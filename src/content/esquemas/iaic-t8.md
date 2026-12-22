@@ -20,7 +20,7 @@ orden: 8
   - Ya no se busca emular fielmente el cerebro: modelos más parecidos a <b>modelos estadísticos no lineales</b>
   - Componentes de una neurona artificial
     - <b>Entradas</b> <code>X = {x1,…,xi}</code> (≈ sinapsis): entradas del problema o salidas de otras neuronas
-    - <b>Pesos adaptativos</b> <code>W = {w1,…,wi}</code>: uno por entrada; <b>lo que se adapta al aprender</b>
+    - <b>Pesos adaptativos</b> <code>W = {w1,…,wi}</code>: uno por entrada; <b>lo que se adapta al aprender</b> <span class='examen' title='Dicho en clase (c14, c15): teoría: la red aprende los pesos; perceptrón lineal frente a MLP'>Cae en examen</span>
     - <b>Umbral</b> <code>θ</code> o <code>U</code>: valor a superar para dispararse (no todos los modelos lo usan)
     - <b>Función de activación</b> y <b>salida</b>
   - Agregación: <code>Σ wn·xn − U = w1·x1 + … + wi·xi − U</code>; restar el umbral <b>normaliza</b> la activación (se activa si &gt; 0)
@@ -41,7 +41,7 @@ orden: 8
   - Aprendizaje: adaptar W y U para minimizar el error con un <b>factor de aprendizaje α</b>
     - Inicializar W y U (aleatorio o con sesgos) → calcular salida de un ejemplo → si está mal clasificado, <code>wi(t+1) = wi(t) + α·d(s,y)·xi</code> (igual para el umbral)
   - Limitación: no clasifica problemas <b>no linealmente separables</b> → <b>XOR</b> (o exclusivo) no se separa con un hiperplano
-- Perceptrón multicapa
+- Perceptrón multicapa <span class='nocae' title='Dicho en clase (c14): no caen cálculos de propagar la salida ni de reajustar pesos'>No cae</span>
   - Varias <b>capas</b>; cada neurona se conecta con <b>todas</b> las de la capa siguiente; la primera capa solo propaga entradas (una neurona por entrada)
   - <b>Grafo dirigido acíclico</b>, información siempre <b>hacia delante</b>
   - Salida: normalmente <b>una neurona por clase</b>; gana la de mayor activación
