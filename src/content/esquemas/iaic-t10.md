@@ -31,7 +31,7 @@ orden: 10
   - Técnicas recientes
     - <b>Mantenimiento de la verdad</b>: mantener la consistencia y revocar hechos derivados si cambian sus bases (Sócrates mortal)
     - <b>Razonamiento hipotético</b>: dividir la base en varias vistas o <b>mundos</b> para explorar opciones en paralelo
-    - <b>Lógica difusa</b>: asociar probabilidades/incertidumbre a las reglas (no binarias)
+    - <b>Lógica difusa</b>: asociar probabilidades/incertidumbre a las reglas (no binarias) <span class='nocae' title='Dicho en clase (c15): «no hay nada concreto del tema 10» en el examen'>No cae</span>
   - Ventajas
     - <b>No olvidan</b> ni tienen sesgos emocionales o de costumbre (p. ej. diagnóstico médico)
     - Separación <b>base de conocimiento / motor de inferencia</b>: modificar reglas sin afectar al resto

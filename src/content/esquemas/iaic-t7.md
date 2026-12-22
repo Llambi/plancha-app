@@ -18,7 +18,7 @@ orden: 7
   - Todos los ejemplos deben pertenecer a algún grupo (los puntos frontera son ambiguos)
   - Evaluación
     - <b>Agrupación interna</b>: «calidad» de los clusters → alta similitud dentro del grupo y baja entre grupos
-    - <b>Agrupación externa</b>: contrastar con datos de grupo conocido (si hay datos etiquetados, suele ser mejor el supervisado)
+    - <b>Agrupación externa</b>: contrastar con datos de grupo conocido (si hay datos etiquetados, suele ser mejor el supervisado) <span class='examen ins' title='Insinuado en clase (c15): dado un problema, elegir supervisado o no y qué algoritmo'>Insinuado</span>
     - La distancia media no basta: depende de la <b>densidad</b>; la valoración es subjetiva
 - Distancia y clustering
   - La definición de distancia es <b>parte intrínseca del modelado</b> y condiciona el éxito
@@ -35,7 +35,7 @@ orden: 7
   - Popular por su <b>sencillez</b> y fácil implementación
   - Divide el espacio en <b>k regiones</b> definidas por un <b>centroide</b> (cada punto está más cerca de su centroide que de los demás)
     - Regiones = <b>regiones de Voronoi</b>, separadas por <b>hiperplanos equidistantes</b> a dos centroides (perpendiculares al segmento que los une)
-    - Centroide = prototipo del cluster, normalmente la <b>media</b> de sus puntos
+    - Centroide = prototipo del cluster, normalmente la <b>media</b> de sus puntos <span class='examen' title='Dicho en clase (c15, c20): interpretar la salida de SimpleKMeans (centroide = vector de medias)'>Cae en examen</span>
   - <b><code>k</code> se elige de antemano</b> y es un parámetro crucial
   - Calcular los centroides óptimos es complejo → métodos <b>heurísticos</b> que alcanzan <b>óptimos locales</b> eficientemente
   - <b>Algoritmo de Lloyd</b>: minimizar <code>Σ_{i=1..k} Σ_{x∈X_i} d(x, μ_i)</code> (suma de distancias de cada punto a su centroide)

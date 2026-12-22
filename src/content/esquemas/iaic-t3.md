@@ -15,11 +15,11 @@ orden: 3
     - Problema muy estructurado al que <b>se reducen muchos otros</b>: un solo resolutor resuelve muchos problemas
   - Fórmula en <b>lógica proposicional</b>: solo <code>∧</code>, <code>∨</code>, <code>¬</code> y paréntesis
   - <b>Literal</b>: variable afirmada (<b>positivo</b>, <code>x</code>) o negada (<b>negativo</b>, <code>¬x</code>) · <b>literal puro</b>: solo aparece afirmado o solo negado
-  - <b>Forma Normal Conjuntiva (CNF)</b>: conjunción de disyunciones de literales
+  - <b>Forma Normal Conjuntiva (CNF)</b>: conjunción de disyunciones de literales <span class='examen' title='Dicho en clase (c04, c15): «se presenta una fórmula y os pregunta si está en FNC»'>Cae en examen</span>
     - Cada disyunción = <b>cláusula</b> · cláusula de un solo literal = <b>cláusula unitaria</b>
     - Toda fórmula proposicional pasa a CNF, pero puede crecer <b>exponencialmente</b>
     - <code>F = ∧_{i=1..n} ∨_{j=1..k_i} l_ij</code>
-  - Asignación = <b>modelo <code>M</code></b>; objetivo: encontrar un M que satisfaga F → al menos un literal de cada cláusula coincide con la asignación
+  - Asignación = <b>modelo <code>M</code></b>; objetivo: encontrar un M que satisfaga F → al menos un literal de cada cláusula coincide con la asignación <span class='examen' title='Dicho en clase (c04): determinar si una fórmula es satisfacible «también puede caer»'>Cae en examen</span>
   - Ejemplo de modelado: guardias de seguridad (cláusulas «la zona o una adyacente está vigilada»; límite de guardias = toda combinación de 3, 4 o 5 zonas tiene alguna sin vigilar)
 - DPLL
   - <b>Davis y Putnam (1960)</b>: eliminar variables por resolución lógica → memoria exponencial en el peor caso
@@ -42,7 +42,7 @@ orden: 3
   - Aleatoriedad: probabilidad de <b>escapar de regiones poco prometedoras</b>; permite <b>reiniciar</b> si no progresa
   - <b>GSAT</b>: cambia una variable al azar o la que minimice las cláusulas insatisfechas, alternando con una probabilidad (parámetro)
   - <b>WalkSAT</b>: elige al azar una <b>cláusula insatisfecha</b> y cambia una de sus variables (la que minimice cláusulas insatisfechas, o al azar según probabilidad)
-- Problemas de satisfacción de restricciones (CSP)
+- Problemas de satisfacción de restricciones (CSP) <span class='nocae' title='Dicho en clase (c04): modelar un problema como CSP o SAT no cae'>No cae</span>
   - Generalización de SAT: variables con <b>número finito de valores</b> y restricciones no limitadas a disyunciones
   - Tupla <code>&lt;X, D, C&gt;</code>: variables <code>X</code> · dominios <code>D_i = {v1,…,vm}</code> · restricciones <code>C</code> (cada <code>C_j</code> es una relación sobre <code>S_j ⊆ X</code>)
   - Asignación <b>consistente</b> (no viola restricciones) · <b>completa</b> (todas las variables asignadas) · <b>solución = consistente y completa</b>
@@ -52,7 +52,7 @@ orden: 3
   - Ejemplos: <b>coloreado de grafos</b> (teorema de 4 colores; mapas con 3), <b>planificación de horarios</b>, <b>distribución de tareas</b>, <b>sudoku</b>
 - Consistencia
   - Asignación no consistente ⇒ descarta solución → se usa para <b>simplificar</b> (preprocesado y durante la búsqueda)
-  - <b>Arco consistencia</b>: x e y son arco consistentes respecto a r sii para todo valor de <code>D_x</code> existe uno válido en <code>D_y</code> y viceversa
+  - <b>Arco consistencia</b>: x e y son arco consistentes respecto a r sii para todo valor de <code>D_x</code> existe uno válido en <code>D_y</code> y viceversa <span class='nocae' title='Dicho en clase (c04): «no incluyo preguntas de arco ni de camino consistencia»'>No cae</span>
     - Ej.: <code>x &gt; y</code>, <code>D_x={1,2,3,4}</code>, <code>D_y={2,3,4,5,6}</code> → <code>D_x={3,4}</code>, <code>D_y={2,3}</code>
     - Dominio vacío ⇒ <b>podar</b> la rama
     - <b>Propagación de restricciones</b>: iterar sobre las restricciones con variables cambiadas hasta que ningún dominio cambie

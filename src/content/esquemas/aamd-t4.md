@@ -13,7 +13,7 @@ orden: 4
     - <b>Nodo raíz</b>: nodo inicial, determinado por uno de los factores de la base de datos
     - <b>Nodos internos</b>: ni comienzo ni final; muchos ⇒ estructura muy compleja
     - <b>Nodo terminal</b> (hoja): valor de la clasificación final
-    - <b>Ramas</b>: las decisiones que llevan de un nodo a otro («sí»/«no»)
+    - <b>Ramas</b>: las decisiones que llevan de un nodo a otro («sí»/«no») <span class='nocae' title='Dicho en clase (c05): «no te voy a preguntar qué es una rama»'>No cae</span>
   - Cómo se lee para predecir <i>(guía del profesor)</i>
     - De la raíz a una hoja, comprobando en cada nodo la condición con los datos del caso
     - La hoja asigna la <b>clase mayoritaria</b> de sus ejemplos de entrenamiento; la proporción de cada clase en la hoja es la probabilidad estimada (así lo hace scikit-learn)

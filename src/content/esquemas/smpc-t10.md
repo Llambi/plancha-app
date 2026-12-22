@@ -12,10 +12,10 @@ orden: 10
   - Pasar de grandes cantidades de datos de píxeles de bajo nivel a información útil de nivel más alto
   - Detección de bordes, detección de líneas y segmentación; bordes y líneas son pasos importantes en una categoría de métodos de segmentación
 - Conceptos básicos
-  - <b>Segmentación</b>: encontrar regiones que representan <b>objetos o partes significativas</b> de ellos
+  - <b>Segmentación</b>: encontrar regiones que representan <b>objetos o partes significativas</b> de ellos <span class='examen' title='Dicho en clase (c08): segmentar es separar el objeto del fondo'>Cae en examen</span>
     - Necesaria antes de cualquier procesamiento a nivel superior al del píxel (identificar objetos reales, pseudo objetos o sombras)
   - Dos conceptos básicos (la mayoría de algoritmos los modifican, extienden o combinan)
-    - <b>Homogeneidad</b> dentro del objeto
+    - <b>Homogeneidad</b> dentro del objeto <span class='examen' title='Dicho en clase (c11): homogeneidad y contraste, «preguntas de examen seguras»'>Cae en examen</span>
     - <b>Contraste</b> con los objetos de su frontera
     - Medidas: escala de grises, color, textura; tras una segmentación preliminar, propiedades de nivel superior (forma, color)
   - Tres categorías principales
@@ -25,9 +25,9 @@ orden: 10
   - Crecimiento/contracción de regiones = subconjunto de los métodos de agrupación en regiones conexas, limitado al <b>dominio espacial</b>
   - Los métodos de detección de contorno son extensiones de la detección de bordes
 - Umbralización
-  - Entrada: imagen en escala de grises o en color · salida (caso más simple): <b>imagen binaria</b>
+  - Entrada: imagen en escala de grises o en color · salida (caso más simple): <b>imagen binaria</b> <span class='examen' title='Dicho en clase (c01, c16): la umbralización es «pregunta de examen seguro»'>Cae en examen</span>
     - Negro = fondo, blanco = primer plano (o viceversa)
-  - Un único parámetro: el <b>umbral de intensidad</b>
+  - Un único parámetro: el <b>umbral de intensidad</b> <span class='examen ins' title='Insinuado en clase (c11): funciona con contraste suficiente; falla con iluminación no uniforme'>Insinuado</span>
   - En una sola pasada se compara cada píxel con el umbral: mayor → p. ej. blanco; menor → negro
 - Detección de contornos
   - Muchos operadores se implementan con <b>máscaras de convolución</b>
@@ -43,7 +43,7 @@ orden: 10
     - <b>De banda</b>: binaria; se queda con los grises de una franja
     - <b>Multiumbral</b>: varios umbrales, un nivel de gris por clase (ya no es binaria)
     - <b>Semiumbral</b>: el fondo a 0 y el objeto conserva sus grises originales
-  - <b>Adaptativa</b> (variable): umbral distinto en cada punto <span class='mono'>U(x,y)</span> = media local de una ventana − C; para iluminación no uniforme
+  - <b>Adaptativa</b> (variable): umbral distinto en cada punto <span class='mono'>U(x,y)</span> = media local de una ventana − C; para iluminación no uniforme <span class='examen ins' title='Insinuado en clase (c11): alternativa cuando la iluminación no es uniforme'>Insinuado</span>
     - La ventana debe ser mayor que el objeto y menor que la escala a la que cambia la iluminación
   - Límites: decide píxel a píxel (ruido = puntos sueltos), no separa objetos en contacto y entrega una imagen binaria (hay que etiquetar componentes conexas)
 - Textura

@@ -6,6 +6,8 @@ export interface AsignaturaMeta {
   accent: string;
   /** Academic period id (see `PERIODOS`); groups subjects on the home. */
   periodo: string;
+  /** Exam format as told in class (issue #91); shown above the esquemas. */
+  examen?: string;
 }
 
 /** Academic periods, most recent first. */
@@ -64,6 +66,8 @@ export const ASIGNATURAS: Record<string, AsignaturaMeta> = {
     sigla: 'AAMD',
     accent: '#C2410C',
     periodo: '2026-2',
+    examen:
+      'Test de hora y media, con calculadora y sin programar; preguntas entre conceptuales y prácticas, parecidas a los laboratorios. No caen PLN/minería de textos, SVM, el proceso KDD ni los nombres de las partes del árbol.',
   },
   ig: {
     code: 'ig',
@@ -71,6 +75,8 @@ export const ASIGNATURAS: Record<string, AsignaturaMeta> = {
     sigla: 'IG',
     accent: '#7E22CE',
     periodo: '2026-2',
+    examen:
+      'Examen práctico de programación de hora y media: un único ejercicio con apartados que parte del ejemplo 9.1. Puntúa geometría 4, texturizado 3, proyecciones 2 e iluminación 1. Se permite Moodle y VS Code sin IA. No caen el tema 10 ni los callbacks.',
   },
   iaic: {
     code: 'iaic',
@@ -78,6 +84,8 @@ export const ASIGNATURAS: Record<string, AsignaturaMeta> = {
     sigla: 'IAIC',
     accent: '#BE185D',
     periodo: '2026-2',
+    examen:
+      'Hora y media: 4 preguntas cortas de 1,5 puntos y un problema de 4 puntos. Sin apuntes ni IA; calculadora científica no programable. Hay que aprobar el examen (60 % de la nota).',
   },
   smpc: {
     code: 'smpc',
@@ -85,6 +93,8 @@ export const ASIGNATURAS: Record<string, AsignaturaMeta> = {
     sigla: 'SMPC',
     accent: '#4D7C0F',
     periodo: '2026-2',
+    examen:
+      '10 preguntas tipo test (4 puntos; las erróneas no restan) y un caso práctico con 3 apartados de 2 puntos, de un solo bloque (agentes o imagen y voz). No memorístico, sin programar y sin fórmulas: hay que explicar todo lo que se sabe.',
   },
   te: {
     code: 'te',
@@ -92,6 +102,8 @@ export const ASIGNATURAS: Record<string, AsignaturaMeta> = {
     sigla: 'TE',
     accent: '#0369A1',
     periodo: '2026-2',
+    examen:
+      '90 minutos. Test de 20 preguntas (4 puntos; los errores restan) y un caso práctico de 6 puntos sobre IoT, GNSS o realidad extendida: dispositivos, funcionalidades y funcionamiento, coherentes entre sí. El tema 10 solo entra en el test.',
   },
 };
 

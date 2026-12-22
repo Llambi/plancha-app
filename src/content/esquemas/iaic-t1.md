@@ -16,7 +16,7 @@ orden: 1
 - Hitos de la IA
   - <span class='mono'>1936</span> Turing: máquina universal · el <b>problema de la parada es indecidible</b>
   - <span class='mono'>1943</span> primera definición formal de <b>neurona artificial</b> (McCulloch y Pitts)
-  - <span class='mono'>1950</span> <b>Test de Turing</b>: IA apta si un interlocutor humano no distingue si habla con persona o máquina · <b>Shannon</b> describe el ajedrez como problema de <b>búsqueda heurística</b>
+  - <span class='mono'>1950</span> <b>Test de Turing</b>: IA apta si un interlocutor humano no distingue si habla con persona o máquina · <b>Shannon</b> describe el ajedrez como problema de <b>búsqueda heurística</b> <span class='nocae' title='Dicho en clase (c01): «no tenéis que saber los años»; solo cultura general'>No cae</span>
   - <span class='mono'>1952</span> <b>Arthur Samuel</b>: primer programa competitivo con humanos a las <b>damas</b>
   - <span class='mono'>1957</span> <b>GPS</b> (General Problem Solver) de <b>Newell y Simon</b>: prueba teoremas y resuelve problemas de restricciones por inferencia lógica
   - <span class='mono'>1963</span> <b>redes semánticas</b> para conocimiento experto · 4 años después <b>Dendral</b> (reglas semánticas, compuestos orgánicos)

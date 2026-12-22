@@ -19,12 +19,12 @@ orden: 9
 - Web Semántica
   - Objetivo: <b>dotar a la web de significado</b>
   - Web 1.0 («sintáctica») → se pensó que la 2.0 sería la semántica, pero lo social/colaborativo la relegó a la <b>Web 3.0</b>
-  - <b>Pila de la Web Semántica</b>: URI/IRI → XML → RDF (intercambio de datos) → RDFS → OWL (ontología), SPARQL (consulta), RIF (reglas) → … → Trust → interfaz y aplicaciones
+  - <b>Pila de la Web Semántica</b>: URI/IRI → XML → RDF (intercambio de datos) → RDFS → OWL (ontología), SPARQL (consulta), RIF (reglas) → … → Trust → interfaz y aplicaciones <span class='nocae' title='Dicho en clase (c18, c19): las consultas SPARQL y DL Query no caen'>No cae</span>
 - Especificaciones: URI, RDF, RDFS y OWL
   - Estándares definidos con participación del W3C (excepción al «problema de los estándares»)
   - <b>URI</b> (<i>Uniform Resource Identifier</i>): cadena que identifica <b>unívocamente</b> un recurso
     - Frente a URL: la URL puede referir recursos que <b>varían en el tiempo</b> (URI, en teoría, fijos) y especifica cómo obtener el recurso
-  - <b>RDF</b> (<i>Resource Description Framework</i>)
+  - <b>RDF</b> (<i>Resource Description Framework</i>) <span class='examen' title='Dicho en clase (c16, c20): «expresa con RDF»: solo tripletas y rdf:type, sin clases'>Cae en examen</span>
     - Familia de especificaciones del W3C; nació como modelo de datos para <b>metadatos</b>; hoy el método más general para modelar información en recursos Web
     - <b>No nació para la Web Semántica</b>: recomendación W3C (serialización XML) en <span class='mono'>1999</span>
     - Similar al modelo entidad-relación; declaraciones <b>sujeto-predicado-objeto (SPO)</b> = <b>tripletas</b>
@@ -38,7 +38,7 @@ orden: 9
     - <code>rdfs:subClassOf</code>: <b>jerarquía de clases</b> (Gato subclase de Mascota)
     - <code>rdfs:domain</code> (clase del <b>sujeto</b>) y <code>rdfs:range</code> (clase del <b>objeto</b>) de una propiedad
     - <code>rdfs:label</code> (nombre legible) · <code>rdfs:comment</code> (comentarios)
-  - <b>OWL</b> (<i>Ontology Web Language</i>): familia de lenguajes para ontologías basada en RDF, serialización tipo XML, respaldada por el W3C
+  - <b>OWL</b> (<i>Ontology Web Language</i>): familia de lenguajes para ontologías basada en RDF, serialización tipo XML, respaldada por el W3C <span class='examen' title='Dicho en clase (c17, c20): en OWL, clases, ObjectProperty con dominio y rango e instancias'>Cae en examen</span>
     - Antecedentes: <b>DAML</b> + <b>OIL</b> → <b>DAML+OIL</b> (capa sobre RDFS)
     - Más <b>expresividad</b> que RDFS; especificaciones de 2004 y 2009 (OWL2), ambas en uso
     - Sublenguajes
@@ -52,10 +52,11 @@ orden: 9
   - Lenguaje: RDFS u OWL según la expresividad; con razonamiento, normalmente <b>OWL DL</b>
   - Elementos principales
     - <b>Clases</b>: modelado abstracto de un conjunto de elementos con características comunes (≈ POO)
-    - <b>Instancias</b> (<i>individuals</i>): objetos concretos de una clase
+    - <b>Instancias</b> (<i>individuals</i>): objetos concretos de una clase <span class='examen' title='Dicho en clase (c20): asociar definición y elemento: la instancia «es la que más errores da»'>Cae en examen</span>
     - <b>Atributos</b> (<i>Datatype Property</i>): el objeto de la tripleta es un <b>tipo de dato</b>; a diferencia de la POO, una clase puede tener valor
     - <b>Relaciones</b>: el objeto es una <b>clase o instancia</b> (Juan tienePareja María)
     - <b>Restricciones</b>: descripciones formales que deben cumplirse (p. ej. <code>owl:minCardinality 2</code>)
+    - En el examen se responde con <b>tripletas en texto</b>, sin diagrama; al instanciar hay que usar <b>los mismos nombres</b> de clases y propiedades del dominio <i>(contado en clase)</i>
     - <b>Axiomas</b>: conocimiento base que se supone cierto; sustentan la inferencia
     - <b>Reglas</b>: sentencias <b>if-then</b> (antecedente-consecuente); base de hechos + reglas + <b>razonador</b>
   - Software: editores (<b>Protégé</b>, KAON2, NeOn, OBo-Edit) y APIs (<b>Jena</b> y <b>OWL API</b> en Java; SemWeb y doNetRDF, rdflib, arc2, redland)

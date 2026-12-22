@@ -12,7 +12,7 @@ orden: 10
   - <b>Ley de Moore</b> (<b>Gordon Moore</b>, cofundador de Intel): la densidad de transistores se <b>duplica cada dos años</b>
     - Se cumplió bien de <b>1975 a 2015</b>; hoy mucho más lenta (22 → 14 nm en 2,5 años; 14 → 10 nm, 4–5 años; también Samsung y TSMC)
     - Límite físico: dimensiones de pocos átomos
-    - Reducir transistores: <b>menos consumo/calor</b> y <b>más frecuencia</b>; límite actual ~<span class='mono'>5 GHz</span> (Core i7-8086K)
+    - Reducir transistores: <b>menos consumo/calor</b> y <b>más frecuencia</b>; límite actual ~<span class='mono'>5 GHz</span> (Core i7-8086K) <span class='examen' title='Dicho en clase (c13): pregunta del test: ventajas de reducir transistores = «todas las anteriores»'>Cae en examen</span>
     - Alternativas convencionales (más núcleos) no igualan la evolución de Moore
   - <b>Computación cuántica</b>: basada en la mecánica cuántica; ciertos cálculos a velocidades muy superiores a cualquier computador clásico (p. ej. IBM Q)
     - Clásico: <b>bits</b> (0 o 1), procesados secuencialmente, uno a uno por núcleo
@@ -31,19 +31,19 @@ orden: 10
     - <b>Síntesis de medicamentos</b>: simulaciones químicas masivas
     - <b>Inteligencia artificial</b>: operaciones de redes neuronales mucho más rápidas
     - <b>Entregas más rápidas</b>: rutas óptimas con paradas dinámicas
-- Introducción a la investigación
+- Introducción a la investigación <span class='examen ins' title='Insinuado en clase (c15): el tema 10 solo entra en el test'>Insinuado</span>
   - <b>Ciencia</b> (RAE): conjunto de conocimientos obtenidos mediante la <b>observación y el razonamiento</b>, sistemáticamente estructurados, de los que se deducen principios y leyes generales con <b>capacidad predictiva</b> y <b>comprobables experimentalmente</b>
     - <b>Conocimiento</b> (constatación de verdad por experimentación) ≠ <b>creencia</b> (sin refutación)
     - El razonamiento puede adelantarse a la observación (ondas gravitacionales de Einstein, confirmadas en <b>2015</b>)
     - <b>Repetitividad</b> → verificar resultados; la <b>revisión por pares</b> asegura la calidad
   - <b>Método científico</b>: impulsores Aristóteles (también Sócrates, Platón), Ibn al-Haytham, Kepler, Galileo
-    - Pasos: <b>1 observación</b> → <b>2 hipótesis</b> → <b>3 experimentación</b> (confirmar o refutar) → <b>4 conclusión</b> (2 y 3 se repiten las veces necesarias)
+    - Pasos: <b>1 observación</b> → <b>2 hipótesis</b> → <b>3 experimentación</b> (confirmar o refutar) → <b>4 conclusión</b> (2 y 3 se repiten las veces necesarias) <span class='examen ins' title='Insinuado en clase (c15): la hipótesis es la pregunta del principio'>Insinuado</span>
     - Tipologías: lógico-deductivo, empírico-analítico, histórico…
     - Esencial: <b>«LA PREGUNTA»</b> como marco de trabajo, más que la tecnología o la técnica
   - <b>Búsqueda de información</b>: documentar el <b>«estado del arte»</b> antes de investigar
     - Preguntas guía: tema, periodo/espacio, propósito, tipo de información, disponibilidad y coste de las fuentes
     - <b>Tesis doctorales</b>: base de datos <b><code>TESEO</code></b> (tesis leídas en universidades españolas); también <b>Dialnet</b>, <b>Google Scholar</b> (papers y patentes)
-    - <b><code>DOI</code></b> (<i>Digital Object Identifier</i>): acceso seguro, unívoco y directo; se consulta en <b>Crossref</b>
+    - <b><code>DOI</code></b> (<i>Digital Object Identifier</i>): acceso seguro, unívoco y directo; se consulta en <b>Crossref</b> <span class='examen' title='Dicho en clase (c14): «creo que salió en el test»: DOI identifica de forma unívoca y permanente'>Cae en examen</span>
     - Redes sociales científicas: <b>ResearchGate</b> (gratuita, millones de investigadores) y <b>Academia.edu</b>
   - <b>Gestión bibliográfica</b>
     - Norma <b><code>ISO 690:2010</code></b> y su equivalente español <b><code>UNE-ISO 690:2013</code></b>: directrices de referencias
@@ -61,7 +61,7 @@ orden: 10
     - Posición en el ranking por materia (cuartiles, p. ej. Primer Cuartil en SCImago)
     - Otros criterios: gratuidad del acceso, tiempo de revisión (meses)
     - <b>Revisión por pares</b> rigurosa en revistas de calidad; sin ella, cuenta el prestigio del autor
-    - Firma consistente (estilo anglosajón de un apellido o apellidos unidos con guion) → <b><code>ORCID</code></b> (Open Research &amp; Contributor ID): registro único contra ambigüedad y duplicidad
+    - Firma consistente (estilo anglosajón de un apellido o apellidos unidos con guion) → <b><code>ORCID</code></b> (Open Research &amp; Contributor ID): registro único contra ambigüedad y duplicidad <span class='examen' title='Dicho en clase (c13): ORCID = identificador único de cada autor'>Cae en examen</span>
   - <b>Ética y legalidad</b>
     - <b>Plagio</b> (RAE: «copiar en lo sustancial obras ajenas, dándolas como propias»); intencionado o no, la inexperiencia no lo justifica
       - Citar la fuente aunque se reescriba; cita literal entrecomillada y referenciada

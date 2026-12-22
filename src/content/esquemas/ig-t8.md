@@ -17,7 +17,7 @@ orden: 8
   - Hay que considerar también la <b>orientación</b> de la superficie respecto a la luz → variaciones de intensidad → <b>percepción del volumen</b>
 - La fuente de luz
   - <b>Luz puntual</b>: como una pequeña bombilla en una posición concreta del espacio
-  - <b>No es un objeto visible</b>: su posición es un dato (en coordenadas del <b>mundo</b>) que se envía a los shaders
+  - <b>No es un objeto visible</b>: su posición es un dato (en coordenadas del <b>mundo</b>) que se envía a los shaders <span class='examen' title='Dicho en clase (c15): iluminación vale 1 punto: posición y color de la luz en coordenadas del mundo'>Cae en examen</span>
   - Se suele dibujar un <b>cubo blanco auxiliar</b> como referencia: <b>no ilumina</b>, se dibuja como cualquier objeto con su propia matriz model
   - Distinguir: fuente de luz (datos: posición, color) vs objeto auxiliar que la representa
   - Color de la luz: blanca/neutra = misma intensidad en las tres componentes RGB

@@ -21,7 +21,8 @@ orden: 4
   - <b>Rotación</b>: modifica la orientación
     - En <b>2D</b> alrededor de un <b>punto</b>; en <b>3D</b> alrededor de un <b>eje</b>
   - <b>Composición</b>: varias transformaciones consecutivas
-    - El resultado <b>depende del orden</b>: rotar y luego trasladar ≠ trasladar y luego rotar
+    - El resultado <b>depende del orden</b>: rotar y luego trasladar ≠ trasladar y luego rotar <span class='examen' title='Dicho en clase (c05, c12): orden inverso de las matrices: <code>model = T @ R @ S</code>'>Cae en examen</span>
+      - OpenGL usa <b>vectores columna</b>: para trasladar y luego rotar se escribe <span class='mono'>P'' = R·T·P</span> (al revés del orden deseado) <i>(contado en clase)</i>
 - ¿Por qué matrices?
   - Recalcular desde la CPU miles/millones de vértices en cada fotograma → <b>coste computacional muy elevado</b>
   - Una <b>matriz</b> representa la transformación de forma compacta y se aplica a todos los vértices en el vertex shader
@@ -47,7 +48,8 @@ orden: 4
     - <b>Escalado</b>: factores en la <b>diagonal principal</b> (<span class='mono'>sx, sy, sz, 1</span>)
     - <b>Traslación</b>: desplazamientos <span class='mono'>tx, ty, tz</span> en la <b>última columna</b>, resto identidad
     - <b>Rotación</b>: elementos con relaciones <b>trigonométricas</b>; alrededor de Z cambian las coordenadas del plano XY y <b>Z permanece invariable</b>
-  - En la práctica no se construyen a mano: librerías como <b>Pyrr</b>
+  - En la práctica no se construyen a mano: librerías como <b>Pyrr</b> <span class='examen ins' title='Insinuado en clase (c05): no hace falta saber construir las matrices, sí reconocerlas a simple vista'>Insinuado</span>
+    - En clase las transformaciones están programadas a mano en <code>transformations.py</code>; Pyrr solo para view y projection <i>(contado en clase)</i>
 - Uso de matrices en OpenGL moderno
   - Se envían de la CPU a la GPU mediante variables <b>uniform</b>
     - <b>Uniform</b>: mismo valor para todos los vértices de un objeto · <b>atributo</b>: puede variar por vértice

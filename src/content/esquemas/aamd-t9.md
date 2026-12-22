@@ -29,6 +29,7 @@ orden: 9
     - <b>Independencia</b>: sin patrón en los residuos
     - <b>Normalidad</b>: distribución normal centrada en 0
 - Regresión lineal múltiple
+  - <b>Término de interacción</b> β3·x1·x2: el efecto de x1 depende del valor de x2 (∂y/∂x1 = β1 + β3·x2); correlación no implica interacción <i>(contado en clase)</i> <span class='examen' title='Dicho en clase (c12): «si se te pide estimar una interacción»'>Cae en examen</span>
   - Extensión de la simple con <b>varias variables explicativas</b>
   - Mismas premisas, métodos de estimación e hipótesis de los residuos que en la simple
   - Ir quitando las variables con <b>p_values mayores</b> hasta quedarse con las que aportan; luego bondad de ajuste y análisis de residuos
@@ -44,7 +45,7 @@ orden: 9
   - Más conocido: <b>CART</b> (<i>Classification and Regression Trees</i>), <b>Breiman et al. (1984)</b>
   - Basado en <b>particionamiento recursivo</b>; clave = punto de división
   - División binaria en regiones <span class='mono'>R1</span> y <span class='mono'>R2</span> minimizando la <b>suma de cuadrados</b> en cada subconjunto
-- Máquinas de soporte vectorial (<b>SVM</b>)
+- Máquinas de soporte vectorial (<b>SVM</b>) <span class='nocae' title='Dicho en clase (c11): no se contó en clase, no se evalúa'>No cae</span>
   - Predicciones <b>sin modelos de probabilidad</b>; desarrolladas por <b>Vapnik en 1965</b>
   - Enfoque geométrico de <b>hiperplanos</b> → problema de optimización con restricciones
   - Objetivo: hiperplano que separe las clases (hay múltiples posibles); distintas estructuras de <i>kernel</i>

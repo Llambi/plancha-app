@@ -9,7 +9,7 @@ orden: 11
 
 - Dos áreas relacionadas (disciplinas académicas diferentes)
   - Objetivo común: modelos computacionales que descubran conocimiento del lenguaje natural (texto o voz)
-  - <b>Minería de textos</b>: análisis de textos escritos; importancia de la <b>frecuencia de aparición</b> de palabras y la relación entre conceptos
+  - <b>Minería de textos</b>: análisis de textos escritos; importancia de la <b>frecuencia de aparición</b> de palabras y la relación entre conceptos <span class='nocae' title='Dicho en clase (c13): PLN y minería de textos: «eso no va a caer en el examen»'>No cae</span>
     - Surge de la necesidad de analizar la información acumulada en texto (documentos, webs…)
   - <b>NLP</b> (procesamiento de lenguaje natural): que las máquinas realicen tareas que tomen como <i>input</i> el <b>lenguaje humano</b>
     - Ej.: asignar al usuario a un departamento de un <i>call center</i> según su respuesta

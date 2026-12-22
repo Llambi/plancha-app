@@ -12,7 +12,7 @@ orden: 1
   - <b>Programación Orientada a Agentes (AOP)</b>: paradigma que aporta conceptos de IA a entornos dominados por sistemas distribuidos
     - Modela una aplicación como colección de <b>agentes</b>: <b>autonomía, proactividad y capacidad de comunicarse</b> (entre sí, con el entorno y con usuarios)
     - <b>Proactivo</b> = toma la iniciativa sin estímulo explícito del usuario · <b>Comunicativo</b> = interactúa con otras entidades para lograr objetivos propios y ajenos
-    - Arquitectura intrínsecamente <b>de igual a igual</b> (peer-to-peer): cualquier agente puede iniciar comunicación o recibirla en cualquier momento
+    - Arquitectura intrínsecamente <b>de igual a igual</b> (peer-to-peer): cualquier agente puede iniciar comunicación o recibirla en cualquier momento <span class='examen' title='Dicho en clase (c14, c16): justificar por qué una aplicación de agentes es peer-to-peer'>Cae en examen</span>
   - Dominios industriales: control de procesos, diagnóstico de sistemas, fabricación, gestión logística, redes de transporte
   - Conviene construir MAS sobre un <b>middleware orientado a agentes</b> (infraestructura independiente del dominio) → el desarrollador se centra en la lógica de negocio
   - <b>JADE</b>: framework de desarrollo de agentes en <b>Java</b>
@@ -27,7 +27,7 @@ orden: 1
   - Tipos de agentes
     - <b>Autónomos</b>: operan sin intervención directa de humanos u otros agentes
     - <b>Sociales</b>: cooperan con humanos u otros agentes
-    - <b>Reactivos</b>: perciben el entorno y responden oportunamente a sus cambios
+    - <b>Reactivos</b>: perciben el entorno y responden oportunamente a sus cambios <span class='examen' title='Dicho en clase (c16): clasificar un agente como reactivo o proactivo'>Cae en examen</span>
     - <b>Proactivos</b>: comportamiento dirigido por metas, toman la iniciativa
   - Propiedades opcionales: <b>móvil</b> (viaja entre nodos), <b>veraz</b> (no comunica información falsa a propósito), <b>benevolente</b> (intenta hacer lo que se le pide), <b>racional</b> (actúa para alcanzar sus metas), <b>aprende</b> (se adapta)
 - Arquitecturas de agente (4 grupos)
@@ -36,18 +36,18 @@ orden: 1
     - Entorno representado simbólicamente y manipulado con mecanismos de razonamiento
     - ✓ Conocimiento humano simbólico → fácil de codificar y entender
     - ✗ Difícil traducir el mundo real a símbolos · tiempo de ejecución alto (resultados tardíos)
-  - <b>Reactivas</b>
+  - <b>Reactivas</b> <span class='examen' title='Dicho en clase (c14): reglas estímulo-acción sin modelo simbólico ni planificación'>Cae en examen</span>
     - Asignación directa <b>situación → acción</b> (estímulo–respuesta según datos de sensores); sin modelo simbólico central
     - <b>Arquitectura de subsunción de Brooks</b>: capas de <b>máquinas de estado finito</b> conectadas a sensores; jerarquía de comportamientos (niveles inferiores con menos control que los superiores)
       - Inteligencia como <b>propiedad emergente</b>; perciben y actúan pero <b>no tienen un plan</b>
     - ✓ Más eficientes (responden más rápido, no razonan mejor) en entornos dinámicos · más simples de diseñar
     - ✗ Datos de sensor pueden no bastar · sin estado → casi imposible que <b>aprendan</b> · difícil diseñarlos para tareas específicas con muchos comportamientos
-  - <b>BDI (creencia, deseo, intención)</b>: probablemente las más populares; raíz filosófica, lógica modal
+  - <b>BDI (creencia, deseo, intención)</b>: probablemente las más populares; raíz filosófica, lógica modal <span class='examen' title='Dicho en clase (c02, c16): «con que os acordéis de esas 3 palabras, suficiente»'>Cae en examen</span>
     - Implementaciones: <span class='mono'>PRS, JAM, JACK, dMARS, JADEX</span>
     - <b>PRS (Procedural Reasoning System)</b>: 4 estructuras (creencias, deseos, intenciones, planes) + un <b>intérprete</b>
       - <b>Creencias</b>: información del entorno (puede ser incompleta o incorrecta)
       - <b>Deseos</b>: tareas/objetivos asignados
-      - <b>Intenciones</b>: deseos que el agente se ha <b>comprometido</b> a lograr
+      - <b>Intenciones</b>: deseos que el agente se ha <b>comprometido</b> a lograr <span class='examen' title='Dicho en clase (c02, c05): intenciones = deseos con los que se ha comprometido'>Cae en examen</span>
       - <b>Planes</b>: cursos de acción para alcanzar las intenciones
       - Intérprete: actualiza creencias, genera deseos, selecciona intenciones y elige la acción
   - <b>En capas (híbridas)</b>: comportamiento deliberativo y reactivo organizado en jerarquía de capas
@@ -66,7 +66,7 @@ orden: 1
   - <b>Coordinación</b>: que una comunidad de agentes actúe de forma coherente
     - Motivos: objetivos en conflicto · objetivos interdependientes · distintas capacidades/conocimientos · lograr objetivos más rápido repartiendo trabajo
   - Enfoques: organización, contratación, planificación multiagente y negociación
-    - <b>Estructuración organizacional</b>: roles, vías de comunicación, autoridad; técnica más simple (<b>maestro/esclavo</b>, cliente/servidor)
+    - <b>Estructuración organizacional</b>: roles, vías de comunicación, autoridad; técnica más simple (<b>maestro/esclavo</b>, cliente/servidor) <span class='examen ins' title='Insinuado en clase (c16): coordinación de igual a igual frente a maestro-esclavo'>Insinuado</span>
       - ✗ Impracticable en aplicaciones realistas; control centralizado contrario a la naturaleza descentralizada de los MAS
     - <b>Contract Net</b>: estructura descentralizada de mercado; roles <b>administrador (gestor) y contratista</b>
       - Si un agente no puede resolver un problema, lo descompone en subproblemas

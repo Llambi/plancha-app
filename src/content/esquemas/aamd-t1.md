@@ -28,13 +28,13 @@ orden: 1
   - <b>McCulloch y Pitts (1943)</b>: primer trabajo reconocido; modelo de redes neuronales artificiales capaz de aprender
   - Años 80: redes neuronales <b>multicapa</b> populares (funciones no lineales, gran precisión, pero <b>poco interpretables</b>)
   - <b>Quinlan</b>: árboles de decisión <span class='mono'>ID3</span> (1986) y <span class='mono'>C4.5</span> (1993) → modelos en forma de reglas/árboles fácilmente interpretables
-  - <b>Boser, Guyon y Vapnik (1992)</b>: primer artículo sobre <b>SVM</b> (métodos kernel, problemas no lineales)
+  - <b>Boser, Guyon y Vapnik (1992)</b>: primer artículo sobre <b>SVM</b> (métodos kernel, problemas no lineales) <span class='nocae' title='Dicho en clase (c11): «lo que yo no cuento en las clases no lo considero en la evaluación» (SVM)'>No cae</span>
   - Internet: combinación de BD con <i>data stream</i>, bases documentales (XML, ontologías…)
   - ~2000: <i>data warehouse</i> y <i>business intelligence</i> (extraen de fuentes heterogéneas, unifican formato, agregan)
   - Finales de los 90: <b>minería de texto</b> (información no estructurada de documentos → índices/etiquetas)
   - Principios del s. XXI: <b>análisis de opiniones</b> (<i>sentiment analysis</i>, Liu 2010): sentimientos positivos/negativos
   - <b>Big data</b>: datos estructurados y no estructurados de gran tamaño, no tratables con herramientas convencionales → formatos variados + paralelizar en múltiples máquinas
-- Etapas del proceso KDD
+- Etapas del proceso KDD <span class='nocae' title='Dicho en clase (c03): «nadie te va a preguntar por el proceso de descubrimiento del conocimiento»'>No cae</span>
   - KDD (Roiger y Geatz, 2003): procedimiento general para extraer conocimiento útil, aprovechable y <b>previamente desconocido</b>; <b>complejo e iterativo</b>
   - «Ingeniería de conocimiento»: construir un sistema inteligente para obtener conocimiento a partir de datos
   - Inicio siempre: <b>identificar el objetivo</b> / definir el problema, con participación de todo el personal implicado (criterios de éxito)
@@ -50,8 +50,9 @@ orden: 1
     - <b>Reducción horizontal</b>: elimina tuplas idénticas (generalizar en jerarquía o discretizar, p. ej. edad → rango)
     - <b>Reducción vertical</b>: elimina atributos insignificantes o redundantes (llaves, columnas dependientes como edad y fecha de nacimiento)
   - Etapa 5 · <b>Minería de datos</b>: técnicas estadísticas o de IA para extraer patrones y representarlos mediante un modelo
-    - <b>Predictivos</b>: estiman valores futuros de la variable objetivo (dependiente/clase) a partir de variables independientes/predictivas
+    - <b>Predictivos</b>: estiman valores futuros de la variable objetivo (dependiente/clase) a partir de variables independientes/predictivas <span class='examen' title='Dicho en clase (c02): «seas capaz de distinguir entre estos tipos de modelos»'>Cae en examen</span>
       - <b>Clasificación</b> (categorías o variables dicotómicas) vs <b>regresión</b> (variables continuas)
+    - Para saber si es clasificación o regresión hay que mirar el <b>target</b>: cualitativo → clasificación; continuo → regresión <i>(contado en clase)</i>
     - <b>Descriptivos</b>: identifican tendencias que resumen los datos, no predicen (reglas de asociación, patrones secuenciales, <i>clustering</i>, correlaciones)
     - <b>Asociativos</b>: relaciones entre atributos; típico en <b>análisis de la cesta de la compra</b>
   - Etapa 6 · <b>Interpretación/evaluación</b>: ¿son útiles e interesantes los patrones? Posible repetir pasos previos; técnicas de visualización

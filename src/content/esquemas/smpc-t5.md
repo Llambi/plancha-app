@@ -22,7 +22,7 @@ orden: 5
   - Se añade con <code>addBehaviour()</code> (en <code>setup()</code> o desde otros comportamientos)
   - Dos métodos abstractos
     - <code>action()</code>: operaciones a realizar cuando se ejecuta
-    - <code>done()</code>: booleano; indica si ha terminado y debe eliminarse del conjunto de comportamientos
+    - <code>done()</code>: booleano; indica si ha terminado y debe eliminarse del conjunto de comportamientos <span class='examen' title='Dicho en clase (c15, c16): diferencia entre action() y done()'>Cae en examen</span>
   - Planificación y ejecución
     - Varios comportamientos concurrentes, pero planificación <b>cooperativa</b> (no como hilos Java): <code>action()</code> se ejecuta <b>hasta que retorna</b>
     - El programador decide cuándo se pasa de un comportamiento a otro
@@ -35,18 +35,18 @@ orden: 5
     - Si se crean hilos Java nuevos, estas ventajas dejan de ser válidas
     - Sin comportamientos disponibles, el hilo del agente <b>duerme</b> (no consume CPU)
   - Tipos primarios
-    - <b>One-shot</b> (<code>OneShotBehaviour</code>): <code>action()</code> una sola vez; <code>done()</code> devuelve <code>true</code>
+    - <b>One-shot</b> (<code>OneShotBehaviour</code>): <code>action()</code> una sola vez; <code>done()</code> devuelve <code>true</code> <span class='examen' title='Dicho en clase (c14, c16): OneShot, una vez; Cyclic, siempre'>Cae en examen</span>
     - <b>Cíclicos</b> (<code>CyclicBehaviour</code>): nunca se completan; <code>done()</code> devuelve <code>false</code>; se repite hasta que termina el agente
     - <b>Genéricos</b> (<code>Behaviour</code>): disparador de estado (p. ej. variable <code>step</code>); terminan cuando se cumple una condición
     - Se pueden <b>componer</b> comportamientos para tareas complejas
   - Otros métodos
     - <code>onStart()</code> (una vez antes del primer <code>action()</code>) y <code>onEnd()</code> (una vez tras <code>done()</code> = true); implementación vacía por defecto
-    - <code>removeBehaviour()</code> (clase Agent) interrumpe un comportamiento → <b>no se invoca <code>onEnd()</code></b>
+    - <code>removeBehaviour()</code> (clase Agent) interrumpe un comportamiento → <b>no se invoca <code>onEnd()</code></b> <span class='examen' title='Dicho en clase (c05): removeBehaviour no llama a onEnd'>Cae en examen</span>
     - Variable <code>myAgent</code>: apunta al agente que ejecuta el comportamiento
     - Para ejecutar un Behaviour por segunda vez hay que llamar antes a <code>reset()</code>
   - Operaciones de planificación temporal (<span class='mono'>jade.core.behaviours</span>)
     - <code>WakerBehaviour</code>: ejecuta el método abstracto <code>onWake()</code> tras un tiempo de espera (constructor) y concluye
-    - <code>TickerBehaviour</code>: ejecuta <code>onTick()</code> repetidamente cada periodo; nunca termina salvo que se elimine o se llame a <code>stop()</code>
+    - <code>TickerBehaviour</code>: ejecuta <code>onTick()</code> repetidamente cada periodo; nunca termina salvo que se elimine o se llame a <code>stop()</code> <span class='examen' title='Dicho en clase (c14, c16): Ticker para tareas periódicas'>Cae en examen</span>
 - Comportamientos del comprador
   - <code>compra()</code> añade un <code>TickerBehaviour</code> <code>GestorCompras</code> (tick cada minuto) que, en cada tick, lanza un <code>Negociador</code> con los vendedores
     - Termina si el libro se compra o vence el plazo

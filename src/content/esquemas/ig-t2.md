@@ -25,6 +25,7 @@ orden: 2
     - <code>glfw.poll_events()</code> procesa eventos · <code>glfw.swap_buffers(window)</code> intercambia búferes
   - <b>Doble búfer</b>: evita el <b>parpadeo</b>/artefactos
     - <b>Frontal</b>: muestra la imagen · <b>trasero</b>: recibe los comandos de dibujo · al terminar se intercambian
+      - <code>swap_buffers</code> vuelca el búfer trasero al delantero para evitar parpadeos <i>(contado en clase)</i>
   - Contexto activo ≠ poder dibujar: hay que definir explícitamente datos y comportamiento del pipeline
 - El pipeline gráfico: visión general
   - Transforma geometría 3D <span class='mono'>(x, y, z)</span> en <b>píxeles 2D</b>; etapas especializadas ejecutadas en paralelo en la GPU

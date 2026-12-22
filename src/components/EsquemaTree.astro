@@ -158,4 +158,39 @@ const mmLabel = truncateLabel(temaLabel(num, titulo));
     border-radius: 5px;
     padding: 0.05em 0.35em;
   }
+  /* Exam marks (issue #91): «Cae en examen» (said in class) and «Insinuado». */
+  .esq-tree :global(.examen) {
+    display: inline-block;
+    margin-left: 0.35em;
+    padding: 0.05em 0.45em;
+    border-radius: 999px;
+    font-size: 0.72em;
+    font-weight: 700;
+    line-height: 1.4;
+    vertical-align: 0.1em;
+    white-space: nowrap;
+    background: var(--site-accent);
+    color: #fff;
+    cursor: help;
+  }
+  .esq-tree :global(.examen.ins) {
+    background: transparent;
+    color: var(--site-ink);
+    border: 1px dashed var(--site-accent);
+  }
+  .esq-tree :global(.nocae) {
+    display: inline-block;
+    margin-left: 0.35em;
+    padding: 0.05em 0.45em;
+    border-radius: 999px;
+    font-size: 0.72em;
+    font-weight: 700;
+    line-height: 1.4;
+    vertical-align: 0.1em;
+    white-space: nowrap;
+    color: var(--site-muted);
+    border: 1px solid var(--site-line);
+    text-decoration: line-through;
+    cursor: help;
+  }
 </style>

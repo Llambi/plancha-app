@@ -2262,6 +2262,18 @@
     - Aplicación Web Embedded
   correct:
     - 2
+- id: 2026_0630_02
+  asignatura: te
+  type: single
+  question: ¿Qué plataforma abierta permite la recogida y análisis de datos de sensores de dispositivos IoT, facilitando el desarrollo de proyectos “hazlo tú mismo” (DIY)?
+  options:
+    - SmartThings.
+    - Intel Edison.
+    - ThingSpeak.
+    - Samsung IoT.
+  correct:
+    - 2
+  explicacion: 'Solución no oficial: se deduce de lo explicado en clase (c09) y la ha confirmado el autor de PlanchaAPP. El documento original marcaba SmartThings, pero en clase SmartThings (Samsung) es una plataforma propietaria y ThingSpeak es la abierta para proyectos DIY.'
 - id: 2026_0630_03
   asignatura: te
   type: single
@@ -2273,6 +2285,18 @@
     - Su funcionamiento exclusivo en interiores.
   correct:
     - 1
+- id: 2026_0630_04
+  asignatura: te
+  type: single
+  question: ¿Qué es un “Customer Journey Map” (CJM) en la fase de análisis de UX?
+  options:
+    - Un diagrama visual que escenifica el proceso completo de interacción de un cliente con un producto o servicio.
+    - Un mapa de las rutas físicas que un cliente sigue para llegar a una tienda.
+    - Un documento técnico que especifica los requisitos de hardware, el software y los requisitos del sistema.
+    - Un plan de marketing para atraer nuevos clientes.
+  correct:
+    - 0
+  explicacion: 'Solución no oficial: se deduce de lo explicado en clase (c07) y la ha confirmado el autor de PlanchaAPP. El original no marca solución; el CJM es el diagrama del proceso completo de interacción del cliente, en la fase de análisis.'
 - id: 2026_0630_05
   asignatura: te
   type: single
@@ -2350,6 +2374,18 @@
     - A un protocolo de comunicación inalámbrica de bajo consumo para conectar accesorios.
   correct:
     - 1
+- id: 2026_0630_12
+  asignatura: te
+  type: single
+  question: ¿Qué modelo de computación para IoT propone procesar los datos en los propios dispositivos finales o cerca de la fuente de datos para minimizar la latencia?
+  options:
+    - Cloud Computing centralizado.
+    - Grid Computing.
+    - Edge Computing.
+    - Mainframe Computing.
+  correct:
+    - 2
+  explicacion: 'Solución no oficial: se deduce de lo explicado en clase (c10) y la ha confirmado el autor de PlanchaAPP. El original no marca solución; Edge procesa en el propio dispositivo o junto a él para reducir la latencia.'
 - id: 2026_0630_13
   asignatura: te
   type: single

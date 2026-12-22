@@ -27,7 +27,7 @@ orden: 2
     - <code>O(b^d)</code> = exponencial · <code>O(d)</code> = lineal en d
 - Búsqueda no informada (a ciegas)
   - No usa información del estado; no discrimina estados más o menos prometedores
-  - <b>Búsqueda en anchura</b> (amplitud)
+  - <b>Búsqueda en anchura</b> (amplitud) <span class='examen ins' title='Insinuado en clase (c20): anchura y profundidad sobre un grafo, junto con A*'>Insinuado</span>
     - Expande por <b>niveles/capas</b> (misma <code>g</code> en una capa) · <b>cola FIFO</b> · nunca reexpande (cada estado sale con su g mínima)
     - <b>Completa</b>; <b>óptima si el coste de las acciones es uniforme</b>
     - Tiempo y espacio <code>O(b^d)</code> → el factor más limitante suele ser la <b>memoria</b>
@@ -49,10 +49,10 @@ orden: 2
 - Búsqueda informada
   - Usa una <b>función heurística</b> <code>h(s)</code> dependiente del estado para estimar cómo de prometedor es un nodo (p. ej. distancia euclídea)
   - Función de evaluación: <code>f(s) = α·g(s) + β·h(s)</code>; menor f = más idóneo; los pesos caracterizan el algoritmo
-  - Heurísticas = solución de una <b>versión relajada</b> del problema (quitar carreteras, ignorar capacidad de ascensores)
+  - Heurísticas = solución de una <b>versión relajada</b> del problema (quitar carreteras, ignorar capacidad de ascensores) <span class='nocae' title='Dicho en clase (c03, c20): definir una heurística o modelar el problema no cae'>No cae</span>
   - Propiedades de una heurística
-    - <b>Admisible</b>: <b>nunca sobreestima</b> el coste a la meta más próxima; toda relajación da una heurística admisible; valores más altos ⇒ más informada
-    - <b>Consistente</b>: la f de un hijo nunca es menor que la del padre (f monotónicamente creciente) · <code>h(s) ≤ c(s,s') + h(s')</code>
+    - <b>Admisible</b>: <b>nunca sobreestima</b> el coste a la meta más próxima; toda relajación da una heurística admisible; valores más altos ⇒ más informada <span class='examen' title='Dicho en clase (c03, c15): ¿la heurística es admisible? basta un nodo con h mayor que el coste real'>Cae en examen</span>
+    - <b>Consistente</b>: la f de un hijo nunca es menor que la del padre (f monotónicamente creciente) · <code>h(s) ≤ c(s,s') + h(s')</code> <span class='examen' title='Dicho en clase (c03, c15): definición de consistencia'>Cae en examen</span>
     - <b>Consistente ⇒ admisible</b>, pero no al revés
   - <b>Algoritmo de escalada</b>: elegir siempre el sucesor de menor h
     - <b>No completo</b> (ciclos, <b>mínimos locales</b>) y sin garantía de optimalidad
@@ -63,8 +63,9 @@ orden: 2
     - Si se genera un estado con menor g: actualizar punteros y reinsertar en abierta
     - Casos según los pesos
       - <code>f = g</code>: <b>anchura con costes</b>; f monótona, nunca reexpande, <b>óptima</b>
-      - <code>f = h</code>: <b>búsqueda avariciosa o voraz</b>; converge rápido, <b>sin garantía de optimalidad</b>, depende de la heurística
-      - <code>f = g + h</code>: <b>A*</b>; <b>óptimo si h es admisible</b>; si h es <b>consistente</b> nunca reexpande y ningún otro algoritmo óptimo con la misma heurística expande menos nodos
+      - <code>f = h</code>: <b>búsqueda avariciosa o voraz</b>; converge rápido, <b>sin garantía de optimalidad</b>, depende de la heurística <span class='examen ins' title='Insinuado en clase (c03): la avariciosa no garantiza la ruta óptima'>Insinuado</span>
+      - <code>f = g + h</code>: <b>A*</b>; <b>óptimo si h es admisible</b>; si h es <b>consistente</b> nunca reexpande y ningún otro algoritmo óptimo con la misma heurística expande menos nodos <span class='examen' title='Dicho en clase (c05, c20): A* «suele caer bastante»: abierta y cerrada por iteración, ruta y coste'>Cae en examen</span>
+        - En el examen la heurística viene dada: hay que escribir abierta y cerrada en cada iteración (nodo y f) y, al final, la <b>ruta y su coste</b> <i>(contado en clase)</i>
       - <code>f = g + W·h</code>, <code>W &gt; 1</code>: <b>A* ponderado</b>; puede hacer h inadmisible, no asegura optimalidad (óptimo en un factor de W); entre avariciosa y A*
     - Ponderar <code>g</code> no tiene sentido (reduce la guía de la heurística); ponderar ambos equivale a ponderar uno
     - <b>Romper empates</b> en la misma capa f: expandir primero el de <b>menor h</b>; crítico en la última capa f (domina el tamaño del árbol)
