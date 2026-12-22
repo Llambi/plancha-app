@@ -37,6 +37,11 @@ const EXPECTED: Record<string, Record<string, Letter>> = {
     'b26-09': 'B',
     'b26-10': 'B',
   },
+  te: {
+    '2026_0630_02': 'C',
+    '2026_0630_04': 'A',
+    '2026_0630_12': 'C',
+  },
 };
 
 const load = (code: string) =>
