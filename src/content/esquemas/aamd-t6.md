@@ -16,9 +16,10 @@ orden: 6
     - Puede incluir <span class='mono'>Sino</span> para otro consecuente
   - <b>Ventaja</b> frente a los árboles: se puede <b>añadir una regla sin afectar al resto</b> (en un árbol habría que rehacerlo)
     - Si el orden de ejecución importa, incorporar nuevas reglas con cuidado (Witten y Frank, 2005)
-  - De un árbol a reglas <i>(guía del profesor)</i>
+  - De un árbol a reglas <i>(guía del profesor)</i> <span class='examen' title='Dicho en clase (c08): «esto puede ser una pregunta de examen»: reglas que se derivan de un árbol'>Cae en examen</span>
     - Cada camino de la raíz a una hoja es una regla: condiciones del camino = antecedente · clase de la hoja = consecuente
     - Ojo: respeta el sentido de cada rama (≤ o &gt;) en todo el camino; cambiar una sola desigualdad lleva a otra hoja
+  - Se pueden <b>reducir</b>: escribir la regla de la clase «sí» y «en cualquier otro caso, no» <i>(contado en clase)</i>
 - Medidas de evaluación de reglas
   - <b>Confianza</b>: probabilidad de que, dado un conjunto de eventos (A), suceda un elemento (B) → probabilidad condicional
   - <b>Soporte</b>: nº de ejemplos que cumplen antecedente y consecuente / nº total de ejemplos

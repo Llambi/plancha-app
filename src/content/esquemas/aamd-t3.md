@@ -31,7 +31,7 @@ orden: 3
   - <b>Texto</b> e <b>imágenes</b>
   - El preprocesamiento ocupa una parte significativa del tiempo de análisis
 - Transformaciones de datos
-  - <b>Normalización</b>: acotar las medidas a un rango más comprensible
+  - <b>Normalización</b>: acotar las medidas a un rango más comprensible <span class='examen ins' title='Insinuado en clase (c04): error muy común: normalizar o estandarizar no cambia la forma de la distribución'>Insinuado</span>
     - <b>z-Score</b>: <span class='mono'>v' = (v − Ā) / σ_A</span> (observación, media y desviación típica)
     - <b>Mini-max</b>: <span class='mono'>v' = (v − min_A)/(max_A − min_A) · (max_A' − min_A') + min_A'</span>
   - <b>Discretización</b>: de datos continuos a una variable discreta (representación más comprensible)
@@ -51,7 +51,7 @@ orden: 3
     - <b>Percentiles</b> (100-cuantiles)
     - Mediana = 2-cuantil = cuantil 0,5 = percentil 50
     - No existe un método único de cálculo (promediar o tomar la instancia superior)
-    - <b>IQR</b> (rango intercuartil) = Q3 − Q1: contiene la mitad central de las instancias
+    - <b>IQR</b> (rango intercuartil) = Q3 − Q1: contiene la mitad central de las instancias <span class='examen ins' title='Insinuado en clase (c04): boxplot con bigotes a 1,5 × IQR; fuera, posibles atípicos'>Insinuado</span>
   - Distribución <b>simétrica</b> (media = mediana, p. ej. normal) → la desviación estándar es buen indicador
   - Distribución <b>asimétrica</b> → usar la <b>mediana</b>; conocer mediana, Q1, Q3, mínimo y máximo
   - Asimetría y transformaciones <i>(guía del profesor)</i>
@@ -72,7 +72,7 @@ orden: 3
     - Interpretación geométrica: <span class='mono'>r = cos(α)</span>
     - Cerca de 0 → sin relación <b>lineal</b>; ojo: no prueba que no haya ninguna relación (puede ser no lineal) ni que la variable sea inútil para cualquier modelo <i>(guía del profesor)</i>
   - Variables categóricas
-    - <b>Chi-cuadrado</b>: mide la intensidad de la relación de las variables observadas; <b>0 = independencia total</b>; se contrasta con las tablas de Chi-cuadrado
+    - <b>Chi-cuadrado</b>: mide la intensidad de la relación de las variables observadas; <b>0 = independencia total</b>; se contrasta con las tablas de Chi-cuadrado <span class='examen ins' title='Insinuado en clase (c04): H0 = no hay relación; p-valor menor que el nivel → hay relación'>Insinuado</span>
     - <b>V de Cramer</b>: basada en Chi-cuadrado, <b>independiente del tamaño de la muestra</b>; <span class='mono'>V = √(χ² / (n(min[r,c] − 1)))</span>; 0 = sin relación, cercano a 1 = relación
 - Representaciones gráficas habituales
   - Continuas: <b><i>boxplot</i></b> (mediana y rango de dispersión) · <b>histograma</b> (distribución, dispersión, rangos frecuentes)

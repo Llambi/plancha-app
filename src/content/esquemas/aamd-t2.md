@@ -8,7 +8,7 @@ orden: 2
 ---
 
 - Tipos de aprendizaje automático (<i>machine learning</i>)
-  - <b>Supervisado</b>: usa ejemplos conocidos (con objetivo o etiqueta) para obtener inferencias
+  - <b>Supervisado</b>: usa ejemplos conocidos (con objetivo o etiqueta) para obtener inferencias <span class='examen ins' title='Insinuado en clase (c03, c04): supervisado = se conoce la variable objetivo'>Insinuado</span>
     - Problemas de <b>regresión</b> y de <b>clasificación</b>
     - Clasificación: identificar la clase de un símbolo, objeto o evento; también los que no son miembros de una clase
   - <b>No supervisado</b>: no dispone de ejemplos con objetivo o etiqueta conocido

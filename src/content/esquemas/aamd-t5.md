@@ -10,7 +10,7 @@ orden: 5
 - Objetivo
   - Evaluar la capacidad predictiva del modelo ante <b>nuevos datos</b>: clase estimada vs clase real
   - Permite escoger el algoritmo que mejores resultados dé
-- Matriz de confusión
+- Matriz de confusión <span class='examen' title='Dicho en clase (c07): dada una matriz de confusión, calcular o razonar algo sencillo'>Cae en examen</span>
   - Herramienta muy simple que da una idea clara de la capacidad predictiva de un algoritmo complejo
   - <b>TP</b> (verdaderos positivos): etiquetados positivos y realmente positivos
   - <b>TN</b> (verdaderos negativos): etiquetados negativos y realmente negativos
@@ -19,7 +19,7 @@ orden: 5
   - Ojo: comprueba si las filas son la clase <b>real</b> o la <b>predicha</b>; el FN entra en el cálculo del <i>recall</i> <i>(guía del profesor)</i>
   - En Python: <code>ConfusionMatrix(y_true, y_pred)</code> (pandas-ml), <code>plot(normalized=True)</code>
 - Métricas derivadas
-  - <b><i>Accuracy</i></b>: ratio de éxito; <span class='mono'>(TP + TN) / (TP + TN + FP + FN)</span>
+  - <b><i>Accuracy</i></b>: ratio de éxito; <span class='mono'>(TP + TN) / (TP + TN + FP + FN)</span> <span class='examen ins' title='Insinuado en clase (c06): la accuracy engaña con clases desequilibradas'>Insinuado</span>
   - <b>Sensibilidad / especificidad</b>: balance entre ser conservador y agresivo (no es lo mismo errar en la clase positiva que en la negativa; p. ej. test médico)
     - <b>Sensibilidad</b> = ratio de positivos correctamente clasificados: <span class='mono'>TP / (TP + FN)</span>
     - <b>Especificidad</b> = proporción de negativos correctamente clasificados: <span class='mono'>TN / (TN + FP)</span>
@@ -33,7 +33,7 @@ orden: 5
   - <b>RMSE</b> (raíz del error cuadrático medio): <span class='mono'>√(((p1 − x1)² + … + (pn − xn)²) / n)</span>
     - Penaliza más los <b>errores grandes</b> <i>(guía del profesor)</i>
   - <b>RRSE</b> (raíz del error cuadrático relativo): <span class='mono'>√(Σ(p_i − x_i)² / Σ(x_i − x̄)²)</span>, con <span class='mono'>x̄</span> la media de los valores reales
-- Estadístico de Kappa
+- Estadístico de Kappa <span class='examen' title='Dicho en clase (c07): «accuracy 0,95 y kappa 0,5, ¿qué pasa?» → desequilibrio de clases'>Cae en examen</span>
   - Evalúa la capacidad predictiva en una clasificación con un conjunto de <b>datos de prueba</b>
   - <span class='mono'>Kappa = (P_observada − P_estimada) / (1 − P_estimada)</span>
   - Cálculo <i>(guía del profesor)</i>
@@ -41,7 +41,8 @@ orden: 5
     - <span class='mono'>Pe</span> = concordancia por azar: para cada clase, (total de la fila / n) · (total de la columna / n), y se suman
   - Cerca de <b>1</b> → buen clasificador · cerca de <b>0</b> → mal clasificador
   - Rango posible de −1 (desacuerdo completo) a 1 (acuerdo completo); 0 si todo el acuerdo se debe al azar
-- Curva ROC (<i>receiver operating characteristic</i>)
+- Para la kappa hay que calcular la <b>probabilidad de acertar al azar</b> con las proporciones de clase real y predicha (en clase: p_obs 0,93, p_azar 0,844 → κ ≈ 0,55) <i>(contado en clase)</i>
+- Curva ROC (<i>receiver operating characteristic</i>) <span class='examen' title='Dicho en clase (c07): ROC y kappa: verdadero o falso, sin cálculos concretos'>Cae en examen</span>
   - Representación gráfica de la <b>sensibilidad contra la especificidad</b> para un clasificador <b>binario</b>
     - En la guía: sensibilidad frente a <b>1 − especificidad</b> (eje horizontal) <i>(guía del profesor)</i>
   - Objetivo: determinar qué modelo es mejor dentro de un conjunto de modelos
