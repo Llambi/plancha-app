@@ -1,6 +1,6 @@
 # Banco de preguntas AAMD (issue #87)
 # REGLA: enunciados y opciones VERBATIM de Enunciado_2026_ModeloC.docx. No editar a mano.
-# Respuestas calculadas sobre el CSV y confirmadas por Hugo. Pregunta 2 (nº de outliers) excluida: ninguna opción coincide.
+# Respuestas calculadas sobre el CSV y confirmadas por el autor de PlanchaAPP. Pregunta 2 (nº de outliers) excluida: ninguna opción coincide.
 - id: aamd-c2026-01
   asignatura: aamd
   type: single
@@ -12,7 +12,7 @@
     - 100, 90 y 5
   correct:
     - 0
-  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por Hugo; no figura en el enunciado.
+  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por el autor de PlanchaAPP; no figura en el enunciado.
 - id: aamd-c2026-03
   asignatura: aamd
   type: single
@@ -24,7 +24,7 @@
     - '53'
   correct:
     - 0
-  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por Hugo; no figura en el enunciado.
+  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por el autor de PlanchaAPP; no figura en el enunciado.
 - id: aamd-c2026-04
   asignatura: aamd
   type: single
@@ -36,7 +36,7 @@
     - '100'
   correct:
     - 0
-  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por Hugo; no figura en el enunciado.
+  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por el autor de PlanchaAPP; no figura en el enunciado.
 - id: aamd-c2026-05
   asignatura: aamd
   type: single
@@ -48,7 +48,7 @@
     - '0.17'
   correct:
     - 1
-  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por Hugo; no figura en el enunciado.
+  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por el autor de PlanchaAPP; no figura en el enunciado.
 - id: aamd-c2026-06
   asignatura: aamd
   type: single
@@ -60,7 +60,7 @@
     - '0.53'
   correct:
     - 3
-  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por Hugo; no figura en el enunciado.
+  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por el autor de PlanchaAPP; no figura en el enunciado.
 - id: aamd-c2026-07
   asignatura: aamd
   type: single
@@ -72,7 +72,7 @@
     - '0.42'
   correct:
     - 3
-  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por Hugo; no figura en el enunciado.
+  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por el autor de PlanchaAPP; no figura en el enunciado.
 - id: aamd-c2026-08
   asignatura: aamd
   type: single
@@ -84,7 +84,7 @@
     - No se cumplen las condiciones para realizar un clasificador trivial.
   correct:
     - 1
-  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por Hugo; no figura en el enunciado.
+  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por el autor de PlanchaAPP; no figura en el enunciado.
 - id: aamd-c2026-09
   asignatura: aamd
   type: single
@@ -96,7 +96,7 @@
     - 10%
   correct:
     - 0
-  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por Hugo; no figura en el enunciado.
+  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por el autor de PlanchaAPP; no figura en el enunciado.
 - id: aamd-c2026-10
   asignatura: aamd
   type: single
@@ -108,7 +108,7 @@
     - '0.73'
   correct:
     - 3
-  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por Hugo; no figura en el enunciado.
+  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por el autor de PlanchaAPP; no figura en el enunciado.
 - id: aamd-c2026-11
   asignatura: aamd
   type: single
@@ -120,7 +120,7 @@
     - '0.9'
   correct:
     - 0
-  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por Hugo; no figura en el enunciado.
+  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por el autor de PlanchaAPP; no figura en el enunciado.
 - id: aamd-c2026-12
   asignatura: aamd
   type: single
@@ -132,7 +132,7 @@
     - '0.11'
   correct:
     - 2
-  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por Hugo; no figura en el enunciado.
+  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por el autor de PlanchaAPP; no figura en el enunciado.
 - id: aamd-c2026-13
   asignatura: aamd
   type: single
@@ -144,7 +144,7 @@
     - '0.13'
   correct:
     - 1
-  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por Hugo; no figura en el enunciado.
+  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por el autor de PlanchaAPP; no figura en el enunciado.
 - id: aamd-c2026-14
   asignatura: aamd
   type: single
@@ -156,4 +156,4 @@
     - '0.000'
   correct:
     - 1
-  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por Hugo; no figura en el enunciado.
+  explicacion: Solución calculada reproduciendo el análisis sobre manufacturing_risk_assessment.csv (scikit-learn) y confirmada por el autor de PlanchaAPP; no figura en el enunciado.
