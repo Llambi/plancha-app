@@ -19,6 +19,8 @@ interface Props {
   figura?: string;
   figurasRespuesta?: string[];
   fuente?: string;
+  /** Hints told in class (HTML); shown apart from the model answer. */
+  notaClase?: string;
   apariciones?: number;
   /** False when the source has no model answer: the reveal button is replaced by a note. */
   hasModel?: boolean;
@@ -33,6 +35,7 @@ const {
   figura,
   figurasRespuesta = [],
   fuente,
+  notaClase,
   apariciones,
   hasModel = true,
 } = Astro.props;
@@ -92,6 +95,15 @@ const mmLabel = truncateLabel(`${num ?? ''} · ${titulo || stripTags(enunciado)}
         {fuente && (apariciones ?? 0) > 1 && <span> · </span>}
         {(apariciones ?? 0) > 1 && <span>Aparece en {apariciones} modelos de examen</span>}
       </p>
+    )
+  }
+
+  {
+    notaClase && (
+      <details class="dq-clase">
+        <summary>Contado en clase</summary>
+        <div set:html={notaClase} />
+      </details>
     )
   }
 
@@ -218,6 +230,16 @@ const mmLabel = truncateLabel(`${num ?? ''} · ${titulo || stripTags(enunciado)}
   }
   .dq-nomodel {
     font-style: italic;
+  }
+  .dq-clase {
+    font-size: 0.85rem;
+    border-left: 3px solid var(--site-accent);
+    padding: 0.3rem 0.7rem;
+    margin: 0 0 0.6rem;
+  }
+  .dq-clase summary {
+    cursor: pointer;
+    font-weight: 600;
   }
   .dq-text {
     width: 100%;

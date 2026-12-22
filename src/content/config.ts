@@ -98,6 +98,7 @@ const desarrollo = defineCollection({
     figura: z.string().optional(), // statement figure, path under public/ (served via url())
     figurasRespuesta: z.array(z.string()).optional(), // model-answer images (e.g. solution slides)
     fuente: z.string().optional(), // exam label, verbatim from the source
+    notaClase: z.string().optional(), // hints told in class (HTML), not a model answer
     apariciones: z.number().int().optional(), // models where the identical statement appeared
   }),
 });
