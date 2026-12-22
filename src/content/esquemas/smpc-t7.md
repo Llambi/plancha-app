@@ -13,7 +13,7 @@ orden: 7
     - La vista es nuestro sentido primario; el sistema de visión humano es el sistema neurológico más sofisticado
     - Gran cantidad de datos por imagen → subáreas como <b>segmentación</b> y <b>compresión</b>
   - Dos áreas de aplicación según el receptor final
-    - <b>Visión por computador</b>: imágenes de salida para uso de un ordenador
+    - <b>Visión por computador</b>: imágenes de salida para uso de un ordenador <span class='examen' title='Dicho en clase (c14): el destinatario final es el ordenador; en procesamiento, una persona'>Cae en examen</span>
     - <b>Visión humana</b>: imágenes de salida para consumo humano
     - El <b>análisis de imágenes</b> es clave en ambas
   - Visión humana limitada a las longitudes de onda <b>visibles</b>; el ordenador trata casi todo el espectro EM (de rayos gamma a ondas de radio) y otras modalidades (ecografía, resonancia magnética)
@@ -45,7 +45,8 @@ orden: 7
 - Sistemas de captura de imágenes
   - Componentes: <b>hardware</b> (subsistema de adquisición, ordenador, dispositivos de visualización) y <b>software</b> (manipular, analizar, controlar adquisición y almacenamiento)
   - Cámaras <b>digitales</b> (formato similar al del ordenador) y <b>analógicas</b> (señal de vídeo continua; siguen en uso por base instalada, normas establecidas, bajo coste)
-  - Cámara analógica necesita un <b>capturador de fotogramas</b> (digitalizador)
+  - Cámara analógica necesita un <b>capturador de fotogramas</b> (digitalizador) <span class='examen' title='Dicho en clase (c16): la cámara analógica da señal continua; el digitalizador la muestrea'>Cae en examen</span>
+  - Tamaño de una imagen sin comprimir: 640 × 480 píxeles × 8 bits ≈ <b>300 KB</b> <i>(contado en clase)</i>
   - Estándares analógicos
     - Monocromo: <span class='mono'>RS170A, RS-330, RS-343A</span> (Norteamérica y Japón; RS-343A alta resolución 675-1023 líneas) · <span class='mono'>CCIR</span> (Europa)
     - Color: <b>NTSC</b> (Norteamérica, Japón, parte de Sudamérica; 525 líneas, 30 cuadros/60 campos por s) · <b>PAL</b> (norte de Europa) y <b>SECAM</b> (Francia, Rusia): 625 líneas, 25 cuadros/50 campos por s · entrelazado 2:1

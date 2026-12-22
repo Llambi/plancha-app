@@ -17,8 +17,8 @@ orden: 3
 - Los agentes software según JADE
   - Implementa la abstracción de agente en <b>Java</b> (API sencilla)
   - Agente <b>autónomo y proactivo</b>: no da retrollamadas ni referencias a su objeto; tiene <b>su propio hilo</b> de ejecución
-  - Agentes <b>débilmente acoplados</b> y pueden decir «no»: comunicación <b>asíncrona basada en mensajes</b>
-    - Sin dependencia temporal emisor–receptor · se nombran identidades, no referencias de objeto
+  - Agentes <b>débilmente acoplados</b> y pueden decir «no»: comunicación <b>asíncrona basada en mensajes</b> <span class='examen' title='Dicho en clase (c04, c15, c16): consecuencia práctica de la comunicación asíncrona'>Cae en examen</span>
+    - Sin dependencia temporal emisor–receptor · se nombran identidades, no referencias de objeto <span class='examen' title='Dicho en clase (c04): decisiones de diseño de JADE: autonomía, asincronía, identidad'>Cae en examen</span>
     - Receptores por agrupación intencional (p. ej. quienes prestan un servicio) o vía agente proxy
     - El receptor elige qué mensajes procesar y su prioridad; el emisor no se bloquea
     - Multidifusión como operación <b>atómica</b> (un envío con varios receptores)
@@ -45,7 +45,7 @@ orden: 3
     - <b>Tabla de contenedores (TC)</b>: referencias y direcciones de transporte de todos los contenedores
     - <b>GADT</b> (Tabla Global de Descriptores de Agentes): todos los agentes con ubicación y estado
     - Ejecuta los dos agentes especiales: <b>AMS</b> y <b>DF</b>
-  - <b>No es cuello de botella</b>: cada contenedor tiene caché del GADT
+  - <b>No es cuello de botella</b>: cada contenedor tiene caché del GADT <span class='examen ins' title='Insinuado en clase (c12): cada contenedor tiene una caché local del GADT'>Insinuado</span>
     - Busca primero en su <b>LADT</b> (tabla local); si falla, consulta al principal y cachea
     - Dirección caducada → excepción y refresco de caché · política de sustitución <b>LRU</b> (optimiza conversaciones largas)
   - Sí es <b>punto único de fallo</b> → <b>servicio de replicación principal</b> (varias instancias del contenedor principal: bootstrapping y control distribuidos)
@@ -53,8 +53,8 @@ orden: 3
     - Nombre = nombre local (definido por el usuario) + nombre de plataforma
     - Direcciones = terminales <b>MTP</b> (Protocolo de transporte de mensajes) de la plataforma; se pueden añadir MTP privados
   - Agentes especiales creados al lanzar el contenedor principal
-    - <b>AMS</b>: supervisa la plataforma, <b>páginas blancas</b> y ciclo de vida; cada agente debe inscribirse para obtener un AID válido
-    - <b>DF</b>: <b>páginas amarillas</b>; registro y búsqueda de servicios; acepta <b>suscripciones</b>; varios DFs pueden <b>federarse</b> (registros cruzados)
+    - <b>AMS</b>: supervisa la plataforma, <b>páginas blancas</b> y ciclo de vida; cada agente debe inscribirse para obtener un AID válido <span class='examen' title='Dicho en clase (c14, c16): «seguro que salen preguntas» de AMS y DF'>Cae en examen</span>
+    - <b>DF</b>: <b>páginas amarillas</b>; registro y búsqueda de servicios; acepta <b>suscripciones</b>; varios DFs pueden <b>federarse</b> (registros cruzados) <span class='examen' title='Dicho en clase (c14, c16): el DF evita listas estáticas de agentes'>Cae en examen</span>
 - Instalación y ejecución
   - Distribución principal + complementos (add-ons, muchos de la comunidad)
   - 5 archivos: <span class='mono'>jadeBin.zip</span> (jar precompilados), <span class='mono'>jadeDoc.zip</span> (documentación), <span class='mono'>jadeExamples.zip</span>, <span class='mono'>jadeSrc.zip</span>, <span class='mono'>jadeAll.zip</span> (los cuatro)
@@ -68,7 +68,8 @@ orden: 3
     - <span class='mono'>commons-codec-1.3.jar</span>: codec Base64
   - Hay que fijar el <b>CLASSPATH</b> (también con las clases de los agentes)
   - Lanzar: <code>java jade.Boot -gui</code> → contenedor principal + MTP HTTP + GUI
-    - La GUI la da el agente <b>RMA</b> (Agente de Monitoreo Remoto); puede penalizar el rendimiento
+    - La GUI la da el agente <b>RMA</b> (Agente de Monitoreo Remoto); puede penalizar el rendimiento <span class='examen' title='Dicho en clase (c05, c16): el RMA es la consola gráfica de la plataforma'>Cae en examen</span>
+      - Permite suspender, reanudar, clonar y migrar agentes, crear contenedores e instalar MTP; conviene restringirlo en producción por seguridad <i>(contado en clase)</i>
     - Contenedor no principal: opción <code>-container</code> con <code>-host</code> del principal
 - Paquetes JADE
   - <span class='mono'>jade.core</span>: núcleo y runtime; clase fundamental <code>jade.core.Agent</code>; subpaquetes de servicios de kernel

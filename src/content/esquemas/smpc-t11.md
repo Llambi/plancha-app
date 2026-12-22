@@ -21,16 +21,16 @@ orden: 11
   - Origen de las características
     - <b>Segmentación</b> → características del objeto
     - <b>Imagen transformada</b> → características basadas en información espectral de frecuencia espacial
-  - Tipos de características
+  - Tipos de características <span class='examen' title='Dicho en clase (c15, c16): indica dos tipos de características para describir un objeto'>Cae en examen</span>
     - <b>Propiedades geométricas</b> de objetos binarios
     - Características de <b>histograma</b>
     - Características <b>espectrales</b>
     - Características de <b>textura</b>
     - Características de <b>color</b>
 - Algoritmos de clasificación
-  - Toman las características extraídas para <b>clasificar automáticamente</b> los objetos de la imagen
+  - Toman las características extraídas para <b>clasificar automáticamente</b> los objetos de la imagen <span class='examen' title='Dicho en clase (c16): función de la clasificación de patrones'>Cae en examen</span>
   - Se desarrollan algoritmos de clasificación que usan la información de las características
-  - <b>Medidas de distancia o similaridad</b> para comparar objetos y sus <b>vectores de características</b>
+  - <b>Medidas de distancia o similaridad</b> para comparar objetos y sus <b>vectores de características</b> <span class='examen' title='Dicho en clase (c14, c16): las distancias comparan vectores de características'>Cae en examen</span>
 - Vocabulario (diapositivas)
   - <b>Característica</b>: propiedad medible expresada con un número · <b>vector de características</b> <span class='mono'>x = (x₁, …, xₙ)</span> · <b>patrón</b>: los valores medidos de un objeto · <b>espacio de características</b>: cada patrón es un punto
   - <b>Función discriminante</b> <span class='mono'>dₖ(x)</span>: se asigna la clase con mayor valor · <b>frontera de decisión</b>: donde dos funciones empatan

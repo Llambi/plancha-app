@@ -17,19 +17,19 @@ orden: 9
 - Transformada de Fourier
   - La más conocida y utilizada · desarrollada por <b>Jean Baptiste Joseph Fourier</b> para explicar la distribución de temperatura y la conducción del calor
   - Aplicaciones: vibraciones (ingeniería mecánica), circuitos (ingeniería eléctrica), procesamiento digital de imágenes
-  - Descompone una señal compleja en una <b>suma ponderada</b> de
+  - Descompone una señal compleja en una <b>suma ponderada</b> de <span class='examen' title='Dicho en clase (c16): término DC, fundamental y armónicos'>Cae en examen</span>
     - Un término de <b>frecuencia cero</b> (<b>término DC</b>, relacionado con el <b>valor medio</b>)
     - Términos <b>sinusoidales</b> (funciones de base), cada uno un <b>armónico</b> de la fundamental
   - <b>Fundamental</b>: frecuencia básica o más baja (también <b>primer armónico</b>); <b>armónicos</b> = múltiplos de la fundamental
   - Reconstrucción: sumar la fundamental y todos los armónicos, cada uno ponderado por su <b>coeficiente de transformada</b>
 - Filtrado en frecuencias
   - Se aplica Fourier a imágenes de niveles de gris → imagen en el dominio de las frecuencias
-  - Ventaja: es sencillo aplicar filtros que eliminen elementos que aparecen con cierta <b>periodicidad</b>
+  - Ventaja: es sencillo aplicar filtros que eliminen elementos que aparecen con cierta <b>periodicidad</b> <span class='examen' title='Dicho en clase (c15, c16): por qué es útil pasar la imagen al dominio de la frecuencia'>Cae en examen</span>
   - Posición en la matriz transformada
     - Componentes cercanas a cero (<b>las esquinas</b> de la matriz) → <b>bajas frecuencias</b>
-    - Componentes del <b>centro</b> → <b>altas frecuencias</b>
-  - Procesos clave: filtrado <b>paso bajo</b>, <b>paso alto</b> y <b>paso banda</b>
-  - <b>Teorema de la convolución</b>: convolución en el espacio ⇔ <b>producto</b> en frecuencia → filtrar = transformar, multiplicar por <span class='mono'>H(u,v)</span> y aplicar la transformada inversa
+    - Componentes del <b>centro</b> → <b>altas frecuencias</b> <span class='examen ins' title='Insinuado en clase (c10, c16): altas frecuencias en el centro de la matriz'>Insinuado</span>
+  - Procesos clave: filtrado <b>paso bajo</b>, <b>paso alto</b> y <b>paso banda</b> <span class='examen' title='Dicho en clase (c16): «de memoria»: paso bajo suaviza; paso alto realza bordes'>Cae en examen</span>
+  - <b>Teorema de la convolución</b>: convolución en el espacio ⇔ <b>producto</b> en frecuencia → filtrar = transformar, multiplicar por <span class='mono'>H(u,v)</span> y aplicar la transformada inversa <span class='examen ins' title='Insinuado en clase (c09, c10): justifica aplicar un operador de bordes por convolución'>Insinuado</span>
   - Filtro <b>notch</b> (elimina banda): borra puntos concretos del espectro (tramas de escaneo, interferencias) sin tocar el resto
   - Forma del filtro: <b>ideal</b> (corte brusco 0/1 → anillos) frente a <b>gaussiano</b> (atenúa poco a poco, sin anillos); Butterworth regula la transición con su orden
   - Paso alto = 1 − paso bajo · paso banda = paso bajo × paso alto

@@ -14,9 +14,9 @@ orden: 2
   - <b>FIPA ACL</b>: basado en la <b>teoría de los actos de habla</b> → mensajes = <b>actos comunicativos</b> (performativas)
     - <b>22 actos comunicativos</b>, basados en <b>ARCOL</b> (France Télécom): forma narrativa + semántica formal en <b>lógica modal</b> (consistente con BDI)
     - Más usados: informar, solicitar, estar de acuerdo, no entendido y rechazar
-    - Agente totalmente compatible: debe poder recibir cualquier CA y, como mínimo, responder <code>not-understood</code> si no puede procesarlo
+    - Agente totalmente compatible: debe poder recibir cualquier CA y, como mínimo, responder <code>not-understood</code> si no puede procesarlo <span class='examen ins' title='Insinuado en clase (c03): si no puede procesar un mensaje, responde not-understood'>Insinuado</span>
     - No obliga a un lenguaje de contenido: FIPA-SL, FIPA-KIF, FIPA-RDF; <b>solo FIPA-SL es estándar</b>
-  - Pila de comunicación FIPA (subcapas dentro de la capa de aplicación)
+  - Pila de comunicación FIPA (subcapas dentro de la capa de aplicación) <span class='examen' title='Dicho en clase (c03): «no os voy a preguntar las 7 capas», sí dónde va la ontología'>Cae en examen</span>
     - 1 <b>Transporte</b>: protocolos para <span class='mono'>IIOP, WAP, HTTP</span>
     - 2 <b>Codificación</b>: <span class='mono'>XML, String, BitEfficient</span> (este último para bajo ancho de banda)
     - 3 <b>Mensajería</b>: estructura independiente de la codificación; parámetros además del contenido (emisor, receptor, tipo, tiempos de espera)
@@ -50,7 +50,7 @@ orden: 2
     - Un agente que presta un servicio debe preservar su semántica: <b>no puede negarse arbitrariamente</b> (menos autonomía)
     - Mensajes: conjunto de clave-valor en FIPA ACL; pueden contener otros mensajes recursivamente; se codifican en <b>payload + envoltorio de transporte</b>
   - <b>Estructura de mensajes FIPA ACL (SC00061)</b>
-    - Único parámetro obligatorio: la <b>performativa</b> (lo habitual: también contenido, receptor y emisor)
+    - Único parámetro obligatorio: la <b>performativa</b> (lo habitual: también contenido, receptor y emisor) <span class='examen' title='Dicho en clase (c03): el único parámetro obligatorio es la performativa'>Cae en examen</span>
     - Codificaciones: <b>String (EBNF), XML y Bit-Efficient</b> · parámetros de usuario con prefijo <code>X-</code>
     - Parámetros: <code>performative</code>, <code>sender</code>, <code>receiver</code>, <code>reply-to</code> (a quién dirigir los siguientes mensajes), <code>content</code>, <code>language</code>, <code>encoding</code>, <code>ontology</code>, <code>protocol</code>, <code>conversation-id</code> (hilo de conversación), <code>reply-with</code> (expresión para identificar el mensaje), <code>in-reply-to</code> (acción a la que responde), <code>reply-by</code> (fecha límite de respuesta)
   - <b>Biblioteca de actos comunicativos (SC00037)</b>
@@ -79,11 +79,11 @@ orden: 2
   - <b>Protocolo de interacción request (SC00026)</b>
     - Iniciador pide a un participante una acción; este acepta o rechaza
     - <code>agree</code> si se requiere acuerdo explícito («notificación necesaria»); puede ser opcional (p. ej. acción muy rápida antes de <code>reply-by</code>)
-    - Tras acordar: <code>failure</code> · <code>inform-done</code> (solo indicar que se hizo) · <code>inform-result</code> (hecho + resultados)
-    - <code>conversation-id</code> único y no nulo, asignado por el iniciador
+    - Tras acordar: <code>failure</code> · <code>inform-done</code> (solo indicar que se hizo) · <code>inform-result</code> (hecho + resultados) <span class='examen' title='Dicho en clase (c14, c16): distinguir inform-done de inform-result'>Cae en examen</span>
+    - <code>conversation-id</code> único y no nulo, asignado por el iniciador <span class='examen' title='Dicho en clase (c16): explicar la función del conversation-id'>Cae en examen</span>
     - <code>not-understood</code> en cualquier punto puede terminar la interacción
     - Cancelación: meta-protocolo con el mismo <code>conversation-id</code>; respuesta <code>inform-done</code> o <code>failure</code>
-  - <b>Protocolo Contract Net</b>: iniciador quiere que participantes realicen una tarea optimizando una función (coste, tiempo…)
+  - <b>Protocolo Contract Net</b>: iniciador quiere que participantes realicen una tarea optimizando una función (coste, tiempo…) <span class='examen' title='Dicho en clase (c15): caso de examen con cfp, plazo, ofertas y oferta tardía'>Cae en examen</span>
     - Iniciador emite <code>cfp</code> (m propuestas) → participantes generan n respuestas: j <code>propose</code> e i = n−j rechazos
     - Tras la fecha límite, evalúa y elige (uno, varios o ninguno): l <code>accept-proposal</code> y k <code>reject-proposal</code>
     - Propuestas <b>vinculantes</b>; al terminar: <code>inform-done</code> / <code>inform-result</code>, o <code>failure</code>

@@ -15,7 +15,7 @@ orden: 12
   - Objetivo final: reconocer en tiempo real, con un <b>100 % de precisión</b>, todas las palabras inteligibles de cualquier persona, sin importar vocabulario, ruido, características de los altavoces o acento
   - Estado
     - Entrenado para un hablante individual: vocabularios mucho más grandes con precisión que puede superar el <b>90 %</b>
-    - Sistemas comerciales: corto entrenamiento, habla continua, amplio vocabulario; <b>98 %–99 %</b> en condiciones óptimas
+    - Sistemas comerciales: corto entrenamiento, habla continua, amplio vocabulario; <b>98 %–99 %</b> en condiciones óptimas <span class='examen' title='Dicho en clase (c14, c15, c16): solo en condiciones óptimas, no con ruido ni acentos'>Cae en examen</span>
     - Condiciones óptimas: habla ajustada a los datos de entrenamiento, adaptación adecuada del hablante, ambiente sin ruido
     - Hablantes con fuerte acento → tasas de reconocimiento mucho más bajas
   - Historia
@@ -30,6 +30,7 @@ orden: 12
   - Investigación centrada en tres características: <b>vocabularios grandes, habla continua e independencia del hablante</b>
 - Lingüística computacional
   - Disciplina entre la <b>lingüística y la informática</b>: aspectos computacionales de la facultad humana del lenguaje
+    - <b>Transcribir ≠ comprender</b>: el reconocimiento del habla convierte la voz en texto; entender la intención es tarea de la lingüística computacional <i>(contado en clase)</i> <span class='examen' title='Dicho en clase (c13, c15): qué distingue transcribir de comprender'>Cae en examen</span>
     - Pertenece a las <b>ciencias cognitivas</b> y se solapa con la <b>IA</b>; objetivo: modelos computacionales de la cognición humana
   - <b>Teórica</b>
     - Teorías formales sobre el conocimiento lingüístico para generar y comprender el lenguaje
@@ -45,7 +46,7 @@ orden: 12
 - Ampliación (diapositivas)
   - <b>Tasa de error por palabra</b>: <span class='mono'>WER = (S + D + I) / N</span> (sustituciones, borrados, inserciones; N = palabras de la referencia); precisión ≈ 1 − WER
   - Las cuatro independencias: del <b>hablante</b> (acento), del <b>tamaño del vocabulario</b>, de la <b>fluidez</b> (habla continua) y del <b>dispositivo de sonido</b>
-  - Etapas: procesamiento de la señal (análisis espectral, filtrado del ruido) → clasificación de fonemas (formantes; redes neuronales, HMM) → modelado de lenguaje (léxico, bigramas, prosodia)
-  - <b>Bigramas</b>: probabilidad de la siguiente palabra según la anterior; deciden entre homófonos («vaca»/«baca»); suavizado de Laplace para recuentos nulos
+  - Etapas: procesamiento de la señal (análisis espectral, filtrado del ruido) → clasificación de fonemas (formantes; redes neuronales, HMM) → modelado de lenguaje (léxico, bigramas, prosodia) <span class='examen ins' title='Insinuado en clase (c13): señal → fonemas → modelo de lenguaje'>Insinuado</span>
+  - <b>Bigramas</b>: probabilidad de la siguiente palabra según la anterior; deciden entre homófonos («vaca»/«baca»); suavizado de Laplace para recuentos nulos <span class='examen ins' title='Insinuado en clase (c13, c14): los homófonos los decide el modelo de lenguaje'>Insinuado</span>
   - Reconocer el habla (qué se dice) ≠ reconocer al locutor (quién lo dice)
   - Niveles del análisis lingüístico: fonología, morfología, sintaxis, semántica y <b>pragmática</b> (intención en contexto)

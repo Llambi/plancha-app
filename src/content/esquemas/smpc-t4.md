@@ -14,7 +14,7 @@ orden: 4
     - Lanzar en un contenedor: <code>java jade.Boot -container -host tatooine Pepe:HelloWorldAgent</code> (nombre local : clase, separados por dos puntos)
   - <b>RMA</b> (Agente de Monitoreo Remoto): consola gráfica de gestión
     - Clase <code>jade.tools.rma.rma</code>; normalmente con la opción <code>-gui</code>; menú <b>Tools</b> para lanzar otras herramientas
-    - Puede haber varios RMAs si tienen nombres distintos · al iniciarse se <b>suscribe al AMS</b>
+    - Puede haber varios RMAs si tienen nombres distintos · al iniciarse se <b>suscribe al AMS</b> <span class='examen' title='Dicho en clase (c05): el RMA lanzado con -gui se suscribe al AMS'>Cae en examen</span>
     - Panel izquierdo: árbol de contenedores con agentes como hojas (<code>jade.gui.AgentTree</code>); nodos: plataforma, contenedor y agente
     - Menú sobre <b>agente</b>: suspender, reanudar, matar, clonar, salvar, congelar, migrar, enviar mensaje ad hoc
     - Menú sobre <b>contenedor</b>: crear/cargar agente, instalar/eliminar MTP, guardar/cargar contenedor, terminarlo
@@ -22,7 +22,7 @@ orden: 4
     - Raíz «Plataformas de Agentes» (plural): controla también plataformas remotas FIPA con control limitado; necesita el <b>AID del AMS</b> remoto (nombre + dirección)
   - <b>DummyAgent</b> (<code>jade.tools.DummyAgent.DummyAgent</code>): envía estímulos (mensajes ACL personalizados) y recibe respuestas para probar otro agente
     - Mensajes guardables/cargables desde archivo · componentes <code>jade.gui.AclGui</code> y <code>jade.gui.AIDGui</code>
-  - <b>Sniffer</b> (<code>jade.tools.sniffer.Sniffer</code>): depura/documenta <b>conversaciones entre agentes</b>
+  - <b>Sniffer</b> (<code>jade.tools.sniffer.Sniffer</code>): depura/documenta <b>conversaciones entre agentes</b> <span class='examen ins' title='Insinuado en clase (c05): ver en tiempo real los mensajes sin detener el sistema'>Insinuado</span>
     - Se suscribe al AMS · cada flecha = un mensaje, cada color = una conversación
     - Guardar mensaje como texto o serializar una conversación en binario
     - Fichero <span class='mono'>sniffer.inf</span>: agentes a observar + filtro opcional de performativas; comodines <code>*</code> y <code>?</code>

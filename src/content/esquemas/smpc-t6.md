@@ -25,14 +25,15 @@ orden: 6
     - <code>PROPOSE</code>: oferta del vendedor (contenido = precio)
     - <code>ACCEPT_PROPOSAL</code>: aceptación = orden de compra
     - <code>REFUSE</code>: el libro no está en el catálogo
-  - Recepción: <code>receive()</code> devuelve el primer mensaje de la cola (y lo retira) o <code>null</code> si está vacía; <b>retorna de inmediato</b>
+  - Recepción: <code>receive()</code> devuelve el primer mensaje de la cola (y lo retira) o <code>null</code> si está vacía; <b>retorna de inmediato</b> <span class='examen' title='Dicho en clase (c14, c16): receive() no bloquea y devuelve null si el buzón está vacío'>Cae en examen</span>
   - Bloqueo de un comportamiento que espera mensajes
     - Comportamientos cíclicos (<code>PedirOfertas</code>, <code>OrdenarCompras</code>) que comprueban la cola en cada <code>action()</code> → bucle continuo intensivo en CPU
     - <code>block()</code> de <code>Behaviour</code>: <b>no es una llamada bloqueante</b>; marca el comportamiento como bloqueado para que no se planifique
     - Al llegar un mensaje nuevo, <b>todos</b> los comportamientos bloqueados vuelven a estar disponibles
-    - Patrón recomendado: <code>msg = myAgent.receive(); if (msg != null) {…} else { block(); }</code>
-  - <code>createReply()</code>: crea la respuesta fijando receptores y campos de control de conversación
-  - Selección de mensajes: plantillas <code>jade.lang.acl.MessageTemplate</code> en <code>receive(mt)</code>
+    - Patrón recomendado: <code>msg = myAgent.receive(); if (msg != null) {…} else { block(); }</code> <span class='examen' title='Dicho en clase (c06, c16): receive() + block(); «trampa de examen» con blockingReceive'>Cae en examen</span>
+      - Errores típicos: no comprobar <code>null</code> → <b>NullPointerException</b>; no llamar a <code>block()</code> → <b>espera activa</b> que dispara la CPU <i>(contado en clase)</i>
+  - <code>createReply()</code>: crea la respuesta fijando receptores y campos de control de conversación <span class='examen ins' title='Insinuado en clase (c15, c16): responder al emisor conservando los parámetros'>Insinuado</span>
+  - Selección de mensajes: plantillas <code>jade.lang.acl.MessageTemplate</code> en <code>receive(mt)</code> <span class='examen' title='Dicho en clase (c06, c14, c16): filtrar con MessageTemplate y MatchPerformative'>Cae en examen</span>
     - Devuelve el primer mensaje que encaja e ignora los demás · métodos factoría (p. ej. <code>MatchPerformative()</code>, <code>MatchConversationId()</code>, <code>MatchInReplyTo()</code>, <code>and()</code>)
   - Conversaciones complejas: secuencia de mensajes entre dos o más agentes con relaciones temporales y causales bien definidas
     - <code>Negociador</code> (comportamiento genérico por pasos): envía <code>CFP</code> a todos → recoge <code>PROPOSE</code>/rechazos y elige el mejor precio → <code>ACCEPT_PROPOSAL</code> al mejor → espera <code>INFORM</code> de confirmación y detiene el <code>GestorCompras</code>
