@@ -5,6 +5,7 @@ import EsquemaTree from '../../components/EsquemaTree.astro';
 import Minimap from '../../components/Minimap.astro';
 import { isNumberedTema } from '../../lib/minimap';
 import { meta } from '../../data/asignaturas';
+import { hasExamMarks } from '../../lib/exam-marks';
 
 export async function getStaticPaths() {
   const esquemas = await getCollection('esquemas');
@@ -19,6 +20,8 @@ export async function getStaticPaths() {
 
 const { code, temas } = Astro.props;
 const m = meta(code);
+
+const withMarks = temas.some((t) => hasExamMarks(t.body ?? ''));
 
 const temasRendered = await Promise.all(
   temas.map(async (t) => ({ data: t.data, Content: (await render(t)).Content })),
@@ -40,6 +43,23 @@ const temasRendered = await Promise.all(
     </p>
   </header>
 
+  {
+    (m.examen || withMarks) && (
+      <section class="exam-box" aria-label="El examen">
+        {m.examen && (
+          <p class="exam-format">
+            <b>Cómo es el examen (contado en clase):</b> {m.examen}
+          </p>
+        )}
+        {withMarks && (
+          <button class="exam-filter" type="button" aria-pressed="false" data-exam-filter>
+            Solo lo que cae en examen
+          </button>
+        )}
+      </section>
+    )
+  }
+
   <nav class="tema-nav" aria-label="Índice de temas">
     {
       temasRendered.map((t) => (
@@ -50,24 +70,75 @@ const temasRendered = await Promise.all(
     }
   </nav>
 
-  {
-    temasRendered.map((t) => (
-      <EsquemaTree
-        num={t.data.num}
-        titulo={t.data.titulo}
-        clave={t.data.clave}
-        bloque={t.data.bloque}
-        tema={t.data.tema}
-      >
-        <t.Content />
-      </EsquemaTree>
-    ))
-  }
+  <div class="esq-list" data-esq-list>
+    {
+      temasRendered.map((t) => (
+        <EsquemaTree
+          num={t.data.num}
+          titulo={t.data.titulo}
+          clave={t.data.clave}
+          bloque={t.data.bloque}
+          tema={t.data.tema}
+        >
+          <t.Content />
+        </EsquemaTree>
+      ))
+    }
+  </div>
 
   {temasRendered.length > 0 && <Minimap scope={`esquemas-${code}`} kind="esquema" />}
 </BaseLayout>
 
+<script>
+  // Issue #91: show only the esquema points marked as exam content.
+  const btn = document.querySelector<HTMLButtonElement>('[data-exam-filter]');
+  const list = document.querySelector<HTMLElement>('[data-esq-list]');
+  btn?.addEventListener('click', () => {
+    const on = btn.getAttribute('aria-pressed') !== 'true';
+    btn.setAttribute('aria-pressed', String(on));
+    list?.classList.toggle('solo-examen', on);
+  });
+</script>
+
 <style>
+  .exam-box {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem 1rem;
+    margin-bottom: 1.2rem;
+    padding: 0.7rem 0.9rem;
+    background: var(--site-surface);
+    border: 1px solid var(--site-line);
+    border-radius: 10px;
+  }
+  .exam-format {
+    flex: 1 1 28rem;
+    font-size: 0.88rem;
+    line-height: 1.5;
+  }
+  .exam-format b {
+    color: var(--site-accent);
+  }
+  .exam-filter {
+    font: inherit;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--site-ink);
+    background: transparent;
+    border: 1px solid var(--site-accent);
+    border-radius: 999px;
+    padding: 0.4rem 0.9rem;
+    cursor: pointer;
+  }
+  .exam-filter[aria-pressed='true'] {
+    background: var(--site-accent);
+    color: #fff;
+  }
+  .solo-examen :global(.esq:not(:has(.examen))),
+  .solo-examen :global(.esq-tree li:not(:has(.examen))) {
+    display: none;
+  }
   .ph {
     margin-bottom: 1.4rem;
   }
