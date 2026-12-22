@@ -10,6 +10,7 @@ orden: 8
 - Fundamentos de la cadena de bloques
   - Aporta a Internet algo de lo que carecía: la <b>confianza</b> (pagar sin comisiones bancarias, abrir un apartamento de Airbnb, voto electrónico sin fraude)
   - Técnicamente: <b>libro de registro distribuido</b> (<b><code>DLT</code></b>, <i>Distributed Ledger Technology</i>)
+    - Tipos de DLT: <b>con permisos</b> (redes privadas), <b>sin permisos</b> (públicas) e <b>híbridas</b> <i>(contado en clase)</i>
     - Una <b>lista</b> de <b>bloques</b> (cada uno con una o más transacciones), criptográficamente asegurados
     - Cada bloque contiene un <b>puntero hash</b> enlazado al <b>bloque anterior</b> → alterar uno altera todos los posteriores (inútil <i>hackear</i> un solo bloque)
     - Distribuida en una red de nodos <b>P2P</b> (sin punto único de <i>hackeo</i>); solo se actualiza por <b>consenso</b>
@@ -20,7 +21,7 @@ orden: 8
 - Plataformas: Bitcoin, Ethereum, Hyperledger
   - <b>Hyperledger</b>: paraguas de proyectos de la <b>Linux Foundation</b>; destaca <b>Hyperledger Fabric</b> (principalmente <b>IBM</b>)
   - <b>Sin permisos</b> (Bitcoin, Ethereum): cualquier nodo entra y sale cuando quiere
-  - <b>Con permisos</b> (Hyperledger): acceso y uso los determina el propietario u organización
+  - <b>Con permisos</b> (Hyperledger): acceso y uso los determina el propietario u organización <span class='examen' title='Dicho en clase (c11): «Bitcoin es una DLT sin permisos, importantísimo»; Hyperledger, con permisos'>Cae en examen</span>
   - <b>Criptomoneda nativa</b>: Bitcoin y Ethereum sí · Hyperledger <b>no</b> (no hace falta en despliegues corporativos/consorcios)
   - <b>Smart contracts</b>: solo <b>Ethereum e Hyperledger</b>
 - Contratos inteligentes (<i>Smart Contracts</i>)
@@ -39,13 +40,13 @@ orden: 8
     - Se difunde a los nodos, que <b>validan firmas y valor</b> antes de retransmitirla
     - La moneda queda definida como una <b>cadena de firmas digitales</b>; las erróneas/falsificadas no se transmiten
   - Claves públicas <b>cortas</b> (QR, teléfono) y seguras → <b>criptografía de curva elíptica</b>
-    - Clave de curva elíptica de <span class='mono'>256 bits</span> ≈ clave <code>RSA</code> de <span class='mono'>2048 bits</span>
+    - Clave de curva elíptica de <span class='mono'>256 bits</span> ≈ clave <code>RSA</code> de <span class='mono'>2048 bits</span> <span class='examen' title='Dicho en clase (c13): curva elíptica: claves más cortas con seguridad equivalente'>Cae en examen</span>
 - Minería de Bitcoins
   - Minero: ejecuta un programa que verifica transacciones incluyéndolas en el registro inalterable; colabora en funcionamiento y seguridad
   - Requiere gran capacidad de cómputo y hardware específico (múltiples GPUs)
   - Resuelve el problema criptográfico del consenso <b>prueba de trabajo</b> (<b><i>Proof of Work</i></b>)
   - El primero en resolverlo recibe Bitcoins nuevos; máximo <b>21 millones</b> de Bitcoins
-- Árboles de Merkle
+- Árboles de Merkle <span class='examen' title='Dicho en clase (c11): solo el concepto: el árbol de Merkle calcula los hashes de la cadena'>Cae en examen</span>
   - Patentado en <b>1979</b> por <b>Ralph Merkle</b>; árbol (binario o no) donde cada nodo no hoja lleva el <b>hash de la concatenación</b> de sus hijos
   - En blockchain: transacciones por pares → hash <code>SHA-256</code> → se repite hasta la <b>raíz</b> (un único hash)
   - Basta almacenar la raíz (se suele <b>firmar</b> para garantizar integridad)
@@ -64,7 +65,7 @@ orden: 8
     - <b><i>Paper wallets</i></b>: QR de la dirección pública y QR de la clave privada
     - Uso: importar la clave o <b>"barrer"</b> el paper wallet (tras ello ya no tiene valor)
   - <b><i>Hardware wallets</i></b> (p. ej. Ledger Nano S): USB; la <b>firma se hace en el propio dispositivo</b>, el wallet no accede a la clave privada
-  - <b>Casas de cambio</b> (<i>exchanges</i>)
+  - <b>Casas de cambio</b> (<i>exchanges</i>) <span class='examen ins' title='Insinuado en clase (c15): exchanges = cambio entre moneda y criptomoneda'>Insinuado</span>
     - Dan <b>liquidez</b>: cambio <b>FIAT</b> ↔ criptomonedas y entre criptomonedas/<i>tokens</i>; cobran comisiones
     - Órdenes a precio de mercado u otros criterios (apalancamiento, ventas a corto)
     - A diferencia de un wallet, <b>custodian los fondos</b> (apuntes en su BD); al depositar se cede el control de los activos

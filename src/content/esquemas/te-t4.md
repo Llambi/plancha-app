@@ -13,19 +13,19 @@ orden: 4
     - Persigue que sensaciones y percepciones del usuario sobre un producto sean óptimas
     - Engloba comportamiento, emociones y actitud al usar un producto o servicio
   - Conceptos que no deben confundirse
-    - <b>Consumidor</b>: compra o adquiere un producto o servicio
+    - <b>Consumidor</b>: compra o adquiere un producto o servicio <span class='nocae' title='Dicho en clase (c06): «intento que no salga este punto en los exámenes porque está en el tema mal»'>No cae</span>
     - <b>Cliente</b>: compra de forma habitual productos de la misma empresa
     - <b>Usuario</b>: quien disfruta del uso de un producto o servicio (al usarlo se produce una <b>interacción</b>)
   - La UX va más allá de la <b>usabilidad</b> (facilidad de uso: lograr objetivos de modo eficiente y efectivo), que es <b>uno de sus atributos</b>
-  - Componentes de la UX, en este orden: <b>utilidad → usabilidad → deseabilidad</b>
+  - Componentes de la UX, en este orden: <b>utilidad → usabilidad → deseabilidad</b> <span class='examen' title='Dicho en clase (c13): utilidad, usabilidad y deseabilidad, en ese orden'>Cae en examen</span>
     - Requiere conocer contextos y hábitos de uso y necesidades; depende también de <b>emociones</b>
   - <b>UXD</b> (User Experience Design) ≠ <b>UID</b> (User Interface Design)
-    - <b>UI</b>: aquello con lo que interactúa directamente el usuario, la cara visible (agrupación, iconos, indicadores visuales)
+    - <b>UI</b>: aquello con lo que interactúa directamente el usuario, la cara visible (agrupación, iconos, indicadores visuales) <span class='examen ins' title='Insinuado en clase (c06): UI es el medio; UX, la percepción global del usuario'>Insinuado</span>
     - <b>UX</b>: cómo disfruta globalmente el usuario del producto; la UI es el medio o herramienta
   - Definición resumen de UX: conjunto de factores que provocan una percepción positiva o negativa de un producto/servicio tras la interacción, incluyendo datos objetivos y <b>emociones</b>
 - Diseño centrado en el usuario (<code>DCU</code> / <code>UCD</code>, <i>User-Centered Design</i>)
   - Consenso: el mejor método para crear una adecuada UX
-  - Metodología centrada en satisfacer las necesidades concretas de los usuarios → mejor experiencia y máxima satisfacción
+  - Metodología centrada en satisfacer las necesidades concretas de los usuarios → mejor experiencia y máxima satisfacción <span class='examen' title='Dicho en clase (c06): pregunta del test: el factor clave es la satisfacción percibida por el usuario'>Cae en examen</span>
     - Adapta la tecnología a las expectativas del usuario; interfaces que minimizan la complejidad
     - Proceso fuertemente dirigido por la <b>información sobre los usuarios</b>
   - Tres preguntas previas bien documentadas: <b>¿quiénes?</b>, <b>¿por qué?</b> y <b>¿cómo?</b> se usará el producto
@@ -33,7 +33,8 @@ orden: 4
   - Cambia el paradigma: en otros procesos es el usuario quien debe adaptarse (curva de aprendizaje)
   - Proceso <b>cíclico e iterativo</b>; el <i>feedback</i> son la evaluación y las pruebas de usuarios; termina al alcanzar los objetivos de cada entrega
   - Norma <b><code>ISO 13407</code></b>: cuatro etapas
-    - Definición del <b>contexto de uso</b>
+    - La ISO 13407 hoy se llama <b>ISO 9241-210</b> (diseño centrado en el operador humano para sistemas interactivos) <i>(contado en clase)</i>
+    - Definición del <b>contexto de uso</b> <span class='examen' title='Dicho en clase (c06): pregunta del test: 1.ª etapa del DCU = contexto de uso'>Cae en examen</span>
     - <b>Especificación de requisitos</b>
     - Producir <b>soluciones de diseño</b>
     - <b>Evaluación</b> de las soluciones
@@ -51,7 +52,7 @@ orden: 4
   - <b>Investigación</b>: conocer la realidad y al usuario (implicar al cliente)
     - Mejor método: la <b>observación</b> (centrada en dificultades e ineficiencias) + análisis; los diseñadores ofrecen la solución (cita de Henry Ford: "un caballo más rápido")
     - <b>Encuestas y entrevistas</b>: cualitativas, preguntas estructuradas, postura <b>neutral</b>, guion escrito; <b><i>Focus Group</i></b> (interacción entre participantes)
-    - <b><i>Card sorting</i></b>: cómo ordenan y agrupan conceptos en tarjetas → <b>modelos mentales</b>
+    - <b><i>Card sorting</i></b>: cómo ordenan y agrupan conceptos en tarjetas → <b>modelos mentales</b> <span class='examen' title='Dicho en clase (c07, c15): técnicas de investigación de usuarios: «todas las anteriores»'>Cae en examen</span>
       - Cualitativo o cuantitativo · <b>abierto</b> (agrupación libre) o <b>cerrado</b> (grupos predefinidos)
       - Rápido, fiable y barato, pero puede inducir a errores sin análisis cuidadoso
     - <b>Aproximación etnográfica</b>: observador integrado en el ambiente ("microsociedad"); validar o inspirar
@@ -59,7 +60,7 @@ orden: 4
       - Ficha: nombre, edad, foto, ocupación, vida personal, preocupaciones, hábitos…
       - Escenario: situación concreta en la que el personaje interactúa con el producto
   - <b>Análisis</b>: interacción usuario-producto y <b>puntos de contacto</b>
-    - <b><code>CJM</code> (Customer Journey Mapping)</b> / viaje por la experiencia: diagrama del proceso completo, desde antes de la compra hasta el fin de uso
+    - <b><code>CJM</code> (Customer Journey Mapping)</b> / viaje por la experiencia: diagrama del proceso completo, desde antes de la compra hasta el fin de uso <span class='examen' title='Dicho en clase (c07): «el CJM está en la 2.ª fase (análisis)»; blueprint y prototipado no'>Cae en examen</span>
       - Con usuarios ficticios (diseño) o reales (vida útil)
       - Etapas definidas por <b>momentos</b> (objetivos, duración, eficiencia), <b>artefactos</b> (puntos de interacción críticos) y <b>sensaciones</b> (estado emocional)
       - Carácter visual y dinámico, trabajo en grupo en pizarra

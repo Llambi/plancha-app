@@ -8,16 +8,17 @@ orden: 3
 ---
 
 - Servicios basados en localización (<code>LBS</code>, <i>Location Based Services</i>)
+  - <b>LBS ≠ GPS</b>: el GNSS es solo un medio para obtener la ubicación <i>(contado en clase)</i>
   - Definición: servicios que integran la <b>ubicación</b> (geográfica, de red o conceptual) de un dispositivo móvil con otra <b>información de contexto</b> relevante, aportando <b>valor añadido</b>
   - Coloquialmente "geolocalización móvil": desde mapas y guiado hasta realidad aumentada (fenómeno <i>Pokemon Go</i>)
-  - Clasificación según el objeto localizado
+  - Clasificación según el objeto localizado <span class='examen' title='Dicho en clase (c04): «recordaos que esto son preguntas del test» (clasificación de LBS)'>Cae en examen</span>
     - <b>Orientados a personas</b>: determinar la ubicación de una persona o usarla para un servicio (p. ej. empleado de parques notifica una incidencia con su ubicación)
       - La persona localizada <b>siempre controla</b> el servicio y decide explícitamente cuándo se obtiene/usa su ubicación (privacidad)
       - Control explícito también de la <b>duración</b> de la cesión (WhatsApp, "compartir ubicación" de Google Maps)
     - <b>Orientados a dispositivos</b>: externos al usuario; conocer la ubicación de dispositivos que la comparten
       - Gestión de flotas, recuperación de vehículos robados (dispositivo embarcado, autónomo, sin intervención humana)
       - <i>Carsharing</i>: vehículos cercanos + telemetría (nivel de batería)
-  - Clasificación según la intervención del sujeto
+  - Clasificación según la intervención del sujeto <span class='examen' title='Dicho en clase (c04): reactivos frente a proactivos, pregunta del test'>Cae en examen</span>
     - <b>Reactivos</b>: siempre activados <b>explícitamente por el usuario</b> (p. ej. farmacias de guardia más próximas)
       - Requieren interacción usuario-servicio; en monitorización continua, elevado tráfico → regular frecuencia de actualización
     - <b>Proactivos</b> (tipo <b>Push</b>): se inician automáticamente ante un <b>evento de localización</b> predefinido (acercarse, entrar o salir de una zona)
@@ -40,7 +41,7 @@ orden: 3
   - GPS: constelación de <b>24 satélites</b> alimentados por energía solar; posición como latitud, longitud y otros datos
   - Opción más interesante basada en terminal (cobertura global, alta exactitud)
   - Inconvenientes: <b>alto consumo energético</b> del receptor · tiempo alto para la primera posición · <b>mala cobertura en interiores</b>
-    - <b><code>TTFF</code> (Time To First Fix)</b>: tiempo de primera adquisición; alto al encender en un lugar distinto del último uso (puede ser varios minutos)
+    - <b><code>TTFF</code> (Time To First Fix)</b>: tiempo de primera adquisición; alto al encender en un lugar distinto del último uso (puede ser varios minutos) <span class='examen' title='Dicho en clase (c13): TTFF y A-GPS en el repaso de preguntas reales'>Cae en examen</span>
   - <b>GNSS Asistido</b> · <b><code>A-GPS</code></b>: GPS integrado en las redes del operador, que ayudan a acelerar la búsqueda
     - Mejoras: <b>más precisión</b>, <b>menos tiempo de adquisición</b>, <b>menor consumo</b>, <b>más sensibilidad</b> del receptor
   - Localización física basada en terminal (Tabla 2)

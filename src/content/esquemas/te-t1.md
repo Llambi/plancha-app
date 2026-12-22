@@ -38,7 +38,7 @@ orden: 1
   - Cámara
     - Para muchos usuarios, quizá la 2.ª actividad más importante con el móvil
     - <b>Primaria</b> (trasera, tendencia a 2–3 cámaras para zoom/nitidez) y <b>secundaria</b> (frontal, <i>selfies</i>); resolución en megapíxeles
-    - Opcionales: vídeo de alta calidad + foto simultánea, muchos fps (cámara lenta/súper-lenta), <b><i>Geotagging</i></b> (lugar vía GPS), reconocimiento de caras, <b><code>HDR</code> (High Dynamic Range)</b>
+    - Opcionales: vídeo de alta calidad + foto simultánea, muchos fps (cámara lenta/súper-lenta), <b><i>Geotagging</i></b> (lugar vía GPS), reconocimiento de caras, <b><code>HDR</code> (High Dynamic Range)</b> <span class='examen ins' title='Insinuado en clase (c13): geotagging y HDR salen en los repasos con preguntas reales'>Insinuado</span>
     - Ya hay móviles con 5 cámaras (LG V40: 2 frontales + 3 traseras)
   - Sonido
     - Clave: si hay <b>conector de 3,5 mm</b>; si no, auriculares inalámbricos (normalmente Bluetooth)

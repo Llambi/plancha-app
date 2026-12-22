@@ -12,7 +12,7 @@ orden: 2
   - Variantes de Android
     - <b>Stock Android</b>: versión clásica (v9 «Android Pie»); admite fuertes personalizaciones del fabricante → dificulta actualizaciones
     - <b>Android One</b>: sin personalizaciones del fabricante (salvo puntuales, p. ej. cámara); fluido en <b>gama media</b>
-    - <b>Android Go</b>: para equipos muy modestos, <b>máx. 1 GB de RAM</b>; extender buena experiencia y ganar cuota
+    - <b>Android Go</b>: para equipos muy modestos, <b>máx. 1 GB de RAM</b>; extender buena experiencia y ganar cuota <span class='examen ins' title='Insinuado en clase (c13): Android One frente a Android Go en el repaso de preguntas reales'>Insinuado</span>
   - La elección de plataforma(s) es una decisión <b>puramente empresarial</b> (objetivos, costes, plazos)
   - Factores clave: <b>presupuesto, plazos, público destinatario, funcionalidad</b>
 - Tipos de aplicaciones
@@ -30,11 +30,12 @@ orden: 2
     - HTML ha evolucionado: acceso a sensores (GPS/geolocalización, cámara) y almacenamiento persistente en pequeña BD local
     - Ventajas: mismo modelo que la web convencional → reutiliza equipos/diseñadores web; más <b>coste-efectiva</b>; <b>multiplataforma</b> (solo requiere navegador)
     - Sin grandes incompatibilidades: Android e iOS usan el mismo motor de renderizado, <b><code>WebKit</code></b>
-  - <b>Apps híbridas</b>
+  - <b>Apps híbridas</b> <span class='examen' title='Dicho en clase (c13, c15): híbridas = tecnologías web dentro de un contenedor nativo'>Cae en examen</span>
     - Combinan lo mejor de la nativa (acceso a todo el hardware, descarga/monetización en tienda) y de la Mobile Web (experiencia web, <b>una única línea de desarrollo</b>)
     - Aprovechan expertos web/UX web (más asequibles que los nativos)
     - Inconveniente serio: apps de <b>gran tamaño</b> y velocidad lejos de la nativa
     - Ejemplo de contenedor nativo: <b><code>Apache Cordova</code></b>
+  - <b>PWA</b> (<i>Progressive Web Apps</i>, Google, 2015): <i>Service Workers</i>, instalables y funcionan sin conexión <i>(contado en clase)</i>
 - Decisión sobre el tipo de app (Tabla 1: Mobile Web · Nativa · Híbrida)
   - Interfaz de usuario: basada en Web · específica de la plataforma · basada en Web
   - Multiplataforma/multidispositivo y reutilización de código: Sí · No · Sí
@@ -55,7 +56,7 @@ orden: 2
       - Oportunidades: máximo partido al dispositivo (83,8 %) · distribución sencilla por tienda (70,3 %) · aprobación en tienda da confianza (37,8 %)
       - Amenazas: dependencia de los criterios de publicación de la tienda (91,9 %) · dependencia del fabricante (89,2 %) · puede popularizarse una nueva plataforma (32,4 %)
   - Costes de desarrollo, despliegue y mantenimiento: <b>gana la Web</b>
-    - Nativas: alta <b>fragmentación</b> (Android, iOS, Windows Phone), varias líneas de producción, mantenimiento especializado, perfiles más caros
+    - Nativas: alta <b>fragmentación</b> (Android, iOS, Windows Phone), varias líneas de producción, mantenimiento especializado, perfiles más caros <span class='examen' title='Dicho en clase (c13): desventaja de las nativas: mayor coste de desarrollo y mantenimiento multiplataforma'>Cae en examen</span>
     - Web móvil (<code>HTML5</code>, <code>jQuery Mobile</code>): única base de código, despliegue en casi cualquier dispositivo con navegador
     - → solución <b>más coste-efectiva</b> cuando ambos modelos cubren las funcionalidades
 - Diseño de la interacción móvil

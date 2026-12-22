@@ -10,18 +10,19 @@ orden: 7
 - Más allá de la computación en la nube
   - <i>Cloud computing</i>: flexibilidad, escalabilidad, seguridad, acceso simultáneo… pero modelo centralizado con <b>latencias</b> no cortas
     - IoT genera enormes volúmenes de datos; al llegar a la nube suele ser tarde para actuar
-  - <b><i>Edge Computing</i></b> (computación en el extremo de la red)
+  - <b><i>Edge Computing</i></b> (computación en el extremo de la red) <span class='examen' title='Dicho en clase (c10): procesar en el propio dispositivo o junto a él = Edge'>Cae en examen</span>
     - Lleva el procesamiento <b>cerca de la fuente de datos</b>, sin enviarlos a la nube → mejora velocidad y rendimiento
     - Adecuada para dispositivos IoT con <b>conectividad pobre</b>
     - Core vs borde: depende de su lugar en el <b>diagrama de red</b>, no de la ubicación física (un PC de sobremesa puede ser del extremo si el negocio está en la nube)
-  - <b><i>Fog Computing</i></b> (computación en la niebla)
+  - <b><i>Fog Computing</i></b> (computación en la niebla) <span class='examen' title='Dicho en clase (c10): pregunta del test sobre fog resuelta en clase'>Cae en examen</span>
     - Estructura <b>descentralizada</b>, emergente como nueva generación de la nube
     - Almacenamiento y procesamiento distribuidos de forma lógica y eficiente <b>entre la fuente y la nube</b>
+  - Capa <b>mist</b> (NIST): procesamiento en sensores y microcontroladores; orden Cloud → Fog → Edge → Mist <i>(contado en clase)</i>
   - Ambas afrontan el aumento de ancho de banda y "acercan" la nube (menos latencia y costes, más calidad)
   - <b>Diferencia clave</b>: Fog lleva la inteligencia de validación de datos a la <b>red local</b>; Edge, a los <b>propios dispositivos</b>
   - Con <b>5G</b> (latencia de <span class='mono'>1 ms</span>): nodos de procesamiento y almacenamiento en la <b>red de acceso radio</b> ("nube en el extremo")
     - Posición privilegiada de los <b>operadores con red de acceso radio propia</b> (no virtuales); con LPWAN cierran el círculo
-- Ciudades inteligentes (<i>smart cities</i>)
+- Ciudades inteligentes (<i>smart cities</i>) <span class='examen ins' title='Insinuado en clase (c15): smart cities = ciudades inteligentes, en el Kahoot final'>Insinuado</span>
   - Convergen IoT, <i>e-Mobility</i>, <i>Data Science</i>…
   - Técnicas para la <b>transformación digital</b> de las ciudades: más acogedoras, eficientes, respetuosas con el medio ambiente, centradas en el ciudadano → más competitivas
   - Parte muy importante: la <b>colaboración de una ciudadanía comprometida</b> (retroalimentación continua)
@@ -29,7 +30,7 @@ orden: 7
   - Debate: <b>privacidad y soberanía de los datos</b>
     - Riesgo de convertirse en aparato de control / vigilancia masiva (transporte, parquímetros con matrícula, telemetría de suministros)
     - Ej.: "Crédito Social" en China
-- Gemelos digitales (<i>digital twin</i>)
+- Gemelos digitales (<i>digital twin</i>) <span class='examen' title='Dicho en clase (c13): el gemelo digital necesita un homólogo físico real del que obtener datos'>Cae en examen</span>
   - <b>Réplica digital</b> de un producto, proceso o sistema físico a partir de información de <b>sensores</b>
     - Pretende ser réplica actualizada y exacta; información de elementos y dinámica a lo largo del ciclo de vida
   - Objetivos (analítica + monitorización)
@@ -41,7 +42,7 @@ orden: 7
   - Esencial: <b>sin datos reales del homólogo físico no se puede construir</b>
   - Mecánica: sensores en tiempo real → sistema local o nube (compara con histórico y modelos ideales) → gemelo digital → probar cambios → solo si se validan virtualmente, <b>producción física</b>
   - Industrias: fabricación, energía, transporte, construcción (motores de aviación, locomotoras, plataformas petrolíferas, turbinas eólicas)
-- Proyectos IoT
+- Proyectos IoT <span class='nocae' title='Dicho en clase (c10): la parte de proyectos IoT se quita del temario'>No cae</span>
   - <b>Proyecto</b>: esfuerzo <b>temporal</b> para crear un <b>único</b> producto o servicio; ≠ <b>operaciones</b> (hacer una carretera vs mantenerla)
   - <b>Gestión de proyectos</b>: aplicar conocimientos, habilidades, herramientas y técnicas para satisfacer a los interesados (<i>stakeholders</i>)
   - Producto más habitual de un proyecto IoT: <b>software</b> (+ hardware con sensores/actuadores)

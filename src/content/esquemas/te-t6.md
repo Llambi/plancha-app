@@ -19,7 +19,7 @@ orden: 6
     - Ej.: cerradura con servicios <b>abrir/cerrar</b>; otra con <b>reconocer</b> (huella) que avisa a la luz o envía alarma
   - Comunicación automática <b>objeto a objeto</b> (acción-reacción: cerradura abierta → luces encendidas)
   - Aplicaciones: monitorización (tiempo real o no), control remoto, avisos y alertas, automatización de procesos
-  - Niveles de <b>inteligencia</b> del objeto (según posibilidades técnicas y uso en el sistema)
+  - Niveles de <b>inteligencia</b> del objeto (según posibilidades técnicas y uso en el sistema) <span class='examen ins' title='Insinuado en clase (c13): el nivel más alto es la toma de decisiones'>Insinuado</span>
     - <b>Manejo de información</b>: gestiona su propia información (pregrabada o de sensores); la devuelve cuando es <b>«preguntado»</b>
     - <b>Notificación</b>: <b>toma la iniciativa</b> para informar de situaciones/cambios (temperatura alta…), pero no controla su actividad
     - <b>Toma de decisiones</b>: mayor nivel; <b>autoadministración</b>, lógica de negocio, controla total o parcialmente su funcionalidad
@@ -33,11 +33,11 @@ orden: 6
     - Filosofía <b><code>DIY</code></b> (<i>Do It Yourself</i>) → industria de sensores y complementos
   - <b>Backend</b> para recoger y procesar datos o comunicar con terceros (apps)
     - Plataformas con analíticas, informes, notificaciones
-    - <b>Propietarias</b> (cloud de SmartThings, Samsung: solo dispositivos de la marca) vs <b>abiertas</b> (<b><code>ThingSpeak</code></b>: distintos fabricantes o propios)
+    - <b>Propietarias</b> (cloud de SmartThings, Samsung: solo dispositivos de la marca) vs <b>abiertas</b> (<b><code>ThingSpeak</code></b>: distintos fabricantes o propios) <span class='examen' title='Dicho en clase (c09): ThingSpeak es la plataforma abierta para DIY; SmartThings es propietaria'>Cae en examen</span>
     - Ofrecen una <b>API</b> → desarrollo sencillo (ej.: detector remoto de fugas de gas con Arduino + módulo WiFi + ThingSpeak)
 - Comunicaciones IoT
   - Exteriores/interiores → comunicaciones <b>WWAN</b> (redes móviles 2.5G, 3G, 4G)
-  - Sensores remotos con <b>baterías</b> → <b><code>LPWAN</code></b> (<i>Low Power WAN</i>)
+  - Sensores remotos con <b>baterías</b> → <b><code>LPWAN</code></b> (<i>Low Power WAN</i>) <span class='examen' title='Dicho en clase (c13, c15): qué es LPWAN; 4G no es LPWAN y NB-IoT, LoRa y Sigfox sí'>Cae en examen</span>
     - <b>Consumo muy reducido</b> y <b>mucha mayor cobertura</b> que las móviles de alto ancho de banda
     - A cambio, <b>ancho de banda muy reducido</b> (Kbps o pocos Mbps)
   - Dos grupos LPWAN

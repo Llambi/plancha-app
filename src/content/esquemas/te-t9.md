@@ -33,20 +33,22 @@ orden: 9
   - Despliegue habitual: <b>lujo/alta gama → gama media → todos</b>
   - Cuestiones legales y sociales: seguros, culpabilidad en accidentes, confianza, <b>ética</b> de decisiones en accidentes
   - <b>Seguridad informática y de comunicaciones</b>: protegerse de <i>hacking</i>; certificaciones para la <b>transitividad de la confianza</b> entre terceros fabricantes
-- Niveles de autonomía: <b>SAE</b> (Sociedad de Ingenieros de Automoción), clasificación de <b>2018</b>, estándar <b><code>SAE J3016</code></b>
+- Niveles de autonomía: <b>SAE</b> (Sociedad de Ingenieros de Automoción), clasificación de <b>2018</b>, estándar <b><code>SAE J3016</code></b> <span class='examen' title='Dicho en clase (c12): «6 niveles, de 0 a 5», pregunta del test repetida'>Cae en examen</span>
   - <b>0 · Solo el conductor</b>: ningún sistema automatizado, solo sistemas de alerta
   - <b>1 · Asistente de conducción</b>: control de crucero o mantenimiento del coche en el carril
   - <b>2 · Semi-autonomía</b>: puede levantar las manos del volante, pero debe permanecer alerta
+    - Tesla Autopilot = nivel 2; Mercedes Drive Pilot = nivel 3 <i>(contado en clase)</i>
   - <b>3 · Autonomía controlada</b>: circula de forma autónoma en entornos controlados (autopistas/autovías)
   - <b>4 · Alto nivel de autonomía</b>: sin supervisión en áreas donde el coche tenga toda la información
   - <b>5 · Autonomía total</b>: conducción autónoma completa
   - Niveles 0–2: mayor atención humana · 3–5: menor atención humana
 - Comunicaciones <b><code>V2X</code></b> (<i>Vehicle to Everything</i>)
+  - Otros tipos: <b>V2C</b> (vehículo a cloud) y <b>V2D</b> (vehículo a dispositivo: Android Auto, CarPlay) <i>(contado en clase)</i>
   - Esenciales para más seguridad y la conducción totalmente autónoma
   - Tipos
     - <b><code>V2V</code></b> (vehículo a vehículo): detección mutua, ángulos muertos, intersecciones
     - <b><code>V2I</code></b> (vehículo a infraestructura): semáforos (tiempo para rojo, peatones cruzando en rojo)
-    - <b><code>V2P</code></b> (vehículo a peatón): cruces o pasos de cebra peligrosos sin semáforo
+    - <b><code>V2P</code></b> (vehículo a peatón): cruces o pasos de cebra peligrosos sin semáforo <span class='examen' title='Dicho en clase (c12, c15): V2P, V2V y V2I en los repasos con preguntas reales'>Cae en examen</span>
     - <b><code>I2P</code></b> (infraestructura a peatón): avisos de ambulancias o vehículos erráticos
   - Tecnologías
     - <b><code>802.11p</code></b>: derivado de WiFi, categoría <b><code>DSRC</code></b> (<i>Dedicated Short-Range Communications</i>); producción en <b>2017</b> en EE. UU. y Japón, gran escala en la UE desde <b>2019</b>

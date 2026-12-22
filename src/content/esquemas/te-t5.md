@@ -10,7 +10,7 @@ orden: 5
 - Conceptos de realidad extendida
   - Usar "realidad virtual" para todas las experiencias inmersivas <b>no es correcto</b>
   - <b>Realidad virtual</b> (<code>VR</code>, <i>Virtual Reality</i>)
-    - Realidad simulada creada por ordenador, <b>totalmente inmersiva</b>, que <b>aísla del mundo físico</b>
+    - Realidad simulada creada por ordenador, <b>totalmente inmersiva</b>, que <b>aísla del mundo físico</b> <span class='examen' title='Dicho en clase (c08, c15): pregunta del test: la VR es totalmente inmersiva'>Cae en examen</span>
     - Todo lo que captan los sentidos (vista y oído) se genera por ordenador en <b>tiempo real</b>
     - Escenarios relacionados con la realidad (concurso de triples NBA, museo remoto) o totalmente ficticios/oníricos
   - <b>Realidad aumentada</b> (<code>AR</code>, <i>Augmented Reality</i>)
@@ -18,7 +18,7 @@ orden: 5
     - Visión <b>directa</b> (gafas no inmersivas) o <b>indirecta</b> (gafas inmersivas con cámara)
     - En su definición original <b>no hay interacción</b> entre entorno real y virtual: simple superposición visual, sin inteligencia
     - Ej.: <i>Pokemon Go</i>; profesor que ve datos sobre cada alumno
-  - <b>Realidad mixta</b> (<code>MR</code>, <i>Mixed Reality</i>)
+  - <b>Realidad mixta</b> (<code>MR</code>, <i>Mixed Reality</i>) <span class='examen ins' title='Insinuado en clase (c13): AR frente a MR: la MR integra lo virtual con profundidad'>Insinuado</span>
     - Mezcla AR y VR: los objetos tienen <b>profundidad</b> y parecen <b>integrados en el espacio real</b>
     - Un objeto virtual puede quedar <b>tapado</b> por elementos reales; se puede interactuar con ellos como si fueran reales
     - Confusión habitual en la industria: se dice AR cuando es MR
@@ -27,6 +27,7 @@ orden: 5
     - <b>Mundos virtuales</b> en los que se integran objetos de la realidad
     - Ej.: mesas reales como objetos virtuales, ver las propias manos, paredes de la mazmorra = paredes reales
   - <b>Realidad extendida</b> (<code>XR</code>, <i>extended Reality</i>): engloba <b>VR, AR y AV</b>
+    - En clase la XR incluye también la <b>MR</b>: VR, AR, MR y AV <i>(contado en clase)</i>
   - <b><i>Continuum</i> de la realidad-virtualidad</b>: <b>Paul Milgram</b>, Universidad de Toronto, <b>1994</b>
     - Realidad (RE) → AR → (MR) → AV → Virtual (VR)
   - En la práctica se generaliza a dos modalidades: <b>VR</b> (todo sintético) y <b>AR</b> (incluye, de forma poco ortodoxa, MR y AV)
