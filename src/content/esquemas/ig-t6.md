@@ -10,7 +10,7 @@ orden: 6
 - De la cámara a la imagen
   - Tras MODEL y VIEW falta: decidir qué región es visible, descartar lo que no debe aparecer y cómo representar 3D sobre la pantalla → <b>transformaciones de proyección</b>
   - Proyección = representar una escena 3D sobre una superficie 2D
-- Volumen de recorte (volumen visible)
+- Volumen de recorte (volumen visible) <span class='examen' title='Dicho en clase (c08, c15): razonar los valores del volumen de recorte, no obtener la imagen por casualidad'>Cae en examen</span>
   - Región del espacio que puede formar parte de la imagen (la cámara no ve el espacio infinito)
   - Dentro → puede aparecer · completamente fuera → <b>descartado automáticamente</b>
   - Se define respecto al <b>sistema de coordenadas de la vista</b>, no del mundo
@@ -25,7 +25,7 @@ orden: 6
   - Elementos: <b>punto original P</b>, <b>línea de proyección</b>, <b>punto proyectado P′</b> (intersección con el plano)
   - Tipos
     - Líneas <b>paralelas</b> → <b>proyección paralela</b>
-      - Ángulo recto con el plano → <b>ortográfica</b> (la más utilizada)
+      - Ángulo recto con el plano → <b>ortográfica</b> (la más utilizada) <span class='nocae' title='Dicho en clase (c07): las proyecciones oblicuas (caballera, gabinete) no se tratan en el curso'>No cae</span>
       - Ángulo oblicuo → <b>paralela oblicua</b>
     - Líneas que <b>convergen</b> en un punto asociado a la cámara → <b>perspectiva</b>
 - Proyección ortográfica

@@ -51,7 +51,8 @@ orden: 5
     - Se escribe de izquierda a derecha pero el vértice se transforma de <b>derecha a izquierda</b>: <b>MODEL → VIEW → PROJECTION</b>
     - PROJECTION prepara la representación final sobre la pantalla
   - Construcción con <b>Pyrr</b>
-    - <code>matrix44.create_look_at(eye, target, up)</code>: posición de la cámara, punto de referencia y vector up
+    - <code>matrix44.create_look_at(eye, target, up)</code>: posición de la cámara, punto de referencia y vector up <span class='examen' title='Dicho en clase (c07): controlar la cámara «con precisión de cirujano» (proyecciones/cámara valen 2 puntos)'>Cae en examen</span>
+      - Posición + target solo definen el <b>eje de visión</b>; lo que se ve lo decide el volumen de recorte <i>(contado en clase)</i>
     - Ej.: eye (3, 3, 3), target (0, 0, 0), up (0, 1, 0) = eje Y positivo
     - Envío: <code>set_matrix_uniform(shader_program, "view", view, False)</code>
       - <code>False</code> = no transponer: Pyrr usa el mismo convenio que OpenGL (<b>column-major</b>)

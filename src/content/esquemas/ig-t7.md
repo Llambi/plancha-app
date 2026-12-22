@@ -51,12 +51,13 @@ orden: 7
   - <code>glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA, width, height, 0, GL_RGBA, GL_UNSIGNED_BYTE, image_data)</code>: copia la imagen de la memoria principal a la <b>GPU</b>
     - Primer 0: no se usan mipmaps · segundo 0: parámetro heredado, sin uso · <code>GL_UNSIGNED_BYTE</code>: tipo de cada componente
 - Parámetros de las texturas (<code>glTexParameteri</code>)
-  - <b>Wrapping</b> (modos de repetición): comportamiento fuera de (0, 1) (suelos de baldosas, paredes de ladrillo, terrenos)
+  - <b>Wrapping</b> (modos de repetición): comportamiento fuera de (0, 1) (suelos de baldosas, paredes de ladrillo, terrenos) <span class='examen' title='Dicho en clase (c15): texturizado vale 3 puntos: wrapping, filtrado y <code>uv_scale</code>'>Cae en examen</span>
     - <code>GL_REPEAT</code>: repite la textura
     - <code>GL_MIRRORED_REPEAT</code>: repite con cada copia <b>reflejada especularmente</b>
     - <code>GL_CLAMP_TO_EDGE</code>: no repite; usa el color del <b>borde más próximo</b>
     - Por eje: <code>GL_TEXTURE_WRAP_S</code> (horizontal) y <code>GL_TEXTURE_WRAP_T</code> (vertical)
-  - <b>Filtrado</b> (texture filtering)
+  - <b>Filtrado</b> (texture filtering) <span class='examen' title='Dicho en clase (c15): filtrado <code>GL_LINEAR</code> / <code>GL_NEAREST</code>'>Cae en examen</span>
+    - <b>Mipmaps</b> (contados en clase pese a no usarse en <code>glTexImage2D</code>): <code>glGenerateMipmap</code> + <code>GL_LINEAR_MIPMAP_LINEAR</code> evitan las líneas negras al reducir una textura grande; en el 9.1 no se usan <i>(contado en clase)</i>
     - <b>Texel</b> (texture element) = píxel de la imagen de textura (píxeles → imagen en pantalla; texels → textura)
     - Necesario porque la textura no se muestra a su tamaño original (reducida si el objeto está lejos, tamaños distintos)
     - <code>GL_LINEAR</code>: combina <b>texels vecinos</b> → transiciones suaves, menos pixelado, aspecto continuo; posible pérdida de nitidez al ampliar mucho

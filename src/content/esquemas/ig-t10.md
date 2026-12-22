@@ -7,7 +7,7 @@ clave: "Importar un modelo 3D = leer un fichero externo (aquí <b>OBJ</b>, con <
 orden: 10
 ---
 
-- ¿Qué significa importar un modelo 3D?
+- ¿Qué significa importar un modelo 3D? <span class='nocae' title='Dicho en clase (c14, c15): el T10 queda fuera de la evaluación de cara al examen'>No cae</span>
   - Usar un objeto creado con una herramienta externa (p. ej. <b>Blender</b>) y cargarlo en OpenGL, en lugar de definir los vértices a mano
   - Un modelo contiene como mínimo una <b>malla de vértices y caras</b>; puede incluir UV, normales y referencias a materiales
   - En el tema: posiciones, <b>coordenadas UV</b>, <b>normales</b> y una <b>textura difusa</b>

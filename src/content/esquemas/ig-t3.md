@@ -15,13 +15,14 @@ orden: 3
   - <b>VBO</b>: región de memoria en la <b>GPU</b>; evita transferir continuamente desde la CPU → rendimiento
   - Vértice con posición y color: <span class='mono'>x, y, z, r, g, b</span>; vértices consecutivos repiten el patrón
   - <b>Almacenamiento intercalado</b> (interleaved storage): los atributos de cada vértice se guardan juntos
-  - <b>Stride</b>: bytes que separan un atributo de un vértice del mismo atributo en el siguiente
+  - <b>Stride</b>: bytes que separan un atributo de un vértice del mismo atributo en el siguiente <span class='examen' title='Dicho en clase (c06): qué almacena un VBO, qué es un VAO, stride y offset'>Cae en examen</span>
     - float = <b>4 bytes</b> → 6 floats × 4 = <b>24 bytes</b> de stride
   - <b>Offset</b>: posición dentro del vértice donde comienza un atributo
     - Posición: offset <b>0</b> · color: offset <b>12</b> bytes (tras 3 floats)
   - En Python: arrays de NumPy (<code>dtype=np.float32</code>) copiados al VBO
 - Descripción mediante VAO
   - El VAO almacena la configuración para interpretar los atributos de uno o varios VBO
+    - La <i>location</i> de <code>glVertexAttribPointer</code> es solo la referencia del vertex shader; la posición en el VBO la da el <i>offset</i> <i>(contado en clase)</i>
     - Localización del atributo en el vertex shader, nº de componentes, tipo de dato, stride y offset
   - <code>glVertexAttribPointer(location, componentes, GL_FLOAT, GL_FALSE, stride, offset)</code>
     - Posición: location <b>0</b>, 3 floats, stride 24, offset <code>ctypes.c_void_p(0)</code>
@@ -33,7 +34,7 @@ orden: 3
   - El color se copia a una salida <code>out vec3 v_color</code> → se <b>interpola</b> en la rasterización → el fragment shader la recibe con <code>in vec3 v_color</code> y escribe <code>frag_color = vec4(v_color, 1.0)</code>
   - Ejemplo: triángulo con un color por vértice → <b>colores interpolados</b> automáticamente (sin intervención del programador)
 - Tipos de primitivas
-  - Los vértices del VBO no son un objeto completo: la <b>primitiva</b> indicada en la llamada de dibujo decide cómo agruparlos (etapa de <b>ensamblado de primitivas</b>)
+  - Los vértices del VBO no son un objeto completo: la <b>primitiva</b> indicada en la llamada de dibujo decide cómo agruparlos (etapa de <b>ensamblado de primitivas</b>) <span class='examen ins' title='Insinuado en clase (c06): qué determina cómo se agrupan los vértices (la primitiva)'>Insinuado</span>
   - Primitiva = entidad geométrica básica construida a partir de vértices
   - <code>GL_POINTS</code>: cada vértice un punto independiente; tamaño con <code>glPointSize(10.0)</code> (píxeles)
   - <code>GL_LINES</code>: vértices de <b>dos en dos</b> → líneas independientes

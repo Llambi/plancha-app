@@ -61,7 +61,7 @@ orden: 1
 - Entorno de trabajo del curso
   - <b>Python</b>: lenguaje principal (sintaxis clara; profesionalmente se usa C/C++)
   - <b>PyOpenGL</b>: acceso a OpenGL desde Python
-  - <b>GLFW</b>: ventanas, eventos de teclado/ratón y creación del <b>contexto OpenGL</b> (OpenGL no crea ventanas)
+  - <b>GLFW</b>: ventanas, eventos de teclado/ratón y creación del <b>contexto OpenGL</b> (OpenGL no crea ventanas) <span class='nocae' title='Dicho en clase (c12): los callbacks de teclado y la gestión de eventos no entran en el temario'>No cae</span>
   - <b>Pyrr</b>: vectores, matrices y transformaciones (modelo, cámara, proyección)
   - <b>Pillow</b>: carga de imágenes desde disco (texturas)
   - <b>GLSL</b>: lenguaje de los shaders, en <b>ficheros externos</b> separados del código Python

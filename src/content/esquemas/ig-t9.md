@@ -23,7 +23,7 @@ orden: 9
   - Las dimensiones no son únicas ni obligatorias
 - Objetos de escena
   - Todos comparten estructura: <b>geometría + transformación + apariencia</b>
-  - Objeto de escena = <b>diccionario de Python</b> (no una clase) creado con <code>create_scene_object(...)</code>
+  - Objeto de escena = <b>diccionario de Python</b> (no una clase) creado con <code>create_scene_object(...)</code> <span class='examen' title='Dicho en clase (c12): controlar el código del 9.1, sus objetos y su estructura'>Cae en examen</span>
     - <code>name</code>: identificación (no se usa al renderizar) · <code>geometry</code>: cubo con UV y normales
     - <code>model</code>: matriz 4×4 · <code>base_color</code>: 3 componentes · <code>texture</code> · <code>use_texture</code> · <code>uv_scale</code>
     - Comprobaciones de errores frecuentes (nombre, geometría, model 4×4, color de 3 componentes, textura si <code>use_texture</code>) → código más robusto
@@ -35,9 +35,9 @@ orden: 9
 - Transformaciones de cada objeto
   - Base: <b>cubo de lado 1 centrado en el origen</b> (de -0,5 a 0,5)
   - <code>create_model_matrix(translation, scale, rotation)</code>: rotación incluida para reutilizar en otras escenas
-  - <code>model = translation_matrix @ rotation_matrix @ scaling</code> → se aplica: <b>escalar → rotar → trasladar</b>
+  - <code>model = translation_matrix @ rotation_matrix @ scaling</code> → se aplica: <b>escalar → rotar → trasladar</b> <span class='examen' title='Dicho en clase (c12, c15): el examen parte del 9.1; geometría vale 4 puntos: escalar, rotar y trasladar'>Cae en examen</span>
     - Trasladar antes de escalar escalaría también el desplazamiento (difícil de controlar)
-  - Escalado = dimensiones deseadas (banco: <span class='mono'>(3, 0,45, 0,45)</span>)
+  - Escalado = dimensiones deseadas (banco: <span class='mono'>(3, 0,45, 0,45)</span>) <span class='examen ins' title='Insinuado en clase (c12): calcular centros desde planta y alzado sumando la mitad de la dimensión'>Insinuado</span>
     - Cuadro en pared posterior: anchura en X, altura en Y, grosor en Z
     - Cuadro en pared izquierda: <b>grosor en X</b>, altura en Y, <b>anchura en Z</b>
   - <b>La traslación sitúa el centro</b>: si la posición se da desde un borde, sumar la <b>mitad de la dimensión</b>
@@ -56,7 +56,7 @@ orden: 9
   - <code>base_color</code> blanco (1,0, 1,0, 1,0): el color lo da la textura (otro color la modificaría)
   - Diccionario <code>textures</code> con <code>load_scene_texture(...)</code>
     - Cuadros: <code>GL_CLAMP_TO_EDGE</code> (imagen una sola vez) · suelos/paredes: <code>GL_REPEAT</code>
-  - <code>uv_scale</code> (uniform vec2): <code>scaled_uv = v_uv * uv_scale</code>; (1, 1) = una vez; mayores → repetición/escala si el wrapping lo permite
+  - <code>uv_scale</code> (uniform vec2): <code>scaled_uv = v_uv * uv_scale</code>; (1, 1) = una vez; mayores → repetición/escala si el wrapping lo permite <span class='examen' title='Dicho en clase (c13, c15): <code>uv_scale</code> para repetir la textura'>Cae en examen</span>
   - <code>use_texture</code> (uniform bool): mismo shader para objetos con y sin textura
     - <code>object_color = base_color * v_color</code>; si textura → <code>texture_color * base_color</code>
   - Iluminación ambiental (<code>ambient_strength = 0.50</code>) + difusa; <code>result = (ambient + diffuse) * object_color</code>
@@ -67,6 +67,7 @@ orden: 9
   - Constantes (<code>ROOM_WIDTH = 7.0</code>, <code>ROOM_DEPTH = 5.0</code>, <code>ROOM_HEIGHT = 3.25</code>, cámara, luz, texturas) para modificar sin buscar valores dispersos
   - <code>main()</code>: ventana y contexto → <code>glEnable(GL_DEPTH_TEST)</code> → shaders → texturas y geometría → objetos → view y <b>proyección ortográfica</b> → bucle (eventos, limpiar color y profundidad, dibujar escena y cubo de luz)
   - Objetos creados <b>una vez</b> antes del bucle
+    - A partir del T9, sacar del bucle de renderizado todo lo que no cambia <i>(contado en clase)</i>
 - Cómo modificar la escena
   - Añadir objeto: dimensiones → matriz model → <code>create_scene_object</code> → añadir a <code>scene_objects</code> (sin tocar <code>draw_scene</code>)
   - Cambiar textura: cargarla en <code>textures</code> y asignarla a la clave <code>texture</code>
