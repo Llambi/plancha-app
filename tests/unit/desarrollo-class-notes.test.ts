@@ -23,3 +23,24 @@ describe('notas de clase en preguntas de desarrollo', () => {
     });
   }
 });
+
+// Cases the professor set out in class as exam models: labelled so nobody takes them for exam text.
+const CLASS_CASES = [
+  'smpc-clase-reparto',
+  'smpc-clase-energia',
+  'smpc-clase-ceramica',
+  'smpc-clase-bandeja',
+  'te-clase-baloncesto',
+];
+
+describe('casos contados en clase', () => {
+  for (const id of CLASS_CASES) {
+    it(`${id} se etiqueta como contado en clase y trae sus pistas`, () => {
+      const { fm, body } = read(id);
+      expect(fm.titulo as string).toMatch(/\(contado en clase\)$/);
+      expect(fm.fuente as string).toMatch(/^Caso contado en clase \(c\d{2}(, c\d{2})*\)/);
+      expect(fm.notaClase as string).toMatch(/\(c\d{2}(, c\d{2})*\)/);
+      expect(body, id).toBe('');
+    });
+  }
+});
