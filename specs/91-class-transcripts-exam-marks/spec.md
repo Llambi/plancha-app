@@ -26,7 +26,7 @@ nada de eso está en la app: al estudiar un esquema no se sabe qué punto «cae 
 - Lo contado en clase que falta en el esquema se añade con la etiqueta
   «(contado en clase)», sin tocar el texto del temario.
 - Las soluciones propuestas para las preguntas sin resolver se insertan **solo** las
-  que Hugo apruebe.
+  que apruebe el autor.
 
 ## Criterios de aceptación
 
@@ -44,7 +44,7 @@ nada de eso está en la app: al estudiar un esquema no se sabe qué punto «cae 
    (diff solo con líneas añadidas o con la marca insertada).
 5. **Dado** una pregunta de examen del banco, **cuando** se compara con la versión
    anterior, **entonces** enunciado, opciones y respuesta son idénticos (salvo las
-   soluciones aprobadas expresamente por Hugo).
+   soluciones aprobadas expresamente por el autor).
 6. **Dado** el sitio publicado, **cuando** se busca cualquier nombre de profesor o
    alumno, **entonces** no aparece en ninguna página ni en las notas de la rama.
 

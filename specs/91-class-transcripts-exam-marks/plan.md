@@ -6,7 +6,7 @@
 
 ## Enfoque
 
-Código mínimo, sin cambiar el schema. La marca es HTML inline dentro del Markdown del
+Código mínimo. Las marcas de los esquemas no cambian el schema. La marca es HTML inline dentro del Markdown del
 esquema, como ya se hace con `<span class='mono'>`:
 `<span class='examen' title='Dicho en clase (c11)'>Cae en examen</span>` y
 `<span class='examen ins' title='Insinuado en clase (c14)'>Insinuado</span>`, al final del
@@ -25,7 +25,11 @@ un campo nuevo opcional en `src/data/asignaturas.ts` (texto corto).
 - `src/content/esquemas/{aamd,ig,iaic,smpc,te}-t*.md`: marcas y líneas
   «(contado en clase)» (con la skill `add-esquema`).
 - Tras OK: `src/content/test/*.yaml`, `src/content/desarrollo/*.md`.
-- Schema Zod: **no** cambia.
+- Schema Zod: solo un campo opcional nuevo en `desarrollo`, `notaClase` (HTML), para
+  las pistas contadas en clase de las preguntas sin respuesta modelo. Se pinta en
+  `DesarrolloQuestion` como un desplegable «Contado en clase», aparte de la respuesta
+  modelo. Las marcas «cae» del banco de test quedan preparadas en
+  `marcas-banco-test.md` (necesitarían otro campo).
 
 ## Reutilización
 

@@ -7,23 +7,20 @@
 
 - [x] **T0 — Análisis de las transcripciones** (notas por asignatura, un commit por
       bloque de clases): `notas/{te,aamd,ig,iaic,smpc}.md`.
-- [ ] **T1 — Estilo de la marca en el esquema**
-  - Test (rojo): unit de contenido (toda marca lleva `title` con `(cNN)`).
-  - Implementación: estilos `.examen` / `.ins` en `EsquemaTree.astro`.
-  - Commit: `feat(esquemas): style exam marks (refs #91)`
-- [ ] **T2 — Interruptor «Solo lo que cae en examen»**
-  - Test (rojo): unit de `hasExamMarks`; e2e del interruptor en `/esquemas/smpc`.
-  - Implementación: botón `aria-pressed` + CSS `:has()` en `esquemas/[asignatura].astro`.
-  - Commit: `feat(esquemas): add exam-only filter (refs #91)`
-- [ ] **T3 — Resumen del formato del examen por asignatura**
-  - Implementación: campo `examen` en `asignaturas.ts` y `<details>` en la página.
-  - Commit: `feat(esquemas): show exam format summary (refs #91)`
-- [ ] **T4–T8 — Marcas y añadidos «(contado en clase)», una asignatura por commit**
-      (SMPC, IAIC, TE, AAMD, IG), con la skill `add-esquema`.
-  - Commit: `docs(esquemas): mark exam content for <SIGLA> (refs #91)`
-- [ ] **T9 — Soluciones aprobadas por Hugo** (solo las aprobadas, con su cita).
-  - Commit: `docs(test): add approved solutions from class (refs #91)`
-- [ ] **T10 — Nombres en `fuente` de los desarrollos de IAIC** (solo con OK).
+- [x] **T1 — Estilo de la marca en el esquema** (`.examen`, `.ins`, `.nocae`).
+- [x] **T2 — Interruptor «Solo lo que cae en examen»**.
+- [x] **T3 — Resumen del formato del examen por asignatura**.
+- [x] **T4–T8 — Marcas y añadidos «(contado en clase)», una asignatura por commit**
+      (SMPC, IAIC, TE, AAMD, IG).
+- [x] **T9 — Soluciones aprobadas** (SMPC junio y B sin la 7 de B; TE 30/06: 02, 04
+      y 12), con su cita. La 16 de TE no se inserta: le falta el enunciado.
+- [x] **T10 — Nombres en `fuente` de los desarrollos de IAIC** → «la profesora».
+- [x] **T11 — Pistas de clase en desarrollos sin respuesta modelo** (`notaClase`):
+      SMPC junio, SMPC B e IAIC Modelo C Q2.
+- [x] **T12 — Casos contados en clase como desarrollos** (4 de SMPC, baloncesto de TE).
+- [x] **T13 — Tests resueltos en clase que faltaban**: el test del T12 de SMPC ya está
+      en el banco y coincide; IAIC no tiene banco de test.
+- [ ] **T14 — Marcas «cae» en el banco de test**: preparado en `marcas-banco-test.md`.
 
 ## Verificación final (Gate B)
 
