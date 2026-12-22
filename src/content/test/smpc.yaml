@@ -3946,3 +3946,269 @@
   tema: T12
   oficial: true
   explicacion: 'Los sistemas comerciales de reconocimiento automático del habla solo alcanzan tasas del 98–99 % en condiciones óptimas: entorno limpio de ruido y habla bien ajustada al entrenamiento del modelo.'
+- id: j26-01
+  asignatura: smpc
+  type: single
+  question: En la arquitectura BDI, el intérprete del agente selecciona del conjunto de deseos activos un subconjunto para que actúen como intenciones. ¿Qué son exactamente las intenciones en este modelo?
+  options:
+    - La información que el agente tiene sobre su entorno, posiblemente incompleta.
+    - Los cursos de acción disponibles que el agente podría seguir.
+    - Las tareas asignadas al agente que todavía no ha aceptado.
+    - Deseos a los que el agente ya se ha comprometido a lograr.
+  correct:
+    - 3
+  tema: T1
+  oficial: true
+  explicacion: 'Solución no oficial: se deduce de lo explicado en clase (c02, c05) y la ha confirmado el autor de PlanchaAPP. Las intenciones son los deseos con los que el agente se ha comprometido.'
+- id: j26-02
+  asignatura: smpc
+  type: single
+  question: ¿Cuál es el único parámetro obligatorio en todos los mensajes FIPA ACL, independientemente del contexto?
+  options:
+    - El receiver, porque sin destinatario el mensaje no puede enrutarse.
+    - El ontology, para que el receptor interprete correctamente el contenido.
+    - El conversation-id, para identificar la conversación a la que pertenece el mensaje.
+    - La performativa, porque clasifica el tipo de acto comunicativo del mensaje.
+  correct:
+    - 3
+  tema: T2
+  oficial: true
+  explicacion: 'Solución no oficial: se deduce de lo explicado en clase (c03) y la ha confirmado el autor de PlanchaAPP. En clase se resolvió esta misma pregunta: el único parámetro obligatorio es la performativa.'
+- id: j26-03
+  asignatura: smpc
+  type: single
+  question: 'Un agente necesita implementar varias tareas en paralelo: monitorizar sensores, procesar alarmas y responder consultas. ¿Cómo gestiona JADE esto sin necesitar múltiples hilos?'
+  options:
+    - Lanza un hilo independiente por cada tarea, asignando uno por comportamiento activo.
+    - Usa un único hilo de ejecución que alterna entre comportamientos; cada comportamiento representa una tarea que el agente puede llevar a cabo.
+    - Delega cada tarea en un agente diferente del contenedor para paralelizar la ejecución.
+    - Reserva un procesador virtual distinto para cada comportamiento registrado en el agente.
+  correct:
+    - 1
+  tema: T5
+  oficial: true
+  explicacion: 'Solución no oficial: se deduce de lo explicado en clase (c05) y la ha confirmado el autor de PlanchaAPP. Cada agente JADE tiene un único hilo que va alternando entre sus comportamientos.'
+- id: j26-04
+  asignatura: smpc
+  type: single
+  question: Un agente JADE con un CyclicBehaviour llama a block() dentro de su método action(). ¿Qué ocurre exactamente?
+  options:
+    - El agente termina su ejecución y se elimina de la plataforma.
+    - El comportamiento queda suspendido hasta que llegue un nuevo mensaje, evitando consumir CPU innecesariamente en espera activa.
+    - El comportamiento se ejecuta una sola vez más y luego se elimina de la cola.
+    - El hilo del agente queda bloqueado permanentemente hasta que se llame a doDelete().
+  correct:
+    - 1
+  tema: T6
+  oficial: true
+  explicacion: 'Solución no oficial: se deduce de lo explicado en clase (c06) y la ha confirmado el autor de PlanchaAPP. block() suspende el comportamiento hasta que llega un mensaje y evita la espera activa.'
+- id: j26-05
+  asignatura: smpc
+  type: single
+  question: Un agente necesita ejecutar una tarea exactamente una vez al iniciarse (registrarse en un servicio, por ejemplo) y luego olvidarse de ella. ¿Qué tipo de comportamiento es el más adecuado?
+  options:
+    - CyclicBehaviour, porque se puede detener manualmente llamando a removeBehaviour tras la primera ejecución.
+    - TickerBehaviour con un intervalo muy largo para que no se repita con frecuencia.
+    - OneShotBehaviour, cuyo método done devuelve true tras la primera ejecución del método action, eliminándose automáticamente.
+    - Un comportamiento genérico con un estado step que no avance nunca más allá de 0.
+  correct:
+    - 2
+  tema: T5
+  oficial: true
+  explicacion: 'Solución no oficial: se deduce de lo explicado en clase (c05) y la ha confirmado el autor de PlanchaAPP. Para una tarea que se ejecuta una sola vez se usa OneShotBehaviour.'
+- id: j26-06
+  asignatura: smpc
+  type: single
+  question: El comportamiento Negociador usa conversation-id y reply-with/in-reply-to en sus mensajes. ¿Para qué sirve esto en un entorno real con múltiples negociaciones simultáneas?
+  options:
+    - Para que el AMS registre el historial de conversaciones y pueda auditarlas posteriormente.
+    - Para cifrar el contenido del mensaje y garantizar que solo el destinatario correcto pueda leerlo.
+    - Para crear plantillas inequívocas que permitan a un comportamiento emparejar únicamente las respuestas pertenecientes a su conversación específica, separándolas del resto de mensajes en la cola.
+    - Para que el DF pueda enrutar los mensajes al comportamiento correcto dentro del agente receptor.
+  correct:
+    - 2
+  tema: T6
+  oficial: true
+  explicacion: 'Solución no oficial: se deduce de lo explicado en clase (c06) y la ha confirmado el autor de PlanchaAPP. conversation-id y reply-with permiten crear plantillas (MessageTemplate) que solo emparejan las respuestas de esa conversación.'
+- id: j26-07
+  asignatura: smpc
+  type: single
+  question: En un sistema de captura de imágenes, ¿por qué es necesario el proceso de digitalización cuando se usa una cámara analógica?
+  options:
+    - Porque las cámaras analógicas generan imágenes en un formato de color incompatible con los sistemas operativos modernos.
+    - Porque la señal de vídeo analógica está en formato entrelazado y los ordenadores solo procesan vídeo progresivo.
+    - Porque la señal analógica es continua y el ordenador necesita una versión muestreada y discreta para poder almacenarla y procesarla como matriz de píxeles.
+    - Porque sin digitalización la imagen no puede ser comprimida ni transmitida por red.
+  correct:
+    - 2
+  tema: T7
+  oficial: true
+  explicacion: 'Solución no oficial: se deduce de lo explicado en clase (c07, c16) y la ha confirmado el autor de PlanchaAPP. La señal analógica es continua; hay que muestrearla y cuantificarla para tener una matriz de píxeles.'
+- id: j26-08
+  asignatura: smpc
+  type: single
+  question: Un filtro espacial se implementa típicamente mediante la operación de convolución sobre la matriz de imagen. ¿Qué característica fundamental distingue a los filtros espaciales del resto de operaciones básicas sobre imágenes?
+  options:
+    - Actúan píxel a píxel de forma independiente, por lo que son más rápidos que otros tipos de transformaciones.
+    - Actúan sobre la imagen en conjunto, lo que les permite producir efectos globales aunque también hace más compleja la elección del filtro adecuado.
+    - Solo pueden aplicarse en el dominio de la frecuencia, por lo que requieren una transformación previa de la imagen.
+    - Son exclusivamente lineales, lo que garantiza que no se introducen distorsiones adicionales en la imagen procesada.
+  correct:
+    - 1
+  tema: T8
+  oficial: true
+  explicacion: 'Solución no oficial: se deduce de lo explicado en clase (c09) y la ha confirmado el autor de PlanchaAPP. Los filtros espaciales actúan sobre la imagen en conjunto y producen efectos globales; elegir el adecuado es complicado.'
+- id: j26-09
+  asignatura: smpc
+  type: single
+  question: En la representación de una imagen en el dominio de la frecuencia tras aplicar la Transformada de Fourier, ¿qué zona de la matriz resultante corresponde a las altas frecuencias y qué información de la imagen representan?
+  options:
+    - Las esquinas de la matriz; representan los cambios suaves y graduales de brillo, como las áreas homogéneas de la imagen.
+    - El centro de la matriz; representan los cambios bruscos de brillo, como bordes, detalles finos y texturas.
+    - Las esquinas de la matriz; representan los cambios bruscos de brillo, como bordes y texturas de la imagen.
+    - El centro de la matriz, representan el valor medio de brillo de la imagen completa, conocido como componente continua.
+  correct:
+    - 1
+  tema: T9
+  oficial: true
+  explicacion: 'Solución no oficial: se deduce de lo explicado en clase (c10, c16) y la ha confirmado el autor de PlanchaAPP. Con la convención del curso (matriz sin centrar), las bajas frecuencias están en las esquinas y las altas en el centro: bordes, detalles y texturas.'
+- id: j26-10
+  asignatura: smpc
+  type: single
+  question: En la umbralización más simple, una imagen en escala de grises se convierte en imagen binaria comparando cada píxel con un único umbral de intensidad. ¿Cuándo funciona bien este enfoque y cuál es su principal limitación?
+  options:
+    - Funciona bien siempre que la imagen tenga alta resolución; su limitación es que no puede procesar imágenes en color.
+    - Funciona bien cuando hay suficiente contraste entre los objetos y el fondo; su limitación es que un solo umbral global puede fallar en imágenes con iluminación no uniforme o variaciones locales de brillo.
+    - Funciona bien en imágenes con muchos colores; su limitación es que solo puede diferenciar entre dos objetos distintos en la misma imagen.
+    - Funciona bien cuando la imagen ya ha sido filtrada en el dominio de la frecuencia; sin ese paso previo el umbral no produce una segmentación correcta.
+  correct:
+    - 1
+  tema: T10
+  oficial: true
+  explicacion: 'Solución no oficial: se deduce de lo explicado en clase (c11) y la ha confirmado el autor de PlanchaAPP. La umbralización fija funciona con suficiente contraste y falla con iluminación no uniforme.'
+- id: b26-01
+  asignatura: smpc
+  type: single
+  question: En un sistema de gestión de flotas de vehículos autónomos, cada vehículo detecta obstáculos y reacciona al instante sin razonar ni planificar. ¿Qué arquitectura de agente describe esto?
+  options:
+    - BDI, porque los vehículos tienen creencias sobre el entorno
+    - Basada en lógica, porque el conocimiento se representa simbólicamente
+    - Reactiva, porque implementa toma de decisiones como asignación directa estímulo-acción sin modelo simbólico central
+    - En capas horizontal, porque cada módulo actúa como un agente independiente
+  correct:
+    - 2
+  tema: T1
+  oficial: true
+  explicacion: 'Solución no oficial: se deduce de lo explicado en clase (c14) y la ha confirmado el autor de PlanchaAPP. Reaccionar al instante sin razonar ni planificar es una arquitectura reactiva: estímulo → acción.'
+- id: b26-02
+  asignatura: smpc
+  type: single
+  question: Un agente recibe un mensaje FIPA ACL pero no puede procesarlo. ¿Qué debe responder obligatoriamente según el estándar?
+  options:
+    - No está obligado a responder nada, puede ignorar el mensaje
+    - Un mensaje de tipo failure indicando que la acción no pudo ejecutarse
+    - Un mensaje de tipo not-understood para informar al emisor de que no puede procesar lo recibido
+    - Un mensaje de tipo refuse rechazando la solicitud
+  correct:
+    - 2
+  tema: T2
+  oficial: true
+  explicacion: 'Solución no oficial: se deduce de lo explicado en clase (c03) y la ha confirmado el autor de PlanchaAPP. Un mensaje que el receptor no puede procesar se contesta con not-understood (refuse rechaza y failure indica que la acción falló).'
+- id: b26-03
+  asignatura: smpc
+  type: single
+  question: En una plataforma JADE distribuida en varios servidores, ¿por qué el contenedor principal no es considerado un cuello de botella?
+  options:
+    - Porque delega todas sus funciones en los agentes AMS y DF, que se distribuyen entre los contenedores
+    - Porque cada contenedor mantiene una caché local del GADT y solo consulta al contenedor principal cuando falla la búsqueda en local
+    - Porque los mensajes entre agentes se enrutan directamente sin pasar nunca por el contenedor principal
+    - Porque el MTP HTTP distribuye la carga automáticamente entre todos los contenedores activos
+  correct:
+    - 1
+  tema: T3
+  oficial: true
+  explicacion: 'Solución no oficial: se deduce de lo explicado en clase (c12) y la ha confirmado el autor de PlanchaAPP. Cada contenedor guarda una caché local del GADT y solo consulta al principal si no encuentra el agente.'
+- id: b26-04
+  asignatura: smpc
+  type: single
+  question: Tienes un agente en producción que está fallando al intercambiar mensajes con otro agente. Necesitas ver en tiempo real los mensajes que se intercambian sin detener el sistema. ¿Qué herramienta JADE usas?
+  options:
+    - El DummyAgent, porque permite enviar mensajes personalizados y analizar las respuestas
+    - El Agente Introspector, porque ejecuta los comportamientos paso a paso
+    - El Agente Sniffer, porque se suscribe al AMS para capturar y mostrar todos los mensajes intercambiados entre los agentes seleccionados
+    - El Log Manager, porque permite modificar el nivel de registro en tiempo de ejecución sin reiniciar la plataforma
+  correct:
+    - 2
+  tema: T4
+  oficial: true
+  explicacion: 'Solución no oficial: se deduce de lo explicado en clase (c05) y la ha confirmado el autor de PlanchaAPP. Para ver en tiempo real los mensajes entre agentes se usa el Sniffer.'
+- id: b26-05
+  asignatura: smpc
+  type: single
+  question: En el sistema de compra de libros del PDF, el agente comprador usa un TickerBehaviourpara negociar periódicamente. ¿Por qué es más adecuado un TickerBehaviour que un CyclicBehaviour para esta tarea?
+  options:
+    - Porque el CyclicBehaviour no puede lanzar otros comportamientos desde su interior
+    - Porque el TickerBehaviour ejecuta onTick periódicamente con un intervalo de tiempo definido y nunca se completa solo, mientras que el CyclicBehaviour se ejecutaría sin pausa consumiendo CPU innecesariamente
+    - Porque el CyclicBehaviour se completa tras una sola ejecución y no puede repetirse
+    - Porque el TickerBehaviour tiene acceso directo a los recursos del agente sin necesitar la variable myAgent
+  correct:
+    - 1
+  tema: T5
+  oficial: true
+  explicacion: 'Solución no oficial: se deduce de lo explicado en clase (c05, c16) y la ha confirmado el autor de PlanchaAPP. TickerBehaviour ejecuta onTick cada cierto intervalo; un cíclico sin pausa consumiría CPU.'
+- id: b26-06
+  asignatura: smpc
+  type: single
+  question: Dentro del comportamiento PedirOfertas (cíclico), cuando no hay mensajes en la cola el código llama a block(). ¿Qué ocurre exactamente y por qué es importante?
+  options:
+    - El hilo del agente queda suspendido y no puede ejecutar ningún otro comportamiento hasta que llegue un mensaje
+    - El mensaje actual se descarta y el comportamiento espera el siguiente en la misma llamada bloqueante
+    - El comportamiento se elimina de la cola de ejecución definitivamente, igual que si se llamara a removeBehaviour
+    - El comportamiento se marca como bloqueado y JADE deja de planificarlo, liberando CPU; cuando llega un nuevo mensaje a la cola, todos los comportamientos bloqueados se reactivan automáticamente
+  correct:
+    - 3
+  tema: T6
+  oficial: true
+  explicacion: 'Solución no oficial: se deduce de lo explicado en clase (c06) y la ha confirmado el autor de PlanchaAPP. block() marca el comportamiento como bloqueado y JADE deja de planificarlo; al llegar un mensaje se reactivan todos los bloqueados.'
+- id: b26-08
+  asignatura: smpc
+  type: single
+  question: En el desarrollo de un sistema de visión por computador, el proceso de análisis de imágenes no termina en un solo ciclo sino que es iterativo. ¿Qué elemento del flujo descrito en el PDF hace posible y necesaria esta iteración?
+  options:
+    - La etapa de segmentación, que siempre requiere ser ejecutada varias veces hasta encontrar el umbral correcto
+    - El bucle de retroalimentación de la aplicación, que permite examinar los resultados del análisis y volver a ajustar el proceso hasta obtener resultados satisfactorios
+    - El preprocesamiento, que se repite automáticamente hasta que el nivel de ruido de la imagen cae por debajo de un umbral aceptable
+    - La transformación al dominio de la frecuencia, que debe aplicarse iterativamente para extraer características de distintas bandas espectrales
+  correct:
+    - 1
+  tema: T8
+  oficial: true
+  explicacion: 'Solución no oficial: se deduce de lo explicado en clase (c09) y la ha confirmado el autor de PlanchaAPP. El análisis es un ciclo: se examinan los resultados y se realimenta el proceso para ajustarlo.'
+- id: b26-09
+  asignatura: smpc
+  type: single
+  question: La Transformada de Fourier descompone una señal compleja en una suma ponderada de sinusoides. ¿Cómo se reconstruye la señal original a partir de esa descomposición?
+  options:
+    - Aplicando la misma transformada de Fourier una segunda vez sobre el dominio frecuencial
+    - Sumando el término fundamental y todos los armónicos, cada uno ponderado por su correspondiente coeficiente de transformada
+    - Seleccionando únicamente las componentes de baja frecuencia y eliminando los armónicos de orden superior
+    - Multiplicando en el dominio frecuencial cada componente sinusoidal por su frecuencia antes de invertir la transformada
+  correct:
+    - 1
+  tema: T9
+  oficial: true
+  explicacion: 'Solución no oficial: se deduce de lo explicado en clase (c10, c16) y la ha confirmado el autor de PlanchaAPP. La señal se reconstruye sumando el término fundamental y los armónicos, cada uno con su coeficiente.'
+- id: b26-10
+  asignatura: smpc
+  type: single
+  question: Los algoritmos de segmentación buscan regiones con homogeneidad interna o con contraste en sus fronteras. ¿Qué características concretas pueden usarse como medidas de homogeneidad o contraste según el PDF?
+  options:
+    - Únicamente la resolución espacial y el número de bits por píxel, que determinan la calidad de la imagen segmentada
+    - La escala de grises, el color y la textura, y una vez realizada una segmentación preliminar también características de forma y color de nivel superior
+    - Solo la intensidad de brillo de cada píxel individual, ya que las propiedades de color y textura se procesan en etapas posteriores a la segmentación
+    - La frecuencia espacial de cada región, calculada previamente mediante la Transformada de Fourier antes de aplicar el algoritmo de segmentación
+  correct:
+    - 1
+  tema: T10
+  oficial: true
+  explicacion: 'Solución no oficial: se deduce de lo explicado en clase (c11) y la ha confirmado el autor de PlanchaAPP. Las medidas de homogeneidad o contraste son escala de grises, color y textura; tras una segmentación preliminar, también forma.'
