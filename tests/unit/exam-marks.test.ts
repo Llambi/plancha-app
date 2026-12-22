@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { hasExamMarks, EXAM_MARK_RE } from '../../src/lib/exam-marks';
+import { hasExamMarks, EXAM_MARK_RE, NO_EXAM_MARK_RE } from '../../src/lib/exam-marks';
 
 // Issue #91: points of an esquema that the teacher said (or hinted) will be in
 // the exam carry an inline `<span class='examen'>` mark with the class in `title`.
@@ -41,6 +41,17 @@ describe('marcas «Cae en examen» en los esquemas', () => {
         expect(title).toMatch(/\(c\d{2}(, c\d{2})*\)/);
         expect(text).toBe(cls.includes('ins') ? 'Insinuado' : 'Cae en examen');
       }
+    });
+  }
+});
+
+describe('marcas «No cae» en los esquemas', () => {
+  for (const f of files) {
+    const body = readFileSync(join(ESQ, f), 'utf8');
+    const marks = [...body.matchAll(NO_EXAM_MARK_RE)];
+    if (marks.length === 0) continue;
+    it(`${f}: cada «No cae» cita la clase`, () => {
+      for (const [, title] of marks) expect(title).toMatch(/^Dicho en clase \(c\d{2}(, c\d{2})*\)/);
     });
   }
 });

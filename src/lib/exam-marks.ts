@@ -6,6 +6,9 @@
  */
 export const EXAM_MARK_RE = /<span class='(examen(?: ins)?)' title='([^']*)'>([^<]*)<\/span>/g;
 
+/** «No cae» mark: `<span class='nocae' title='Dicho en clase (c04): …'>No cae</span>`. */
+export const NO_EXAM_MARK_RE = /<span class='nocae' title='([^']*)'>No cae<\/span>/g;
+
 /** True when a Markdown body contains at least one exam mark. */
 export function hasExamMarks(body: string): boolean {
   return /<span class='examen(?: ins)?'/.test(body);
